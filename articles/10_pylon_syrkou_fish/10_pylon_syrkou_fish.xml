@@ -1,0 +1,252 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="https://tei-c.org/release/xml/tei/custom/schema/relaxng/tei_all.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<?xml-model href="https://tei-c.org/release/xml/tei/custom/schema/relaxng/tei_all.rng" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+   <teiHeader>
+      <fileDesc>
+         <titleStmt>
+            <title>A List of Fish</title>
+            <author>
+               <name>
+                  <forename>Angeliki</forename>
+                  <surname>Syrkou</surname>
+               </name>
+               <affiliation>University of Patras</affiliation>
+               <email>syrkou@upatras.gr</email>
+            </author>
+         </titleStmt>
+         <editionStmt>
+            <edition>
+               <date>2026-11-30</date>
+            </edition>
+         </editionStmt>
+         <publicationStmt>
+            <p>unknown</p>
+         </publicationStmt>
+         <sourceDesc>
+            <p>Converted from a Word document</p>
+         </sourceDesc>
+      </fileDesc>
+      <encodingDesc>
+         <ab>Converted from a Word document for Pylon.</ab>
+      </encodingDesc>
+      <revisionDesc>
+         <listChange>
+            <change>
+               <date>2026-11-30T14:06:00Z</date>
+               <name>Nikolaos Gonis</name>
+            </change>
+         </listChange>
+      </revisionDesc>
+   </teiHeader>
+   <text>
+      <front>
+         <docTitle>
+            <titlePart type="MainTitle">A List of Fish</titlePart>
+         </docTitle>
+      </front>
+      <body>
+         <div type="article">
+            <div type="epidoc" subtype="DDB">
+               <div type="introduction">
+                  <p xml:id="p1">The papyrus was acquired by the Beinecke Library from the dealer Hans P. Kraus in 1964. It is a sheet that is virtually complete, although it is torn on the right-hand side between the second and third lines and at the bottom. It preserves a top margin of 1.5 cm and a lower margin of 5.5 cm, and a single word is written at the bottom of the sheet. The text runs along the fibres in an upright, clear, and legible hand. Comparison with similar hands suggests a date in the late fifth century; cf. <ref target="https://portal.sds.ox.ac.uk/articles/online_resource/P_Oxy_XVI_2060_Horoscope/21133540?file=37490083"><seg style="text-decoration: underline;">P.Oxy. 16 2060</seg></ref> (478). The back of the papyrus is blank.</p>
+                  <p xml:id="p2" style="text-align: justify;">The text raises more questions than it answers. It is a list of fish recorded over three days in the month of Pharmouthi (23, 25, 26). The species mentioned is κόραξος, often translated as ‘tub-fish’, but which cannot be identified with any known species (see note to l. 2). The list may have been drawn up either so that the recipient could pay an amount corresponding to the fish reported or as a record, perhaps in the form of a bill, of the types and quantities of fish consumed at an event.</p>
+                  <p xml:id="p3" style="text-align: justify;">Fig. 1: P.CtYBR inv. 1748. Yale Papyrus Collection, Beinecke Rare Book and Manuscript Library.</p>
+                  <p xml:id="p4">#papyrological_header</p>
+                  <table>
+                     <row>
+                        <cell style="text-align: left;">
+                           <ref target="https://collections.library.yale.edu/catalog/33164440">
+                              <seg style="text-decoration: underline;">P.CtYBR inv. 1748</seg>
+                           </ref>
+                        </cell>
+                        <cell style="text-align: center;">11.1 (h) × 7 (w) cm</cell>
+                        <cell style="text-align: right;">Late fifth century</cell>
+                     </row>
+                     <row>
+                        <cell style="text-align: left;">TM *</cell>
+                        <cell style="text-align: center;"/>
+                        <cell style="text-align: right;">Provenance unknown</cell>
+                     </row>
+                  </table>
+               </div>
+               <div copyOf="#ed1" type="edition"/>
+               <div copyOf="#trans1" type="translation"/>
+               <div type="commentary">
+                  <note>
+                     <p xml:id="p5"><ref>2.</ref> κοράξους. Also mentioned in ll. 4 and 5. The fish called κόραξος or κορίαξος is attested in several papyri, especially of this period; see <ref target="https://papyri.info/biblio/81037"><seg style="text-decoration: underline;">Chouliara-Raïos 2011</seg></ref>: 118–121 and <ref target="https://papyri.info/biblio/96104"><seg style="text-decoration: underline;">Zellmann-Rohrer 2022</seg></ref>: §14. It was apparently highly prized. The gift of a good κορίαξος in <ref target="https://papyri.info/current/36619"><seg style="text-decoration: underline;">SB 20 244</seg></ref> (cited in the following note) suggests that that the fish was considered particularly valuable (cf. <ref target="https://papyri.info/biblio/72389"><seg style="text-decoration: underline;">Chouliara-Raïos 2003</seg></ref>: 494 n. 434); see also <ref target="https://papyri.info/current/35146"><seg style="text-decoration: underline;">P.Matr</seg></ref><ref target="https://papyri.info/current/35146"><seg style="font-style: italic;text-decoration: underline;">. </seg></ref><ref target="https://papyri.info/current/35146"><seg style="text-decoration: underline;">9</seg></ref>.4–6 (5th c.) ἀγόρασον αὐ[  ̣  ̣] μ̣άλιστα κοράξους· ἐὰν μὴ εὕρῃς κοράξους ἀγόρασον ἀλάβητας       . The fish called κορακῖνος may have belonged to a different species; see <ref target="https://papyri.info/biblio/81037"><seg style="text-decoration: underline;">Chouliara-Raïos 2011</seg></ref>: 111–117.</p>
+                  </note>
+                  <note>
+                     <p xml:id="p6"><ref>2</ref> (and 4). καλ(ούς), understood with κοράξους; cf. <ref target="https://papyri.info/current/36619"><seg style="text-decoration: underline;">SB 20 244</seg></ref>.1 (7th c.) ἕνα καλὸν κορίαξον . If so, the adjective would imply that these four fish were regarded as being of particularly good quality, rather than that the thirty-six fish mentioned earlier were inferior. More generally, καλός is frequently used to denote quality in the context of food; cf. <ref target="https://papyri.info/current/23358"><seg style="text-decoration: underline;">BGU 16 2634</seg></ref>.16 (30 BC–AD 14) πάντες δὲ καλούς ; <ref target="https://papyri.info/current/144989"><seg style="text-decoration: underline;">O.Did. 428</seg></ref>.9 (96) κρανβίων καυλο̣ὺς θ καλούς; <ref target="https://papyri.info/current/27106"><seg style="text-decoration: underline;">P.Mich. 8 496</seg></ref>.17–18 (earlu 2nd c.) μαιώτας καλοὺς τρεῖς ἡμινήρους  , ‘three good semi-salted fish’; <ref target="https://papyri.info/current/21422"><seg style="text-decoration: underline;">P.Michael. 46</seg></ref>.21–22 (559) τυροὺς ξηροὺς γεουχικοὺς καλοὺς τεσσεράκοντα   . For the distinction between salted and fresh specimens of this fish, without any comment on quality, see <ref target="https://papyri.info/current/115537"><seg style="text-decoration: underline;">P.Naqlun 2 27</seg></ref>.8 (6th c.) as κοριάξους παστοὺς ἐννήα  (l. -έα) καὶ νεα[ρο]ὺς πέντε . </p>
+                  </note>
+                  <note>
+                     <p xml:id="p7"><ref>2.</ref> ἄλ(λους). Cf. ἄλλ(ους) in l. 5.</p>
+                  </note>
+                  <note>
+                     <p xml:id="p8"><ref>3.</ref> [  ̣]  ̣οα. The broken papyrus allows us to see only traces of a vertical stroke followed by the lower left part of a round letter, possibly omicron. The sequence οα that follows may represent the number 71, but such a value makes no sense in this context.</p>
+                  </note>
+                  <note>
+                     <p xml:id="p9"><ref>6.</ref> The sum of 67 cannot be explained. The recorded quantity of κόραξοι is 106 (36 + 30 + 40). The remaining figures (4 + 4 + 4 + 7 = 19) either refer to the same fish or to something else. Adding 19 to 106 yields 125; subtract it yields 87.</p>
+                  </note>
+                  <note>
+                     <p xml:id="p10"><ref>7.</ref> The purpose of this added word is unclear.</p>
+                  </note>
+               </div>
+            </div>
+            <div type="bibliography">
+               <listBibl>
+                  <bibl>
+                     <ref target="https://papyri.info/biblio/72389">
+                        <seg style="text-decoration: underline;">Chouliara-Raïos, H. (2003)</seg>
+                     </ref> Η αλιεία στην Αίγυπτο υπό το φως των ελληνικών παπύρων. Μέρος α´. I. Status, οργάνωση και φορολογία της αλιείας στη φαραωνική, πτολεμαϊκή, ρωμαϊκή και βυζαντινή Αίγυπτο. Ioannina.</bibl>
+                  <bibl>
+                     <ref target="https://papyri.info/biblio/81037">
+                        <seg style="text-decoration: underline;">Chouliara-Raïos, H. (2011)</seg>
+                     </ref> Η αλιεία στην Αίγυπτο υπό το φως των ελληνικών παπύρων. Μέρος β´. I. Ειδική ονοματολογία ιχθύων και ενύδρων. Ioannina.</bibl>
+                  <bibl>
+                     <ref target="https://papyri.info/biblio/96104">
+                        <seg style="text-decoration: underline;">Zellmann-Rohrer, M. (2022)</seg>
+                     </ref> “A Byzantine private letter in London and Aberystwyth,” <seg style="font-style: italic;">Pylon</seg> 1.</bibl>
+               </listBibl>
+            </div>
+         </div>
+      </body>
+   </text>
+   <TEI>
+      <teiHeader>
+         <fileDesc>
+            <titleStmt>
+               <title/>
+            </titleStmt>
+            <publicationStmt>
+               <authority>Papyri.info</authority>
+               <idno type="TM"/>
+               <idno type="HGV"/>
+            </publicationStmt>
+            <sourceDesc>
+               <msDesc>
+                  <msIdentifier>
+                     <repository/>
+                     <idno type="invNo"/>
+                  </msIdentifier>
+                  <history/>
+               </msDesc>
+            </sourceDesc>
+         </fileDesc>
+         <encodingDesc>
+            <p>This file encoded to comply with EpiDoc Guidelines and Schema version 8</p>
+         </encodingDesc>
+         <profileDesc>
+            <langUsage>
+               <language ident="fr">Französisch</language>
+               <language ident="en">Englisch</language>
+               <language ident="de">Deutsch</language>
+               <language ident="it">Italienisch</language>
+               <language ident="es">Spanisch</language>
+               <language ident="la">Latein</language>
+               <language ident="el">Griechisch</language>
+            </langUsage>
+         </profileDesc>
+      </teiHeader>
+      <text>
+         <body>
+            <div type="bibliography" subtype="principalEdition"/>
+         </body>
+      </text>
+   </TEI>
+   <TEI xml:lang="en">
+      <teiHeader>
+         <fileDesc>
+            <titleStmt>
+               <title/>
+            </titleStmt>
+            <publicationStmt>
+               <authority>Duke Collaboratory for Classics Computing (DC3)</authority>
+               <idno type="filename"/>
+               <idno type="ddb-hybrid"/>
+               <idno type="HGV"/>
+               <idno type="TM"/>
+               <availability>
+                  <p>© Duke Databank of Documentary Papyri. This work is licensed under a
+                <ref type="license" target="http://creativecommons.org/licenses/by/3.0/">Creative 
+                  Commons Attribution 3.0 License</ref>.</p>
+               </availability>
+            </publicationStmt>
+            <sourceDesc>
+               <p/>
+            </sourceDesc>
+         </fileDesc>
+         <profileDesc>
+            <langUsage>
+               <language ident="en">English</language>
+               <language ident="grc">Greek</language>
+               <language ident="la">Latin</language>
+            </langUsage>
+         </profileDesc>
+      </teiHeader>
+      <text>
+         <body>
+            <head xml:lang="en"/>
+            <div xml:id="ed1" xml:lang="grc" type="edition" xml:space="preserve">
+<ab>
+<lb n="1" rend="indent"/> Φαρμοῦθι <num value="23">κγ</num>
+<lb n="2"/><num value="23">κγ</num> κοράξους <num value="36">λϛ</num>, <expan>καλ<ex>oὺς</ex></expan> <num value="4">δ</num>, <expan>ἄλ<ex>λους</ex></expan> <num value="4">δ</num>.
+<lb n="3"/><gap reason="lost" quantity="1" unit="character"/><gap reason="illegible" quantity="1" unit="character"/>οα
+<lb n="4"/><num value="25">κε</num> κοράξους <num value="30">λ</num>, <expan>καλ<ex>oὺς</ex></expan> <num value="4">δ</num>.
+<lb n="5"/><num value="25">κϛ</num> κοράξους <num value="40">μ</num>, <expan>ἄλλ<ex>ους</ex></expan> <num value="7">ζ</num>.
+<lb n="6" rend="indent"/> <expan>γί<ex>νονται</ex></expan> ὁμοῦ <num value="67">ξζ</num>.
+<lb n="6"/><space extent="unknown" unit="character"/>
+<lb n="7" rend="indent"/> <supplied reason="lost">ἀ</supplied><unclear>δ</unclear>ελφῷ 
+</ab></div>
+         </body>
+      </text>
+   </TEI>
+   <TEI xml:lang="en">
+      <teiHeader>
+         <fileDesc>
+            <titleStmt>
+               <title type="main"/>
+            </titleStmt>
+            <publicationStmt>
+               <authority>Duke Collaboratory for Classics Computing (DC3)</authority>
+               <idno type="filename"/>
+               <idno type="TM"/>
+               <idno type="HGV"/>
+               <availability>
+                  <p>© Heidelberger Gesamtverzeichnis der griechischen Papyrusurkunden Ägyptens. This work is licensed under 
+                a <ref target="http://creativecommons.org/licenses/by/3.0/" type="license">Creative Commons Attribution 3.0 License</ref>.</p>
+               </availability>
+            </publicationStmt>
+            <sourceDesc>
+               <p>The contents of this document are generated from SOSOL.</p>
+            </sourceDesc>
+         </fileDesc>
+         <profileDesc>
+            <langUsage>
+               <language ident="fr">Französisch</language>
+               <language ident="en">Englisch</language>
+               <language ident="de">Deutsch</language>
+               <language ident="it">Italienisch</language>
+               <language ident="es">Spanisch</language>
+               <language ident="la">Latein</language>
+               <language ident="el">Griechisch</language>
+               <language ident="ar">Arabisch</language>
+            </langUsage>
+         </profileDesc>
+      </teiHeader>
+      <text>
+         <body>
+            <div xml:id="trans1" xml:lang="en" type="translation" xml:space="preserve"><p>
+Pharmouthi 23
+On the 23rd: 36 koraxos-fish, 4 good ones, 4 others.
+… 71(?)
+On the 25th: 30 koraxos-fish, 4 good ones.
+On the 26th: 40 koraxos-fish, 7 others.
+Total altogether: 67
+vac.?
+Brother
+</p></div>
+         </body>
+      </text>
+   </TEI>
+</TEI>
