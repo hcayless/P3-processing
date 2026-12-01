@@ -1,0 +1,983 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="https://tei-c.org/release/xml/tei/custom/schema/relaxng/tei_all.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<?xml-model href="https://tei-c.org/release/xml/tei/custom/schema/relaxng/tei_all.rng" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+   <teiHeader>
+      <fileDesc>
+         <titleStmt>
+            <title>Five Unpublished Texts from the Hamburg Papyrus Collection</title>
+            <author>
+               <name>
+                  <forename>Eleni</forename>
+                  <surname>Avdoulou</surname>
+               </name>
+               <affiliation>Università di Pisa</affiliation>
+               <email>eleni.avdoulou@fileli.unipi.it</email>
+            </author>
+            <author>
+               <name>
+                  <forename>Nikolaos</forename>
+                  <surname>Kolveris</surname>
+               </name>
+               <affiliation>University of Athens</affiliation>
+               <email>nkolveri@phil.uoa.gr</email>
+            </author>
+            <author>
+               <name>
+                  <forename>Ilias</forename>
+                  <surname>Sourlas</surname>
+               </name>
+               <affiliation>University of Athens</affiliation>
+               <email>isourlas@phil.uoa.gr</email>
+            </author>
+         </titleStmt>
+         <editionStmt>
+            <edition>
+               <date>2026-12-01</date>
+            </edition>
+         </editionStmt>
+         <publicationStmt>
+            <p>unknown</p>
+         </publicationStmt>
+         <sourceDesc>
+            <p>Converted from a Word document</p>
+         </sourceDesc>
+      </fileDesc>
+      <encodingDesc>
+         <ab>Converted from a Word document for Pylon.</ab>
+      </encodingDesc>
+      <revisionDesc>
+         <listChange>
+            <change>
+               <date>2026-12-01T01:07:26Z</date>
+               <name>Microsoft Office User</name>
+            </change>
+         </listChange>
+      </revisionDesc>
+   </teiHeader>
+   <text>
+      <front>
+         <docTitle>
+            <titlePart type="MainTitle">Five Unpublished Texts from the Hamburg Papyrus Collection</titlePart>
+         </docTitle>
+      </front>
+      <body>
+         <div type="article">
+            <note type="acknowledgement">We would like to thank Katrin Janz-Wenig and the other staff members of the Staats- und Universitätsbibliothek Hamburg Carl von Ossietzky for granting permission to publish the material and for providing us with high-resolution images of it. Avdoulou’s research was financed by the ERC FARE 2020 project <seg style="font-style: italic;">EpicureanPolemic</seg>. Kolveris’ and Sourlas’ research was conducted as part of their postdoctoral research projects at the University of Athens.</note>
+            <div type="section">
+               <head>I. Correspondence Between Officials</head>
+               <p xml:id="p1" style="text-align: justify;"><ref target="https://digitalisate.sub.uni-hamburg.de/recherche/detail?tx_dlf%5Bid%5D=1115&amp;tx_dlf%5Bpage%5D=1&amp;cHash=191ed1436f21d5d3c927a40857f96c5c">P.Hamb.graec. 590</ref><note place="foot" xml:id="ftn1" n="1"><p style="text-align: justify;"> For the acquisition history of the Hamburg papyri, see <ref target="https://papyri.info/biblio/96031">Essler 2021</ref>. Information is available concerning the acquisition of P.Hamb.graec. inv. 219: The inventory number seems to indicate that the papyrus was purchased by M. Abdallah in Eschmunen in 1908; see <ref target="https://papyri.info/biblio/96031">Essler 2021</ref>: 196. However, no specific information is available concerning the acquisition of P.Hamb.graec. inv. 61, 457 and 590.</p></note>		w 7.6 × h 14.4 cm		                Mid-3rd c. BCE</p>
+               <p xml:id="p2" style="text-align: justify;">									  Oxyrhynchites (?)</p>
+               <p xml:id="p3" style="text-align: justify;">The papyrus preserves nine lines from the beginning of a letter between officials and is broken off at the bottom. At the top there is a margin of ca. 3.6 cm; to the left, one of ca. 0.5 cm on average; and to the right, one ranging from ca. 0.3 to 1 cm. The papyrus was folded vertically twice. The verso contains the name of the recipient of the letter written downwards along the fibres. The very narrow, oblong format of the sheet is compatible with the Demotic-style format, which was used for informal private letters, usually dealing with business matters, but gradually fell out of use in the second century BCE.<note place="foot" xml:id="ftn2" n="2"><p style="text-align: justify;"> <ref target="https://papyri.info/biblio/95860">Sarri 2018</ref>: 95–97.</p></note></p>
+               <p xml:id="p4" style="text-align: justify;">The script, written with an Egyptian brush along the fibres.<note place="foot" xml:id="ftn3" n="3"><p style="text-align: justify;"> For the use of the Egyptian brush, see <ref target="https://papyri.info/biblio/62970?q">Clarysse 1993</ref> and <ref target="https://papyri.info/biblio/72235">Sosin – Manning 2003</ref>. We have not found any other papyrus sent by Axapes that was written with a brush.</p></note> The date of the letter can be narrowed down to the middle of the third century BCE<note place="foot" xml:id="ftn4" n="4"><p style="text-align: justify;"> Cf. also the script in <ref target="https://papyri.info/editions/p.hamb/3/202?rows%3D3%26start%3D6%26fl%3Did%2Ctitle%26fq%3Dseries_led_path%3Ap.hamb%3B3%3B*%3B*%26fq%3Dcollection%3Aeditions%26sort%3Dseries%2Basc%2Cvolume%2Basc%2Citem%2Basc&amp;p=7&amp;t=40">P.Hamb. 3 202</ref> (3rd c. BCE); <ref target="https://papyri.info/editions/p.hamb/4/237">P.Hamb. 4 237</ref> (265 or 227 BCE); <ref target="https://papyri.info/current/43301">P.Hamb. 4 235</ref> (261–260 or 223–222 BCE). </p></note> on the basis of the individuals mentioned in it, namely Axapes and Nikanor,<note place="foot" xml:id="ftn5" n="5"><p style="text-align: justify;"> The names of the other individuals, Horos and Petemounis (ll. 4–5), were, of course, very common. The identification of our Horos is therefore plausible in this context, but cannot be regarded as certain.</p></note> who both are attested in contemporary documents.</p>
+               <p xml:id="p5" style="text-align: justify;">Ἀξάπης, a βασιλικὸς γραμματεύς in the Oxyrhynchite nome,<note place="foot" xml:id="ftn6" n="6"><p style="text-align: justify;"> For the office of βασιλικὸς γραμματεύς, see  <ref target="https://papyri.info/biblio/80605?q">Armoni 2012</ref>.</p></note> is attested in the Zenon Archive; see <ref target="https://papyri.info/biblio/54529?q=A+Guide+to+the+Zenon+Archive">Pestman 1981</ref>: 290. The name ‘Axapes’ appears in connection with a certain Horos, probably a subordinate official, in <ref target="https://papyri.info/current/5264/?q=SUBSTRING:(%CE%B1%CE%BE%CE%B1%CF%80%CE%B7)&amp;rows%3D2%26start%3D1%26fl%3Did%2Ctitle%26fq%3Dseries_led_path%3A*%3B*%3B*%3B*%26fq%3Dtranscription_ngram_ia%3A%28%CE%B1%CE%BE%CE%B1%CF%80%CE%B7%29%26fq%3Dcollection%3Acurrent%26sort%3Dseries%2Basc%2Cvolume%2Basc%2Citem%2Basc&amp;p=2&amp;t=2">P.Rain.Cent. 43</ref>.1 (236 BCE). The Ἀξάτης (wrongly transcribed–π is visible on the image) found in connection with a certain Nikanor in <ref target="https://papyri.info/current/4335/?q=SUBSTRING:(%CE%B1%CE%BE%CE%B1%CF%84)&amp;rows%3D3%26start%3D32%26fl%3Did%2Ctitle%26fq%3Dseries_led_path%3A*%3B*%3B*%3B*%26fq%3Dtranscription_ngram_ia%3A%28%CE%B1%CE%BE%CE%B1%CF%84%29%26fq%3Dcollection%3Acurrent%26sort%3Dseries%2Basc%2Cvolume%2Basc%2Citem%2Basc&amp;p=33&amp;t=106">P.Hamb. 2 181</ref>.1 (ca. 240 BCE) is probably identical with our Axapes.<note place="foot" xml:id="ftn7" n="7"><p style="text-align: justify;"> For Nikanor, a banker of Oxyrhynchus, see <ref target="https://papyri.info/biblio/67305?q">Bogaert 1998</ref>: 167, 185; <ref target="https://www.trismegistos.org/arch/detail.php?quick=153">TM Arch 153</ref>.</p></note> Nikanor, a banker of Oxyrhynchus, is also attested as the recipient of letters in <ref target="https://papyri.info/search?&amp;COLLECTION=editions&amp;SERIES=p.hamb&amp;VOLUME=2">P.Hamb. 2</ref> <ref target="https://papyri.info/editions/p.hamb/2/169?rows%3D3%26start%3D46%26fl%3Did%2Ctitle%26fq%3Dseries_led_path%3Ap.hamb%3B2%3B*%3B*%26fq%3Dcollection%3Aeditions%26sort%3Dseries%2Basc%2Cvolume%2Basc%2Citem%2Basc&amp;p=47&amp;t=70">169</ref>, <ref target="https://papyri.info/editions/p.hamb/2/172?rows%3D3%26start%3D49%26fl%3Did%2Ctitle%26fq%3Dseries_led_path%3Ap.hamb%3B2%3B*%3B*%26fq%3Dcollection%3Aeditions%26sort%3Dseries%2Basc%2Cvolume%2Basc%2Citem%2Basc&amp;p=50&amp;t=70">172</ref>, <ref target="https://papyri.info/editions/p.hamb/2/173?rows%3D3%26start%3D50%26fl%3Did%2Ctitle%26fq%3Dseries_led_path%3Ap.hamb%3B2%3B*%3B*%26fq%3Dcollection%3Aeditions%26sort%3Dseries%2Basc%2Cvolume%2Basc%2Citem%2Basc&amp;p=51&amp;t=70">173</ref>, <ref target="https://papyri.info/editions/p.hamb/2/175?rows%3D3%26start%3D52%26fl%3Did%2Ctitle%26fq%3Dseries_led_path%3Ap.hamb%3B2%3B*%3B*%26fq%3Dcollection%3Aeditions%26sort%3Dseries%2Basc%2Cvolume%2Basc%2Citem%2Basc&amp;p=53&amp;t=70">175</ref>, <ref target="https://papyri.info/editions/p.hamb/2/176?rows%3D3%26start%3D53%26fl%3Did%2Ctitle%26fq%3Dseries_led_path%3Ap.hamb%3B2%3B*%3B*%26fq%3Dcollection%3Aeditions%26sort%3Dseries%2Basc%2Cvolume%2Basc%2Citem%2Basc&amp;p=54&amp;t=70">176</ref>, <ref target="https://papyri.info/editions/p.hamb/2/177?rows%3D3%26start%3D54%26fl%3Did%2Ctitle%26fq%3Dseries_led_path%3Ap.hamb%3B2%3B*%3B*%26fq%3Dcollection%3Aeditions%26sort%3Dseries%2Basc%2Cvolume%2Basc%2Citem%2Basc&amp;p=55&amp;t=70">177</ref>, <ref target="https://papyri.info/editions/p.hamb/2/178?rows%3D3%26start%3D55%26fl%3Did%2Ctitle%26fq%3Dseries_led_path%3Ap.hamb%3B2%3B*%3B*%26fq%3Dcollection%3Aeditions%26sort%3Dseries%2Basc%2Cvolume%2Basc%2Citem%2Basc&amp;p=56&amp;t=70">178</ref> and <ref target="https://papyri.info/editions/p.hamb/2/180?rows%3D3%26start%3D57%26fl%3Did%2Ctitle%26fq%3Dseries_led_path%3Ap.hamb%3B2%3B*%3B*%26fq%3Dcollection%3Aeditions%26sort%3Dseries%2Basc%2Cvolume%2Basc%2Citem%2Basc&amp;p=58&amp;t=70">180</ref>. On the basis of the above documentation it is plausible that the Axapes of our text is the βασιλικὸς γραμματεύς known from these documents and that Nikanor is identical with the banker of Oxyrhynchus. The letter may therefore be assigned, with a fair degree of confidence, to the group of papyri published in <ref target="https://papyri.info/search?&amp;COLLECTION=editions&amp;SERIES=p.hamb&amp;VOLUME=2">P.Hamb. 2</ref>, which sheds light on the business activities of the royal bank of Oxyrhynchus.</p>
+               <p xml:id="p6" style="text-align: justify;">As in other letters exchanged among officials (e.g., <ref target="https://papyri.info/search?&amp;COLLECTION=editions&amp;SERIES=p.hamb&amp;VOLUME=2">P.Hamb. 2</ref> <ref target="https://papyri.info/editions/p.hamb/2/169?rows%3D3%26start%3D46%26fl%3Did%2Ctitle%26fq%3Dseries_led_path%3Ap.hamb%3B2%3B*%3B*%26fq%3Dcollection%3Aeditions%26sort%3Dseries%2Basc%2Cvolume%2Basc%2Citem%2Basc&amp;p=47&amp;t=70">169</ref>, <ref target="https://papyri.info/editions/p.hamb/2/176?rows%3D3%26start%3D53%26fl%3Did%2Ctitle%26fq%3Dseries_led_path%3Ap.hamb%3B2%3B*%3B*%26fq%3Dcollection%3Aeditions%26sort%3Dseries%2Basc%2Cvolume%2Basc%2Citem%2Basc&amp;p=54&amp;t=70">176</ref>, <ref target="https://papyri.info/editions/p.hamb/2/177?rows%3D3%26start%3D54%26fl%3Did%2Ctitle%26fq%3Dseries_led_path%3Ap.hamb%3B2%3B*%3B*%26fq%3Dcollection%3Aeditions%26sort%3Dseries%2Basc%2Cvolume%2Basc%2Citem%2Basc&amp;p=55&amp;t=70">177</ref>, <ref target="https://papyri.info/editions/p.hamb/2/178?rows%3D3%26start%3D55%26fl%3Did%2Ctitle%26fq%3Dseries_led_path%3Ap.hamb%3B2%3B*%3B*%26fq%3Dcollection%3Aeditions%26sort%3Dseries%2Basc%2Cvolume%2Basc%2Citem%2Basc&amp;p=56&amp;t=70">178</ref> and <ref target="https://papyri.info/editions/p.hamb/2/181?rows%3D3%26start%3D58%26fl%3Did%2Ctitle%26fq%3Dseries_led_path%3Ap.hamb%3B2%3B*%3B*%26fq%3Dcollection%3Aeditions%26sort%3Dseries%2Basc%2Cvolume%2Basc%2Citem%2Basc&amp;p=59&amp;t=70">181</ref>) Axapes gives a simple order to be carried out, namely to deliver to Horos, son of Petemounis, an item that is not explicitly specified in the surviving text.<note place="foot" xml:id="ftn8" n="8"><p> This item could be a document; cf., e.g., <ref target="https://papyri.info/current/4330">P.Hamb. 2 176</ref>.2 (41 BCE), where the item to be delivered is χάρται.</p></note> The reason for this delivery remains unknown owing to the fragmentary condition of lines 8–9. Although the correspondents appear to have been officials, the letter cannot be classified as official correspondence, since it was written with an Egyptian brush rather than a <seg style="font-style: italic;">kalamos</seg>.<note place="foot" xml:id="ftn9" n="9"><p> See <ref target="https://papyri.info/biblio/62970?q">Clarysse 1993</ref>: 194.</p></note> Therefore, our papyrus appears to be an internal business communication.</p>
+               <div type="epidoc" subtype="DDB">
+                  <div copyOf="#ed1" type="edition"/>
+                  <div copyOf="#trans1" type="translation"/>
+                  <div type="commentary">
+                     <note>
+                        <p xml:id="p7"><ref>1</ref> Ἀξάπης: A rare name (<ref target="https://www.trismegistos.org/nam/detail.php?nam_id=2431&amp;ref_per_namvar=namvar">ΤΜ Νam 2431</ref>), recorded only three further times in papyri.info, with the variant Ἀξάτης (<ref target="https://www.trismegistos.org/namvar/38777">TM NamVar 38777</ref>) occurring twice. All five instances probably refer to the same individual.</p>
+                     </note>
+                     <note>
+                        <p xml:id="p8"><ref>1–2</ref> Νικά|νορι: A common name (<ref target="https://www.trismegistos.org/nam/detail.php?nam_id=4294&amp;ref_per_namvar=namvar">TM Nam 4294</ref>) in the Zenon Archive, where the name Axapes/Axates also occurs; see <ref target="https://papyri.info/biblio/54529?q=A+Guide+to+the+Zenon+Archive">Pestman 1981</ref>: 374–375.</p>
+                     </note>
+                     <note>
+                        <p xml:id="p9"><ref>3–4</ref> καλῶς ποιήσεις | δούς: For καλῶς ποιήσεις + participle as an alternative polite imperative form, cf., e.g., <ref target="https://papyri.info/editions/p.cair.zen/3/59349">P.Cair.Zen. 3 59349</ref>.2 (245 BCE).</p>
+                     </note>
+                     <note>
+                        <p xml:id="p10"><ref>4–5</ref> Ὥρωι Πε|τεμούνιο̣ς̣: Another Horos, son of a certain Petemounis, is attested in <ref target="https://papyri.info/editions/p.wuerzb/2/34">P.Würzb. 2 34</ref>.18 (1st half of 2nd c. BCE). Ink traces are visible at the end of the line, where the direct object of δούς would be expected. However, there is insufficient space for it.</p>
+                     </note>
+                     <note>
+                        <p xml:id="p11"><ref>6–7</ref> ὥστε το̣ῖ̣ς | γραμμα̣τ̣ε̣ῦ̣σ̣ι: For the use of ὥστε with dative, cf. Mayser, Gram. 2.1, 301; 2.3, 97. Τhe reading γραμμα̣τ̣ε̣ῦ̣σ̣ι seems compatible with the traces; γράμμα̣σ̣ι̣ is far less likely. It is uncertain whether γραμμα̣τ̣ε̣ῦ̣σ̣ι is followed by an attributive in l. 8. For γραμμα̣τ̣ε̣ῦ̣σ̣ι without an attributive, cf. P.Heid. 8 419.12 n.; <ref target="https://papyri.info/biblio/80605?q">Armoni 2012</ref>: 32, 179–180, 200. Τhe γραμματεῖς mentioned in our papyrus may well have been the subordinate officials serving under the βασιλικὸς γραμματεύς Axapes.</p>
+                     </note>
+                  </div>
+               </div>
+            </div>
+            <div type="section">
+               <head>II. Fragment of a Private Letter</head>
+               <p xml:id="p12" style="text-align: justify;"><ref target="https://digitalisate.sub.uni-hamburg.de/recherche/detail?tx_dlf%5Bid%5D=35663&amp;tx_dlf%5Bpage%5D=1&amp;cHash=f1a11bba754e0e46b75ed450b7b121c8">P.Hamb.graec. 457</ref>			w 5.6 × h 4.3 cm		  2nd half of 1st c. CE</p>
+               <p xml:id="p13" style="text-align: justify;">Provenance unknown</p>
+               <p xml:id="p14" style="text-align: justify;">This papyrus fragment preserves the upper left portion of a letter exchanged between two individuals whose relationship cannot be determined from the surviving text. At the top there is a margin of ca. 0.7 cm, and at the left one of ca. 1.1 cm. An approximately equal portion is probably missing from the right side of the sheet. The papyrus was folded vertically at least once. The script, which runs parallel to the fibres, is rounded, and could be dated approximately to the second half of the first century CE.<note place="foot" xml:id="ftn10" n="10"><p style="text-align: justify;"> Cf. the script in <ref target="https://papyri.info/current/144922">O.Did. 361</ref> (76–77 CE) and <ref target="https://papyri.info/hgv/9379">BGU 3 844</ref> (83 CE).</p></note> The verso is blank.</p>
+               <p xml:id="p15" style="text-align: justify;">Owing to the fragmentary state of the text, no conclusions can be drawn with any certainty regarding the reason for writing the present letter. After the greeting formula, the initial health wish (ll. 1–2), together with the sender’s use of the verb ἀσπάζομαι to convey greetings to the addressee (ll. 3–4), suggests that the letter is of a private nature. Iulia, the sender, may be urging the recipient to ask for salt, should he/she need it (l. 5).</p>
+               <div type="epidoc" subtype="DDB">
+                  <div copyOf="#ed2" type="edition"/>
+                  <div copyOf="#trans2" type="translation"/>
+                  <div type="commentary">
+                     <note>
+                        <p xml:id="p16"><ref>1</ref> [Ἰ]ουλια[ -ca.?- χαίρειν]: [Ἰ]ουλίᾳ [ or [Ἰ]ουλιαν̣[ῷ; πλεῖστα before χαίρειν could be possible.</p>
+                     </note>
+                     <note>
+                        <p xml:id="p17"><ref>2</ref> καὶ διὰ παντὸς̣ [ὑγιαίνειν: For the restoration, cf., e.g., <ref target="https://papyri.info/current/704533">O.Krok. 2 248</ref>.2 (117–130 CE); ἐρρῶσθαι in place of ὑγιαίνειν is also attested (cf., e.g., <ref target="https://papyri.info/current/17116">P.Sarap. 91</ref>.2, 90–133 CE), but it is less common than ὑγιαίνειν after διὰ παντός. On these formulations and other variations, see <ref target="https://papyri.info/biblio/97520?q">Nachtergaele 2023</ref>: 141–149.</p>
+                     </note>
+                     <note>
+                        <p xml:id="p18"><ref>3–4</ref> ἀναγκαῖον ἡγη[σάμην -ca.?- σε ἀσ]|πάσεσθαι: An expression such as πρὸ μὲν πάντων before ἀναγκαῖον appears possible; cf. <ref target="https://papyri.info/current/89155/?q=SUBSTRING:(%CE%B1%CE%BD%CE%B1%CE%B3%CE%BA%CE%B1%CE%B9%CE%BF%CE%BD)&amp;rows%3D3%26start%3D22%26fl%3Did%2Ctitle%26fq%3Dseries_led_path%3A*%3B*%3B*%3B*%26fq%3Dtranscription_ngram_ia%3A%28%CE%B1%CE%BD%CE%B1%CE%B3%CE%BA%CE%B1%CE%B9%CE%BF%CE%BD%29%26fq%3Dcollection%3Acurrent%26sort%3Dseries%2Basc%2Cvolume%2Basc%2Citem%2Basc&amp;p=23&amp;t=218">O.Berenike 2 129</ref>.1 (ca. 50–75 CE) and πρὸ μὲν παντός in <ref target="https://papyri.info/apis/berenike.apis.198">O.Berenike 2 198</ref>.3–4 (ca. 50–75 CE). δι’ ἐπιστολῆς (or διὰ γραπτοῦ, cf. <ref target="https://papyri.info/hgv/23383">BGU 16 2659</ref>.4–5, ca. 21 BCE – 5 CE) might follow depending on the space available (cf. <ref target="https://papyri.info/current/144893/?q=SUBSTRING:(%CE%B1%CE%BD%CE%B1%CE%B3%CE%BA%CE%B1%CE%B9%CE%BF%CE%BD)&amp;rows%3D3%26start%3D27%26fl%3Did%2Ctitle%26fq%3Dseries_led_path%3A*%3B*%3B*%3B*%26fq%3Dtranscription_ngram_ia%3A%28%CE%B1%CE%BD%CE%B1%CE%B3%CE%BA%CE%B1%CE%B9%CE%BF%CE%BD%29%26fq%3Dcollection%3Acurrent%26sort%3Dseries%2Basc%2Cvolume%2Basc%2Citem%2Basc&amp;p=28&amp;t=218">O.Did. 330</ref>.3–5, about or before 88–96 CE). For these self-referential expressions and their variants, see <ref target="https://papyri.info/biblio/97520?q">Nachtergaele 2023</ref>: 113–114. The aorist infinitive ἀσπάσασθαι is more natural syntactically and is attested multiple times (cf. <ref target="https://papyri.info/apis/berenike.apis.198">O.Berenike 2 198</ref>.4), whereas the future infinitive ἀσπάσεσθαι is attested only a couple of times in papyrus letters; it is therefore possible that ἀσπάσασθαι was intended.</p>
+                     </note>
+                     <note>
+                        <p xml:id="p19"><ref>4</ref> οὐκε̣[: We may expect either οὐκέ̣[τι or οὐκ followed by a verb, either with a temporal augment (ἐ̣-) or without one (e.g. ἔ̣[χομεν).</p>
+                     </note>
+                     <note>
+                        <p xml:id="p20"><ref>5</ref> αλ̣ας θελήσῃς̣: A possible reading could be ἅλ̣ας; on salt in documentary papyri, see <ref target="https://papyri.info/biblio/45868?q">Cadell 1966</ref>; for further references, see <ref target="https://papyri.info/biblio/71260?q=illegal+salt">McGing 2002</ref>: 42 n. 2. For (ἐ)θέλω τι, cf., e.g., <ref target="https://papyri.info/current/144943/?q=SUBSTRING:(%23%CE%B8%CE%B5%CE%BB%CF%89%23)&amp;rows%3D3%26start%3D86%26fl%3Did%2Ctitle%26fq%3Dseries_led_path%3A*%3B*%3B*%3B*%26fq%3Dtranscription_ngram_ia%3A%28%23%CE%B8%CE%B5%CE%BB%CF%89%23%29%26fq%3Dcollection%3Acurrent%26sort%3Dseries%2Basc%2Cvolume%2Basc%2Citem%2Basc&amp;p=87&amp;t=426">O.Did. 382</ref>.22 (about or before 110–115 CE); <ref target="https://papyri.info/current/34016/?q=SUBSTRING:(%CE%B8%CE%B5%CE%BB%CE%BF%CE%BC)&amp;rows%3D3%26start%3D57%26fl%3Did%2Ctitle%26fq%3Dseries_led_path%3A*%3B*%3B*%3B*%26fq%3Dtranscription_ngram_ia%3A%28%CE%B8%CE%B5%CE%BB%CE%BF%CE%BC%29%26fq%3Dcollection%3Acurrent%26sort%3Dseries%2Basc%2Cvolume%2Basc%2Citem%2Basc&amp;p=58&amp;t=65">P.Rein. 1 56</ref>.14–15, 20–25 (4th c. CE).</p>
+                     </note>
+                     <note>
+                        <p xml:id="p21"><ref>5–6</ref> ]|πι: ἐ]|πί?</p>
+                     </note>
+                     <note>
+                        <p xml:id="p22"><ref>6</ref> ἀδελφ[όν: It does not necessarily mean “brother”. For the meaning of ἀδελφός in documentary papyri, see <ref target="https://papyri.info/biblio/72777?q">Dickey 2004</ref>: 154–161.</p>
+                     </note>
+                  </div>
+               </div>
+            </div>
+            <div type="section">
+               <head>III. List of Names</head>
+               <p xml:id="p23" style="text-align: justify;"><ref target="https://digitalisate.sub.uni-hamburg.de/recherche/detail?tx_dlf%5Bdouble%5D=0&amp;tx_dlf%5Bid%5D=18000&amp;tx_dlf%5Bpage%5D=2&amp;tx_dlf_navigation%5Baction%5D=main&amp;tx_dlf_navigation%5Bcontroller%5D=Navigation&amp;cHash=ece370ca9f6125e16634ae0dcc3bb159">P.Hamb.graec. 61 recto</ref><note place="foot" xml:id="ftn11" n="11"><p style="text-align: justify;"> Falsely indicated as verso of the papyrus on the website.</p></note>		w 7.5 × h 12 cm		             3rd c. CE						                                        Oxyrhynchites</p>
+               <p xml:id="p24" style="text-align: justify;">The fragment preserves the lower left part of a column. At the bottom there is a margin of ca. 1.3 cm. The text is written along the fibres in a fast cursive hand. The script points to the third century CE.<note place="foot" xml:id="ftn12" n="12"><p style="text-align: justify;"> Cf. the handwriting in <ref target="https://papyri.info/current/15971">P.Oxy. 43 3092</ref> (217 CE); <ref target="https://papyri.info/current/9574">BGU 11 2040</ref> (223 CE).</p></note> The ink is partially faded. There is a vertical <seg style="font-style: italic;">kollesis</seg> on the left.</p>
+               <p xml:id="p25" style="text-align: justify;">The recto of the papyrus contains a list of male and female persons. Some of the names are typical of the Oxyrhynchite nome (see, e.g., below, note to ll. 9 and 12), pointing to an Oxyrhynchite provenance of this piece. All individuals are recorded with their patronymics. The purpose of the list is not clear. The other side of the papyrus, written by another hand, was reused for some notes regarding theft, published as IV (see below). Given the different nature of the texts preserved on the recto and verso of the papyrus, no connection between them can be established.</p>
+               <div type="epidoc" subtype="DDB">
+                  <div copyOf="#ed3" type="edition"/>
+                  <div copyOf="#trans3" type="translation"/>
+                  <div type="commentary">
+                     <note>
+                        <p xml:id="p26"><ref>3</ref> Γ̣έ̣μ̣ελλα: = <ref target="https://www.trismegistos.org/nam/detail.php?nam_id=6849">TM Nam 6849</ref>. This is the first attestation of the name that comes with certainty from Oxyrhynchites.</p>
+                     </note>
+                     <note>
+                        <p xml:id="p27"><ref>9</ref> Τ̣ααμόις: The attestations of this relatively rare female name (<ref target="https://www.trismegistos.org/nam/detail.php?nam_id=12320">TM Nam 12320</ref>) come from Oxyrhynchite texts.</p>
+                        <p xml:id="p28">Κοττ̣[: Κόττ̣[ου], Κοττ̣[άρου], Κοττ̣[αρίωνος], etc.</p>
+                     </note>
+                     <note>
+                        <p xml:id="p29"><ref>11</ref> ν̣ᾶ̣ς: We cannot match the remains with any known personal name.</p>
+                     </note>
+                     <note>
+                        <p xml:id="p30"><ref>12</ref> Σινθ̣ῶνις: The female personal name Σινθῶνις (<ref target="https://www.trismegistos.org/nam/detail.php?nam_id=12165">TM Nam 12165</ref>) occurs in Greek documents originating in the Oxyrhynchite nome.</p>
+                     </note>
+                  </div>
+               </div>
+            </div>
+            <div type="section">
+               <head>IV. Notes regarding Theft</head>
+               <p xml:id="p31" style="text-align: justify;"><ref target="https://digitalisate.sub.uni-hamburg.de/recherche/detail?tx_dlf%5Bid%5D=18000&amp;tx_dlf%5Bpage%5D=1&amp;cHash=bbb48f70f7a76f67367ec3ae2fc53b64">P.Hamb.graec. 61 verso</ref><note place="foot" xml:id="ftn13" n="13"><p style="text-align: justify;"> Falsely indicated as recto of the papyrus on the website.</p></note>		w 7.5 × h 12 cm		                   3rd c. CE						                                Oxyrhynchites</p>
+               <p xml:id="p32" style="text-align: justify;">The verso is written upside down in relation to the recto of the above papyrus (III). At the top there is a margin of ca. 1.3 cm; to the left, one of ca. 0.8 cm; and at the bottom, one of ca. 4.5 cm. The text is written across the fibres in a clear cursive hand with large, somewhat clumsy letters. The script points to the third century CE, as does that of the recto.<note place="foot" xml:id="ftn14" n="14"><p style="text-align: justify;"> Cf. the handwriting in <ref target="https://papyri.info/current/15389">P.Oxy. 50 3567</ref> (252 CE); <ref target="https://papyri.info/current/15027">SPP 20 70</ref> (261 CE); <ref target="https://papyri.info/current/128902">P.Oxy. 75 5061</ref> (278 CE).</p></note> For the provenance of the papyrus, see above (III).</p>
+               <p xml:id="p33" style="text-align: justify;">It is difficult to determine the precise nature of this document. εἶπεν (l. 4) is used as a formulaic introductory verb in reports of proceedings from the beginning of the second century CE until the beginning of the third century.<note place="foot" xml:id="ftn15" n="15"><p style="text-align: justify;"> See <ref target="https://papyri.info/biblio/6855?q">Coles 1966</ref>: 40–42.</p></note> Nevertheless, the presence of this verb alone is insufficient to characterise the text as a report of proceedings. Rather, our papyrus probably preserves notes concerning a case of theft, which presumably belonged to an advocate<note place="foot" xml:id="ftn16" n="16"><p style="text-align: justify;"> Cf. <ref target="https://papyri.info/current/10528/?q=PHRASE:(notes)&amp;rows%3D3%26start%3D17%26fl%3Did%2Ctitle%26fq%3Dseries_led_path%3A*%3B*%3B*%3B*%26fq%3Dmetadata%3A%28notes%29%26fq%3Dcollection%3Acurrent%26sort%3Dseries%2Basc%2Cvolume%2Basc%2Citem%2Basc&amp;p=18&amp;t=80">P.Col. 7 174</ref> (ca. 325–350 [342?] CE).</p></note> or were intended for use in a petition. In either case, these notes contributed to the formulation of the <seg style="font-style: italic;">narratio</seg> of the facts.</p>
+               <p xml:id="p34" style="text-align: justify;">Our text begins with a reference to perjury and an oath, most probably concerning a πορφύρα (l. 1). This may constitute the testimony of a witness or the deposition of a deponent other than the one commencing in l. 4. According to the deposition (εἶπεν) of the latter, a theft has been committed (ll. 7–9: τὰ ὑπολελιμμέν̣[α -ca.?- ] | ἔκλεψεν. | διὰ τ̣ὴν κλοπήν), probably by the same individual. The act of theft may have taken place in a workshop containing dyestuff and materials related to weaving (l. 1: πορφύρα[ς; l. 5: τὰ λίνα). Furthermore, the scribe seems to have divided the part of the deposition describing the wrongdoings in two sections. The end of each section is marked by a verb denoting the type of the wrongdoing (see l. 6 ἀνέρηξεν; l. 8 ἔκλεψεν) and a vacant space afterwards. The fact that the deponent was able to send (?) officials (ll. 9–10: ]|λαμ̣εν δημίους) on account of the theft (l. 9: διὰ τ̣ὴν κλοπήν) may suggest that he held an official position, and that he speaks on behalf of his fellow officials of the same rank, as indicated by the use of the first-person plural.<note place="foot" xml:id="ftn17" n="17"><p style="text-align: justify;"> As in the section of a report of proceedings in which an instruction by the presiding official is introduced; see <ref target="https://papyri.info/biblio/6855?q">Coles 1966</ref>: 47–48.</p></note></p>
+               <p xml:id="p35" style="text-align: justify;">The theft of various objects was a common subject of petitions of the Roman period.<note place="foot" xml:id="ftn18" n="18"><p style="text-align: justify;"> See, e.g., <ref target="https://papyri.info/biblio/84506?q">Bryen 2013</ref>: 130–131.</p></note> Textiles were considered especially valuable and were frequently the object of theft during the same period.<note place="foot" xml:id="ftn19" n="19"><p style="text-align: justify;"> See, e.g., <ref target="https://papyri.info/biblio/59104?q">Drexhage 1988</ref>: 978–986.</p></note></p>
+               <div type="epidoc" subtype="DDB">
+                  <div copyOf="#ed4" type="edition"/>
+                  <div copyOf="#trans4" type="translation"/>
+                  <div type="commentary">
+                     <note>
+                        <p xml:id="p36"><ref>1–2</ref> ἐπὶ τῆς πορφύρα[ς -ca.?- ] | χυ̣δέας (<seg style="font-style: italic;">l</seg>. χυδαίας) ἐπιορκη̣σ[: One possible meaning of ἐπί + genitive here is “concerning”; cf. LSJ9, s.v. Α. III. 4. The lacuna in l. 1 probably contained a participle or a reference to another item linked with χυ̣δέας.</p>
+                        <p xml:id="p37">It is uncertain whether πορφύρα refers to the purple dye itself or to a textile dyed purple. On πορφύρα in general, see <ref target="https://papyri.info/biblio/79273?q">Droß-Krüpe 2011</ref>: 33–34; on purple and its various kinds, see <ref target="https://papyri.info/biblio/102694">Bogensperger 2017</ref> and on purple in documentary papyri, see <ref target="https://papyri.info/biblio/67108?q=worp+1997">Worp 1997</ref>.</p>
+                        <p xml:id="p38">The adjective χυδαῖος occurs in <ref target="https://papyri.info/current/32376">P.Haun. 2 20</ref>.7 (4th/5th c. CE) and <ref target="https://papyri.info/hgv/35374">P.Erl. 111</ref>.15 (5th/6th c. CE) with the sense “common” and “geringwertig” respectively; cf. also WB 2, s.v.: “in Mengeausgegossen”, “gemein”, “gering”. For adjectives in -αιος, which also exhibit an additional feminine ending, see <ref target="https://papyri.info/biblio/9657"><seg style="text-decoration: underline;">Gignac, Gram. 2</seg></ref>, 107, 109. Given the meaning of the adjective, it seems unlikely that it accompanies the following word, derived from ἐπιορκέω. On common purple (κοινοπόρφυρος), see <ref target="https://papyri.info/biblio/102694">Bogensperger 2017</ref>: 240. </p>
+                        <p xml:id="p39">The possible sequence of -σε̣ at the end of l. 2 is comparable to that of ὤμοσε.</p>
+                     </note>
+                     <note>
+                        <p xml:id="p40"><ref>3</ref> ὤμοσε εἰς γ τόπους: It cannot be excluded that a semicolon should be placed after the verb marking the end of the sentence. In that case, ὤμοσε would be understood as an introductory verb, with the phrase εἰς γ τόπους marking the opening of the oath. The use of ὤμοσε with εἰς τόπους is unattested. It is uncertain whether τόποι refers to places or to authorities; cf. WB 2, s.v.</p>
+                     </note>
+                     <note>
+                        <p xml:id="p41"><ref>4</ref> εἶπεν: The subject of εἶπεν may have been a police official (e.g. εἰρηνάρχης) or another person (e.g. ῥήτωρ) reporting the acts of the wrongdoer.</p>
+                     </note>
+                     <note>
+                        <p xml:id="p42"><ref>5</ref> τὰ λίνα [: If the reference is to linen cloths, it should be noted that the thief stole valuable clothing, since linen was more expensive than wool.</p>
+                     </note>
+                     <note>
+                        <p xml:id="p43"><ref>6</ref> ἀνέρηξεν (<seg style="font-style: italic;">l</seg>. ἀνέρρηξεν): This is the second attestation of ἀναρρήγνυμι according to papyri.info. For its other occurrence, see <ref target="https://papyri.info/current/47299/?q=SUBSTRING:(%CE%B1%CE%BD%CE%B1%CF%81%CF%81%CE%B7%CE%BE%CE%B1%CE%BD%CF%84%CE%B5%CF%83)&amp;rows%3D2%26start%3D0%26fl%3Did%2Ctitle%26fq%3Dseries_led_path%3A*%3B*%3B*%3B*%26fq%3Dtranscription_ngram_ia%3A%28%CE%B1%CE%BD%CE%B1%CF%81%CF%81%CE%B7%CE%BE%CE%B1%CE%BD%CF%84%CE%B5%CF%83%29%26fq%3Dcollection%3Acurrent%26sort%3Dseries%2Basc%2Cvolume%2Basc%2Citem%2Basc&amp;p=0&amp;t=0">P.Heid. 8 421</ref>.11–12 (ca. 201 or 177 BCE). The object of ἀνέρηξεν, which should refer either to a building or to a door, must be sought in the lacuna of l. 5. Other compounds of ῥήγνυμι, such as διαρρήγνυμι, are used in similar contexts; cf., e.g., <ref target="https://papyri.info/current/22563/?q=SUBSTRING:(%CE%B4%CE%B9%CE%B5%CF%81%CF%81%CE%B7%CE%BE)&amp;rows%3D3%26start%3D1%26fl%3Did%2Ctitle%26fq%3Dseries_led_path%3A*%3B*%3B*%3B*%26fq%3Dtranscription_ngram_ia%3A%28%CE%B4%CE%B9%CE%B5%CF%81%CF%81%CE%B7%CE%BE%29%26fq%3Dcollection%3Acurrent%26sort%3Dseries%2Basc%2Cvolume%2Basc%2Citem%2Basc&amp;p=2&amp;t=4">P.Oxy. 60 4082</ref>.8 (330 CE). However, the possibility that ἀνέρηξεν here means “to tear a garment”, as διαρρήγνυμι does in certain cases, cannot be entirely excluded.</p>
+                     </note>
+                     <note>
+                        <p xml:id="p44"><ref>9–10</ref> ]|λαμ̣εν: E.g. ἀπεστεί]|λαμ̣εν. The plural subject of the verb may be the presiding officials responsible for administering justice in cases of theft.</p>
+                     </note>
+                     <note>
+                        <p xml:id="p45"><ref>10</ref> δημίους: This is only the third attestation of the word in the documentary papyri; cf. <ref target="https://papyri.info/current/79192/?q=SUBSTRING:(%23%CE%B4%CE%B7%CE%BC%CE%B9%CE%BF)&amp;rows%3D3%26start%3D27%26fl%3Did%2Ctitle%26fq%3Dseries_led_path%3A*%3B*%3B*%3B*%26fq%3Dtranscription_ngram_ia%3A%28%23%CE%B4%CE%B7%CE%BC%CE%B9%CE%BF%29%26fq%3Dcollection%3Acurrent%26sort%3Dseries%2Basc%2Cvolume%2Basc%2Citem%2Basc&amp;p=28&amp;t=35">SB 22 15723</ref>.3 (late 6th c. CE), where it indicates a public executioner (for this meaning cf. also LSJ9, s.v. II); <ref target="https://papyri.info/current/38342/?q=SUBSTRING:(%23%CE%B4%CE%B7%CE%BC%CE%B9%CE%BF)&amp;rows%3D3%26start%3D1%26fl%3Did%2Ctitle%26fq%3Dseries_led_path%3A*%3B*%3B*%3B*%26fq%3Dtranscription_ngram_ia%3A%28%23%CE%B4%CE%B7%CE%BC%CE%B9%CE%BF%29%26fq%3Dcollection%3Acurrent%26sort%3Dseries%2Basc%2Cvolume%2Basc%2Citem%2Basc&amp;p=2&amp;t=35">O.Ashm.Shelt. 51</ref>.3 (6th c. CE), where the word is attested in a list of officials. The precise nature of this official position remains unknown; cf. WB 1, s.v.: “Beamter unbekannter Art”. There appears to be a horizontal stroke above δ, which could theoretically indicate a numeral (δ). However, this is ruled out by the letters that follow δ (ημιουϲ).</p>
+                     </note>
+                     <note>
+                        <p xml:id="p46"><ref>11</ref> π̣ολλάκι ἔχων: A change of subject is noted here, since the perpetrator of the theft is the subject of ἔχων. The presence of π̣ολλάκι seems to indicate that he had repeatedly commitτed acts of wrongdoing.</p>
+                     </note>
+                  </div>
+               </div>
+            </div>
+            <div type="section">
+               <head>V. Nomination of Comarchs</head>
+               <p xml:id="p47" style="text-align: justify;"><ref target="https://digitalisate.sub.uni-hamburg.de/recherche/detail?tx_dlf%5Bid%5D=27103&amp;tx_dlf%5Bpage%5D=1&amp;cHash=ba011c16ea145560ed9c11ebb4f848a1">P.Hamb.graec. 219</ref>			w 6.1 × h 6.3 cm	     July/August 263 CE								              Arsinoites (?)</p>
+               <p xml:id="p48" style="text-align: justify;">The papyrus is broken off at the top, bottom and the largest part of the left side. The writing reaches the right edge, and the first line maintains the original width of the sheet. The papyrus was folded vertically at least three times. The text is written along the fibres in a clear cursive hand. The back is blank.</p>
+               <p xml:id="p49" style="text-align: justify;">The <seg style="font-style: italic;">terminus post quem</seg> for the writing is the reintroduction of the comarchs (see below, note to l. 3), while the reference to the eleventh regnal year (l. 5) dates the text to the reign of Gallienus (263/4 CE). The document is likely to have been drawn up in the months immediately preceding the start of the next civil year (eleventh), i.e., in July or August of 263, since nominations to the comarchy were submitted before Thoth 1 (see P.Col. 10 281, introd.). As for the provenance of the papyrus, the formula in ll. 5–8 indicates that the document comes from the Arsinoite rather than the Oxyrhynchite nome.</p>
+               <p xml:id="p50" style="text-align: justify;">Some officials, whose title is no longer preserved, inform another official of the appointment of certain Aurelii to serve as comarchs for a particular year. From parallel texts, we know that such nominations were submitted by the comarchs to the strategos. The missing upper part of the text would have contained the comarchs’ patronymics as well as the village where they served. We would also expect a main verb such as δίδομεν (“we nominate”), which is regularly paired with προσαγγέλλομεν in the Arsinoite nome. The phrase ἀ̣νθ’ ἑαυτῶν (l. 2) indicates that the nominators nominate their own successors (cf., e.g., <ref target="https://papyri.info/hgv/23534">P.Flor. 1 2 Col. 9</ref>, 265 CE; <ref target="https://papyri.info/current/13072">P.Sakaon 52</ref>, 326 CE). The expected number of nominees is two. The extent of the missing lower part of the text cannot be determined with certainty. It may have contained some or all of the following information: the nominees’ names, patronymics and/or matronymics, ages and places of residence, the size of their property holdings, the date of nomination, and the names of the comarchs who acted as nominators. The act of submitting the nomination was expressed by ἐπιδέδωκα/ἐπιδεδώκαμεν, followed, where applicable, by the name of a scribe acting on behalf of the illiterate nominators.</p>
+               <p xml:id="p51" style="text-align: justify;">Other papyri which preserve exclusively nominations of comarchs are <ref target="https://papyri.info/hgv/15942">P.Oxy. 44 3178</ref> (248 CE); <ref target="https://papyri.info/hgv/23534">P.Flor. 1 2 Col. 9</ref> and <ref target="https://papyri.info/hgv/23535">10</ref> (265 CE); <ref target="https://www.papyri.info/current/10334?rows%3D3%26start%3D25653%26fl%3Did%2Ctitle%26fq%3Dearliest_date%3A%5B37%2BTO%2B2499%5D%26fq%3Dcollection%3Acurrent%26sort%3Dseries%2Basc%2Cvolume%2Basc%2Citem%2Basc&amp;p=25654&amp;t=64395">P.Cair.Isid. 125</ref> (308 CE); <ref target="https://papyri.info/apis/gothenburg.apis.11">P.Got. 5</ref> (318 CE); <ref target="https://papyri.info/hgv/19062">SB 6 9544</ref> (321 CE; see BL 7.210); <ref target="https://papyri.info/current/13072">P.Sakaon 52</ref> (326 CE).</p>
+               <div type="epidoc" subtype="DDB">
+                  <div copyOf="#ed5" type="edition"/>
+                  <div copyOf="#trans5" type="translation"/>
+                  <div type="commentary">
+                     <note>
+                        <p xml:id="p52"><ref>2–3</ref> ἀ̣νθ’ ἑαυτῶν εἰς τὴν | [αὐ]τ̣ὴν κωμαρχίαν: Cf. <ref target="https://papyri.info/current/23535">P.Flor. 1 2 Col. 10</ref>.267–269 (265 CE) δ[ίδ]ομεν καὶ προσα[γ]γέλλομεν τοὺς ὑπογεγραμ|[μέ]νους ἀνθ’ ἡμῶν εἰς τὴν αὐτὴν κωμαρ|χείαν (<seg style="font-style: italic;">l</seg>. -χίαν) κτλ.; <ref target="https://papyri.info/current/13072">P.Sakaon 52</ref>.9–12 (326 CE) δίδομεν κ[α]ὶ προσαγγέλ|λ̣ο̣[με]ν̣ ἀνθ’ ἑ̣αυτῶν τῷ ἰδίῳ | ἡμῶν κι[νδ]ύνῳ εἰς τὴν αὐ|τ̣ὴ̣ν κ̣ω̣μ̣α̣ρχίαν κτλ.</p>
+                     </note>
+                     <note>
+                        <p xml:id="p53"><ref>3</ref> κωμαρχίαν: Comarchs were reintroduced into Egypt, replacing κωμογραμματεῖς, between 245 and 247/8 CE; see <ref target="https://papyri.info/biblio/51055?q">Thomas 1975</ref>: 115, 118. On the office, see <ref target="https://papyri.info/biblio/7508?q">Mißler 1970</ref>; P.Köln 6 281, introd.; <ref target="https://papyri.info/biblio/14864?q">Lewis 1997</ref>: 34–35.</p>
+                     </note>
+                     <note>
+                        <p xml:id="p54"><ref>5–8</ref> τοὺς ὑπογε|[γραμμ]έ̣νους ὄντας | [εὐπόρου]ς̣ καὶ ἐπιτηδίου|[ς (<seg style="font-style: italic;">l</seg>. -δείους). εἰσὶ δέ: For the restored parts of these lines, cf., e.g., <ref target="https://papyri.info/hgv/12031">P.Mich. 9 536</ref>.10–11 (185 CE, Arsinoites); <ref target="https://papyri.info/current/15354">P.Oxy. 51 3621</ref>.10–11 (329 CE, Oxyrhynchus); <ref target="https://papyri.info/current/17541">PSI 10 1106</ref>.11–13 (336 CE, Oxyrhynchites). An alternative restoration would be the transitional clause ἔστι δέ; cf., e.g., <ref target="https://papyri.info/hgv/8759">P.Petaus 52</ref>.7 (185–186 CE); <ref target="https://www.papyri.info/current/22860?rows%3D3%26start%3D20670%26fl%3Did%2Ctitle%26fq%3Dearliest_date%3A%5B167%2BTO%2B2499%5D%26fq%3Dcollection%3Acurrent%26sort%3Dseries%2Basc%2Cvolume%2Basc%2Citem%2Basc&amp;p=20671&amp;t=43710">P.Lond. 3 1247</ref>.17 (345 CE); <ref target="https://papyri.info/hgv/15297">P.Prag. 1 15</ref>.12 (353 CE).</p>
+                     </note>
+                     <note>
+                        <p xml:id="p55"><ref>8</ref> Αὐρ]ήλιοι: Cf., e.g., <ref target="https://papyri.info/current/23533">P.Flor. 1 2 Col. 8</ref>.215 (265 CE); <ref target="https://papyri.info/current/22182">P.Oxy. 19 2232</ref>.11 (316 CE); <ref target="https://papyri.info/current/17541">PSI 10 1106</ref>.13 (336 CE); <ref target="https://papyri.info/current/21644">P.Oxy. 62 4344</ref>.14 (342 CE); <ref target="https://papyri.info/current/21628">P.Oxy. 61 4129</ref>.18 (358 CE).</p>
+                     </note>
+                  </div>
+               </div>
+               <div type="bibliography">
+                  <listBibl>
+                     <bibl>
+                        <ref target="https://papyri.info/biblio/80605?q">Armoni, Ch. (2012)</ref> Studien zur Verwaltung des Ptolemäischen Ägypten: Das Amt des Basilikos Grammateus. Paderborn – München – Wien – Zürich.</bibl>
+                     <bibl>
+                        <ref target="https://papyri.info/biblio/67305?q">Bogaert, R. (1998)</ref> “Liste géographique des banques et des banquiers de l’Égypte ptolémaïque,” ZPE 120: 165–202.</bibl>
+                     <bibl>
+                        <ref target="https://papyri.info/biblio/102694">Bogensperger, I. (2017)</ref> “Purple and its Various Kinds in Documentary Papyri,” in S. Gaspa, C. Michel, and M.-L. Nosch (eds), Textile Terminologies from the Orient to the Mediterranean and Europe, 1000 BC to 1000 AD. Lincoln: 235–249.</bibl>
+                     <bibl>
+                        <ref target="https://papyri.info/biblio/84506?q=bryen">Bryen, A.Z. (2013)</ref> Violence in Roman Egypt: A Study in Legal Interpretation. Philadelphia.</bibl>
+                     <bibl>
+                        <ref target="https://papyri.info/biblio/45868?q">Cadell, H. (1966)</ref> “Problèmes relatifs au sel dans la documentation papyrologique,” in Atti dell’XI Congresso Internazionale di Papirologia. Milano, 2–8 settembre 1965. Milano: 272–285.</bibl>
+                     <bibl>
+                        <ref target="https://papyri.info/biblio/62970?q">Clarysse, W. (1993)</ref> “Egyptian Scribes writing Greek,” CdÉ 68: 186–201.</bibl>
+                     <bibl>
+                        <ref target="https://papyri.info/biblio/6855?q=coles">Coles, R.A. (1966)</ref> Reports of Proceedings in Papyri. Bruxelles.</bibl>
+                     <bibl>
+                        <ref target="https://papyri.info/biblio/72777?q">Dickey, E. (2004)</ref> “Literal and extended use of kinship terms in documentary papyri,” Mnemosyne 57: 131–176.</bibl>
+                     <bibl>
+                        <ref target="https://papyri.info/biblio/59104?q">Drexhage, H.-J. (1988)</ref> “Eigentumsdelikte im römischen Ägypten (1.–3. Jh. n. Chr.). Ein Beitrag zur Wirtschaftsgeschichte,” ANRW II, 10.1: 952–1004.</bibl>
+                     <bibl>
+                        <ref target="https://papyri.info/biblio/79273?q">Droß-Krüpe, K. (2011)</ref> Wolle – Weber – Wirtschaft. Die Textilproduktion der römischen Kaiserzeit im Spiegel der papyrologischen Überlieferung. Wiesbaden.</bibl>
+                     <bibl>
+                        <ref target="https://papyri.info/biblio/96031?q">Essler, H. (2021)</ref> “Zur Entstehung der Hamburger Papyrussammlung,” APF 67: 166–208.</bibl>
+                     <bibl>
+                        <ref target="https://papyri.info/biblio/14864?q">Lewis, N. (1997</ref>
+                        <ref target="https://papyri.info/biblio/14864?q">2</ref>
+                        <ref target="https://papyri.info/biblio/14864?q">)</ref> The Compulsory Public Services of Roman Egypt. Firenze.</bibl>
+                     <bibl>
+                        <ref target="https://papyri.info/biblio/71260?q=illegal+salt">McGing, B.C. (2002)</ref> “Illegal salt in the Lycopolite nome,” APF 48: 42–66.</bibl>
+                     <bibl>
+                        <ref target="https://papyri.info/biblio/7508?q">Mißler, H.E.L. (1970)</ref> Der Komarch. Ein Beitrag zur Dorfverwaltung im ptolemäischen, römischen und byzantinischen Ägypten. Marburg.</bibl>
+                     <bibl>
+                        <ref target="https://papyri.info/biblio/97520?q">Nachtergaele, D. (2023)</ref> The Formulaic Language of the Greek Private Papyrus Letters. Leuven.</bibl>
+                     <bibl>
+                        <ref target="https://papyri.info/biblio/54529">Pestman, P.W. et al. (1981)</ref> A Guide to the Zenon Archive. Lists and Surveys. Leiden.</bibl>
+                     <bibl>
+                        <ref target="https://papyri.info/biblio/95860">Sarri, A. (2018)</ref> Material Aspects of Letter Writing in the Graeco-Roman World: 500 BC–AD 300. Berlin – Boston.</bibl>
+                     <bibl>
+                        <ref target="https://papyri.info/biblio/72235">Sosin, J.D. and Manning, J.G. (2003)</ref> “Palaeography and Bilingualism: P. Duk. inv. 320 and 675,” CdÉ 78: 202–210.</bibl>
+                     <bibl>
+                        <ref target="https://papyri.info/biblio/51055?q">Thomas, J.D. (1975)</ref> “The Introduction of Dekaprotoi and Comarchs into Egypt in the Third Century CE,” ZPE 19: 111–119.</bibl>
+                     <bibl>
+                        <ref target="https://papyri.info/biblio/67108?q=worp+1997">Worp, K.A. (1997)</ref> “On the Meaning of πορφύρα / πορφύριον in Greek Documentary Papyri,” MBAH 16: 57–66.</bibl>
+                  </listBibl>
+               </div>
+            </div>
+            <div type="bibliography">
+               <listBibl>
+                  <bibl>
+                     <ref target="https://papyri.info/biblio/80605?q">Armoni, Ch. (2012)</ref> Studien zur Verwaltung des Ptolemäischen Ägypten: Das Amt des Basilikos Grammateus. Paderborn – München – Wien – Zürich.</bibl>
+                  <bibl>
+                     <ref target="https://papyri.info/biblio/67305?q">Bogaert, R. (1998)</ref> “Liste géographique des banques et des banquiers de l’Égypte ptolémaïque,” ZPE 120: 165–202.</bibl>
+                  <bibl>
+                     <ref target="https://papyri.info/biblio/102694">Bogensperger, I. (2017)</ref> “Purple and its Various Kinds in Documentary Papyri,” in S. Gaspa, C. Michel, and M.-L. Nosch (eds), Textile Terminologies from the Orient to the Mediterranean and Europe, 1000 BC to 1000 AD. Lincoln: 235–249.</bibl>
+                  <bibl>
+                     <ref target="https://papyri.info/biblio/84506?q=bryen">Bryen, A.Z. (2013)</ref> Violence in Roman Egypt: A Study in Legal Interpretation. Philadelphia.</bibl>
+                  <bibl>
+                     <ref target="https://papyri.info/biblio/45868?q">Cadell, H. (1966)</ref> “Problèmes relatifs au sel dans la documentation papyrologique,” in Atti dell’XI Congresso Internazionale di Papirologia. Milano, 2–8 settembre 1965. Milano: 272–285.</bibl>
+                  <bibl>
+                     <ref target="https://papyri.info/biblio/62970?q">Clarysse, W. (1993)</ref> “Egyptian Scribes writing Greek,” CdÉ 68: 186–201.</bibl>
+                  <bibl>
+                     <ref target="https://papyri.info/biblio/6855?q=coles">Coles, R.A. (1966)</ref> Reports of Proceedings in Papyri. Bruxelles.</bibl>
+                  <bibl>
+                     <ref target="https://papyri.info/biblio/72777?q">Dickey, E. (2004)</ref> “Literal and extended use of kinship terms in documentary papyri,” Mnemosyne 57: 131–176.</bibl>
+                  <bibl>
+                     <ref target="https://papyri.info/biblio/59104?q">Drexhage, H.-J. (1988)</ref> “Eigentumsdelikte im römischen Ägypten (1.–3. Jh. n. Chr.). Ein Beitrag zur Wirtschaftsgeschichte,” ANRW II, 10.1: 952–1004.</bibl>
+                  <bibl>
+                     <ref target="https://papyri.info/biblio/79273?q">Droß-Krüpe, K. (2011)</ref> Wolle – Weber – Wirtschaft. Die Textilproduktion der römischen Kaiserzeit im Spiegel der papyrologischen Überlieferung. Wiesbaden.</bibl>
+                  <bibl>
+                     <ref target="https://papyri.info/biblio/96031?q">Essler, H. (2021)</ref> “Zur Entstehung der Hamburger Papyrussammlung,” APF 67: 166–208.</bibl>
+                  <bibl>
+                     <ref target="https://papyri.info/biblio/14864?q">Lewis, N. (1997</ref>
+                     <ref target="https://papyri.info/biblio/14864?q">2</ref>
+                     <ref target="https://papyri.info/biblio/14864?q">)</ref> The Compulsory Public Services of Roman Egypt. Firenze.</bibl>
+                  <bibl>
+                     <ref target="https://papyri.info/biblio/71260?q=illegal+salt">McGing, B.C. (2002)</ref> “Illegal salt in the Lycopolite nome,” APF 48: 42–66.</bibl>
+                  <bibl>
+                     <ref target="https://papyri.info/biblio/7508?q">Mißler, H.E.L. (1970)</ref> Der Komarch. Ein Beitrag zur Dorfverwaltung im ptolemäischen, römischen und byzantinischen Ägypten. Marburg.</bibl>
+                  <bibl>
+                     <ref target="https://papyri.info/biblio/97520?q">Nachtergaele, D. (2023)</ref> The Formulaic Language of the Greek Private Papyrus Letters. Leuven.</bibl>
+                  <bibl>
+                     <ref target="https://papyri.info/biblio/54529">Pestman, P.W. et al. (1981)</ref> A Guide to the Zenon Archive. Lists and Surveys. Leiden.</bibl>
+                  <bibl>
+                     <ref target="https://papyri.info/biblio/95860">Sarri, A. (2018)</ref> Material Aspects of Letter Writing in the Graeco-Roman World: 500 BC–AD 300. Berlin – Boston.</bibl>
+                  <bibl>
+                     <ref target="https://papyri.info/biblio/72235">Sosin, J.D. and Manning, J.G. (2003)</ref> “Palaeography and Bilingualism: P. Duk. inv. 320 and 675,” CdÉ 78: 202–210.</bibl>
+                  <bibl>
+                     <ref target="https://papyri.info/biblio/51055?q">Thomas, J.D. (1975)</ref> “The Introduction of Dekaprotoi and Comarchs into Egypt in the Third Century CE,” ZPE 19: 111–119.</bibl>
+                  <bibl>
+                     <ref target="https://papyri.info/biblio/67108?q=worp+1997">Worp, K.A. (1997)</ref> “On the Meaning of πορφύρα / πορφύριον in Greek Documentary Papyri,” MBAH 16: 57–66.</bibl>
+               </listBibl>
+            </div>
+         </div>
+      </body>
+   </text>
+   <TEI>
+      <teiHeader>
+         <fileDesc>
+            <titleStmt>
+               <title/>
+            </titleStmt>
+            <publicationStmt>
+               <authority>Papyri.info</authority>
+               <idno type="TM"/>
+               <idno type="HGV"/>
+            </publicationStmt>
+            <sourceDesc>
+               <msDesc>
+                  <msIdentifier>
+                     <repository/>
+                     <idno type="invNo"/>
+                  </msIdentifier>
+                  <history/>
+               </msDesc>
+            </sourceDesc>
+         </fileDesc>
+         <encodingDesc>
+            <p>This file encoded to comply with EpiDoc Guidelines and Schema version 8</p>
+         </encodingDesc>
+         <profileDesc>
+            <langUsage>
+               <language ident="fr">Französisch</language>
+               <language ident="en">Englisch</language>
+               <language ident="de">Deutsch</language>
+               <language ident="it">Italienisch</language>
+               <language ident="es">Spanisch</language>
+               <language ident="la">Latein</language>
+               <language ident="el">Griechisch</language>
+            </langUsage>
+         </profileDesc>
+      </teiHeader>
+      <text>
+         <body>
+            <div type="bibliography" subtype="principalEdition"/>
+         </body>
+      </text>
+   </TEI>
+   <TEI xml:lang="en">
+      <teiHeader>
+         <fileDesc>
+            <titleStmt>
+               <title/>
+            </titleStmt>
+            <publicationStmt>
+               <authority>Duke Collaboratory for Classics Computing (DC3)</authority>
+               <idno type="filename"/>
+               <idno type="ddb-hybrid"/>
+               <idno type="HGV"/>
+               <idno type="TM"/>
+               <availability>
+                  <p>© Duke Databank of Documentary Papyri. This work is licensed under a
+                <ref type="license" target="http://creativecommons.org/licenses/by/3.0/">Creative 
+                  Commons Attribution 3.0 License</ref>.</p>
+               </availability>
+            </publicationStmt>
+            <sourceDesc>
+               <p/>
+            </sourceDesc>
+         </fileDesc>
+         <profileDesc>
+            <langUsage>
+               <language ident="en">English</language>
+               <language ident="grc">Greek</language>
+               <language ident="la">Latin</language>
+            </langUsage>
+         </profileDesc>
+      </teiHeader>
+      <text>
+         <body>
+            <head xml:lang="en"/>
+            <div xml:id="ed1" xml:lang="grc" type="edition" xml:space="preserve">
+<div n="r" type="textpart"><ab>
+1 Ἀξάπης Νικά
+<lb n="2" break="no"/>νορι χαίρειν.
+<lb n="3"/>καλῶς ποιήσεις
+<lb n="4"/>δοὺς Ὥρωι Πε-
+<lb n="5"/>τεμούνι<unclear>ος</unclear>
+<lb n="6"/>ὥστε τ<unclear>οῖ</unclear>ς
+<lb n="7"/>γραμμ<unclear>ατεῦσ</unclear>ι
+<lb n="8"/>τ<gap reason="illegible" quantity="1" unit="character"/><gap reason="lost" atLeast="15" atMost="6" unit="character"/>ν<gap reason="illegible" atLeast="1" atMost="2" unit="character"/>
+<lb n="9"/><gap reason="illegible" quantity="1" unit="character"/><gap reason="lost" quantity="10" unit="character" precision="low"/>
+<lb n="9"/><gap reason="lost" extent="unknown" unit="line"/> </ab></div>
+<div n="v" type="textpart"><ab>
+<lb n="10"/>Νικά<supplied reason="lost">νορι</supplied> </ab></div></div>
+         </body>
+      </text>
+   </TEI>
+   <TEI xml:lang="en">
+      <teiHeader>
+         <fileDesc>
+            <titleStmt>
+               <title type="main"/>
+            </titleStmt>
+            <publicationStmt>
+               <authority>Duke Collaboratory for Classics Computing (DC3)</authority>
+               <idno type="filename"/>
+               <idno type="TM"/>
+               <idno type="HGV"/>
+               <availability>
+                  <p>© Heidelberger Gesamtverzeichnis der griechischen Papyrusurkunden Ägyptens. This work is licensed under 
+                a <ref target="http://creativecommons.org/licenses/by/3.0/" type="license">Creative Commons Attribution 3.0 License</ref>.</p>
+               </availability>
+            </publicationStmt>
+            <sourceDesc>
+               <p>The contents of this document are generated from SOSOL.</p>
+            </sourceDesc>
+         </fileDesc>
+         <profileDesc>
+            <langUsage>
+               <language ident="fr">Französisch</language>
+               <language ident="en">Englisch</language>
+               <language ident="de">Deutsch</language>
+               <language ident="it">Italienisch</language>
+               <language ident="es">Spanisch</language>
+               <language ident="la">Latein</language>
+               <language ident="el">Griechisch</language>
+               <language ident="ar">Arabisch</language>
+            </langUsage>
+         </profileDesc>
+      </teiHeader>
+      <text>
+         <body>
+            <div xml:id="trans1" xml:lang="en" type="translation" xml:space="preserve"><p>
+Axapes to Nikanor, greetings. You will do well to give to Horos, son of Petemounis, for the scribes … Back: To Nikanor.
+</p></div>
+         </body>
+      </text>
+   </TEI>
+   <TEI>
+      <teiHeader>
+         <fileDesc>
+            <titleStmt>
+               <title/>
+            </titleStmt>
+            <publicationStmt>
+               <authority>Papyri.info</authority>
+               <idno type="TM"/>
+               <idno type="HGV"/>
+            </publicationStmt>
+            <sourceDesc>
+               <msDesc>
+                  <msIdentifier>
+                     <repository/>
+                     <idno type="invNo"/>
+                  </msIdentifier>
+                  <history/>
+               </msDesc>
+            </sourceDesc>
+         </fileDesc>
+         <encodingDesc>
+            <p>This file encoded to comply with EpiDoc Guidelines and Schema version 8</p>
+         </encodingDesc>
+         <profileDesc>
+            <langUsage>
+               <language ident="fr">Französisch</language>
+               <language ident="en">Englisch</language>
+               <language ident="de">Deutsch</language>
+               <language ident="it">Italienisch</language>
+               <language ident="es">Spanisch</language>
+               <language ident="la">Latein</language>
+               <language ident="el">Griechisch</language>
+            </langUsage>
+         </profileDesc>
+      </teiHeader>
+      <text>
+         <body>
+            <div type="bibliography" subtype="principalEdition"/>
+         </body>
+      </text>
+   </TEI>
+   <TEI xml:lang="en">
+      <teiHeader>
+         <fileDesc>
+            <titleStmt>
+               <title/>
+            </titleStmt>
+            <publicationStmt>
+               <authority>Duke Collaboratory for Classics Computing (DC3)</authority>
+               <idno type="filename"/>
+               <idno type="ddb-hybrid"/>
+               <idno type="HGV"/>
+               <idno type="TM"/>
+               <availability>
+                  <p>© Duke Databank of Documentary Papyri. This work is licensed under a
+                <ref type="license" target="http://creativecommons.org/licenses/by/3.0/">Creative 
+                  Commons Attribution 3.0 License</ref>.</p>
+               </availability>
+            </publicationStmt>
+            <sourceDesc>
+               <p/>
+            </sourceDesc>
+         </fileDesc>
+         <profileDesc>
+            <langUsage>
+               <language ident="en">English</language>
+               <language ident="grc">Greek</language>
+               <language ident="la">Latin</language>
+            </langUsage>
+         </profileDesc>
+      </teiHeader>
+      <text>
+         <body>
+            <head xml:lang="en"/>
+            <div xml:id="ed2" xml:lang="grc" type="edition" xml:space="preserve"><ab>
+<lb n="1"/>Ἰ<supplied reason="lost">ο</supplied><unclear>υ</unclear>λία <supplied reason="lost">Ἰ</supplied>ουλια<gap reason="illegible" quantity="1" unit="character"/><gap reason="lost" extent="unknown" unit="character"/> <supplied reason="lost">χαίρειν</supplied>
+<lb n="2"/>καὶ διὰ παντὸ<unclear>ς</unclear> <supplied reason="lost">ὑγιαίνειν.</supplied> <gap reason="lost" extent="unknown" unit="character"/>
+<lb n="3"/>ἀναγκαῖον ἡγη<supplied reason="lost">σάμην</supplied> <gap reason="lost" extent="unknown" unit="character"/> <supplied reason="lost">σε ἀσ</supplied>
+<lb n="4" break="no"/>πάσεσθαι. οὐκ<unclear>ε</unclear><gap reason="lost" extent="unknown" unit="character"/>
+<lb n="5"/>α<unclear>λ</unclear>ας θελήσῃ<unclear>ς</unclear> <gap reason="lost" extent="unknown" unit="character"/>
+<lb n="6"/>πι τὸν ἀδελφ<supplied reason="lost">ὸν</supplied> <gap reason="lost" extent="unknown" unit="character"/>
+<lb n="7"/><gap reason="illegible" quantity="1" unit="character"/>α<gap reason="illegible" quantity="2" unit="character"/>ι<gap reason="illegible" quantity="1" unit="character"/><gap reason="lost" atLeast="2" atMost="3" unit="character"/><unclear>ε</unclear><gap reason="illegible" quantity="2" unit="character"/><gap reason="lost" extent="unknown" unit="character"/>
+<lb n="8"/><gap reason="lost" extent="unknown" unit="line"/> </ab></div>
+         </body>
+      </text>
+   </TEI>
+   <TEI xml:lang="en">
+      <teiHeader>
+         <fileDesc>
+            <titleStmt>
+               <title type="main"/>
+            </titleStmt>
+            <publicationStmt>
+               <authority>Duke Collaboratory for Classics Computing (DC3)</authority>
+               <idno type="filename"/>
+               <idno type="TM"/>
+               <idno type="HGV"/>
+               <availability>
+                  <p>© Heidelberger Gesamtverzeichnis der griechischen Papyrusurkunden Ägyptens. This work is licensed under 
+                a <ref target="http://creativecommons.org/licenses/by/3.0/" type="license">Creative Commons Attribution 3.0 License</ref>.</p>
+               </availability>
+            </publicationStmt>
+            <sourceDesc>
+               <p>The contents of this document are generated from SOSOL.</p>
+            </sourceDesc>
+         </fileDesc>
+         <profileDesc>
+            <langUsage>
+               <language ident="fr">Französisch</language>
+               <language ident="en">Englisch</language>
+               <language ident="de">Deutsch</language>
+               <language ident="it">Italienisch</language>
+               <language ident="es">Spanisch</language>
+               <language ident="la">Latein</language>
+               <language ident="el">Griechisch</language>
+               <language ident="ar">Arabisch</language>
+            </langUsage>
+         </profileDesc>
+      </teiHeader>
+      <text>
+         <body>
+            <div xml:id="trans2" xml:lang="en" type="translation" xml:space="preserve"><p>
+Iulia to Ιulia/Iulianus … greetings and continued health … I thought it necessary to greet you … you want salt (?) … –pis (?), the brother …
+</p></div>
+         </body>
+      </text>
+   </TEI>
+   <TEI>
+      <teiHeader>
+         <fileDesc>
+            <titleStmt>
+               <title/>
+            </titleStmt>
+            <publicationStmt>
+               <authority>Papyri.info</authority>
+               <idno type="TM"/>
+               <idno type="HGV"/>
+            </publicationStmt>
+            <sourceDesc>
+               <msDesc>
+                  <msIdentifier>
+                     <repository/>
+                     <idno type="invNo"/>
+                  </msIdentifier>
+                  <history/>
+               </msDesc>
+            </sourceDesc>
+         </fileDesc>
+         <encodingDesc>
+            <p>This file encoded to comply with EpiDoc Guidelines and Schema version 8</p>
+         </encodingDesc>
+         <profileDesc>
+            <langUsage>
+               <language ident="fr">Französisch</language>
+               <language ident="en">Englisch</language>
+               <language ident="de">Deutsch</language>
+               <language ident="it">Italienisch</language>
+               <language ident="es">Spanisch</language>
+               <language ident="la">Latein</language>
+               <language ident="el">Griechisch</language>
+            </langUsage>
+         </profileDesc>
+      </teiHeader>
+      <text>
+         <body>
+            <div type="bibliography" subtype="principalEdition"/>
+         </body>
+      </text>
+   </TEI>
+   <TEI xml:lang="en">
+      <teiHeader>
+         <fileDesc>
+            <titleStmt>
+               <title/>
+            </titleStmt>
+            <publicationStmt>
+               <authority>Duke Collaboratory for Classics Computing (DC3)</authority>
+               <idno type="filename"/>
+               <idno type="ddb-hybrid"/>
+               <idno type="HGV"/>
+               <idno type="TM"/>
+               <availability>
+                  <p>© Duke Databank of Documentary Papyri. This work is licensed under a
+                <ref type="license" target="http://creativecommons.org/licenses/by/3.0/">Creative 
+                  Commons Attribution 3.0 License</ref>.</p>
+               </availability>
+            </publicationStmt>
+            <sourceDesc>
+               <p/>
+            </sourceDesc>
+         </fileDesc>
+         <profileDesc>
+            <langUsage>
+               <language ident="en">English</language>
+               <language ident="grc">Greek</language>
+               <language ident="la">Latin</language>
+            </langUsage>
+         </profileDesc>
+      </teiHeader>
+      <text>
+         <body>
+            <head xml:lang="en"/>
+            <div xml:id="ed3" xml:lang="grc" type="edition" xml:space="preserve">
+<div n="i" subtype="column" type="textpart"><ab> 
+<lb n="1"/><gap reason="illegible" extent="unknown" unit="line"/>
+</ab></div>
+<div n="ii" subtype="column" type="textpart"><ab> 
+<lb n="1"/><gap reason="lost" extent="unknown" unit="line"/>
+<lb n="1"/><gap reason="illegible" extent="unknown" unit="character"><desc>vestiges</desc></gap> 
+<lb n="2"/><unclear>Ἁτρ</unclear>ῆς Παπον<unclear>τ</unclear><supplied reason="lost">ῶτος</supplied> <gap reason="lost" extent="unknown" unit="character"/>
+<lb n="3"/><unclear>Γέμ</unclear>ελλα Π<gap reason="illegible" quantity="2" unit="character"/><gap reason="lost" extent="unknown" unit="character"/>
+<lb n="4"/>Τ<unclear>ούρ</unclear>βων Σ<unclear>α</unclear><gap reason="lost" extent="unknown" unit="character"/>
+<lb n="5"/><unclear>Ζ</unclear>ω<hi rend="diaeresis">ί</hi>λος Ἑρ<unclear>μ</unclear><gap reason="lost" extent="unknown" unit="character"/>
+<lb n="6"/><supplied reason="lost">Δ</supplied><unclear>ι</unclear>ον<unclear>ύ</unclear>σιος Π<unclear>α</unclear><gap reason="lost" extent="unknown" unit="character"/>
+<lb n="7"/><unclear>Π</unclear>τολεμαῖος Ο<gap reason="illegible" quantity="1" unit="character"/><gap reason="lost" extent="unknown" unit="character"/>
+<lb n="8"/>Σαραπίων Σε<gap reason="illegible" quantity="2" unit="character"/><gap reason="lost" extent="unknown" unit="character"/>
+<lb n="9"/><unclear>Τ</unclear>ααμόις Κοτ<unclear>τ</unclear><gap reason="lost" extent="unknown" unit="character"/>
+<lb n="10"/><choice><reg>Μακρῖνος</reg><orig><unclear>Μα</unclear>κρεῖνος</orig></choice> Ε<gap reason="illegible" quantity="1" unit="character"/><gap reason="lost" extent="unknown" unit="character"/>
+<lb n="11"/><gap reason="illegible" quantity="3" unit="character"/><unclear>νᾶ</unclear>ς Διον<gap reason="lost" extent="unknown" unit="character"/>
+<lb n="12"/>Σιν<unclear>θ</unclear>ῶνις Σ<unclear>ε</unclear><gap reason="lost" extent="unknown" unit="character"/>
+<lb n="13"/><gap reason="illegible" extent="unknown" unit="character"><desc>vestiges</desc></gap> <gap reason="lost" extent="unknown" unit="character"/>
+<lb n="14"/>⟦<gap reason="illegible" extent="unknown" unit="character"><desc>vestiges</desc></gap>⟧
+</ab></div></div>
+         </body>
+      </text>
+   </TEI>
+   <TEI xml:lang="en">
+      <teiHeader>
+         <fileDesc>
+            <titleStmt>
+               <title type="main"/>
+            </titleStmt>
+            <publicationStmt>
+               <authority>Duke Collaboratory for Classics Computing (DC3)</authority>
+               <idno type="filename"/>
+               <idno type="TM"/>
+               <idno type="HGV"/>
+               <availability>
+                  <p>© Heidelberger Gesamtverzeichnis der griechischen Papyrusurkunden Ägyptens. This work is licensed under 
+                a <ref target="http://creativecommons.org/licenses/by/3.0/" type="license">Creative Commons Attribution 3.0 License</ref>.</p>
+               </availability>
+            </publicationStmt>
+            <sourceDesc>
+               <p>The contents of this document are generated from SOSOL.</p>
+            </sourceDesc>
+         </fileDesc>
+         <profileDesc>
+            <langUsage>
+               <language ident="fr">Französisch</language>
+               <language ident="en">Englisch</language>
+               <language ident="de">Deutsch</language>
+               <language ident="it">Italienisch</language>
+               <language ident="es">Spanisch</language>
+               <language ident="la">Latein</language>
+               <language ident="el">Griechisch</language>
+               <language ident="ar">Arabisch</language>
+            </langUsage>
+         </profileDesc>
+      </teiHeader>
+      <text>
+         <body>
+            <div xml:id="trans3" xml:lang="en" type="translation" xml:space="preserve"><p>
+… Hatres, son of Papontos, Gemella, daughter of P–, Turbo, son of Sa–, Zoilos, son of Herm–, Dionysios, son of Pa–, Ptolemaios, son of O–/Ho–, Sarapion, son of Se–, Tahamois, daughter of Kott–, Macrinus, son of He–/E–, –nas, son of Dion–, Sinthonis, daughter of Se–, …
+</p></div>
+         </body>
+      </text>
+   </TEI>
+   <TEI>
+      <teiHeader>
+         <fileDesc>
+            <titleStmt>
+               <title/>
+            </titleStmt>
+            <publicationStmt>
+               <authority>Papyri.info</authority>
+               <idno type="TM"/>
+               <idno type="HGV"/>
+            </publicationStmt>
+            <sourceDesc>
+               <msDesc>
+                  <msIdentifier>
+                     <repository/>
+                     <idno type="invNo"/>
+                  </msIdentifier>
+                  <history/>
+               </msDesc>
+            </sourceDesc>
+         </fileDesc>
+         <encodingDesc>
+            <p>This file encoded to comply with EpiDoc Guidelines and Schema version 8</p>
+         </encodingDesc>
+         <profileDesc>
+            <langUsage>
+               <language ident="fr">Französisch</language>
+               <language ident="en">Englisch</language>
+               <language ident="de">Deutsch</language>
+               <language ident="it">Italienisch</language>
+               <language ident="es">Spanisch</language>
+               <language ident="la">Latein</language>
+               <language ident="el">Griechisch</language>
+            </langUsage>
+         </profileDesc>
+      </teiHeader>
+      <text>
+         <body>
+            <div type="bibliography" subtype="principalEdition"/>
+         </body>
+      </text>
+   </TEI>
+   <TEI xml:lang="en">
+      <teiHeader>
+         <fileDesc>
+            <titleStmt>
+               <title/>
+            </titleStmt>
+            <publicationStmt>
+               <authority>Duke Collaboratory for Classics Computing (DC3)</authority>
+               <idno type="filename"/>
+               <idno type="ddb-hybrid"/>
+               <idno type="HGV"/>
+               <idno type="TM"/>
+               <availability>
+                  <p>© Duke Databank of Documentary Papyri. This work is licensed under a
+                <ref type="license" target="http://creativecommons.org/licenses/by/3.0/">Creative 
+                  Commons Attribution 3.0 License</ref>.</p>
+               </availability>
+            </publicationStmt>
+            <sourceDesc>
+               <p/>
+            </sourceDesc>
+         </fileDesc>
+         <profileDesc>
+            <langUsage>
+               <language ident="en">English</language>
+               <language ident="grc">Greek</language>
+               <language ident="la">Latin</language>
+            </langUsage>
+         </profileDesc>
+      </teiHeader>
+      <text>
+         <body>
+            <head xml:lang="en"/>
+            <div xml:id="ed4" xml:lang="grc" type="edition" xml:space="preserve"><ab>
+<lb n="1"/>ἐπὶ τῆς πορφύρα<supplied reason="lost">ς</supplied> <gap reason="lost" extent="unknown" unit="character"/>
+<lb n="2"/><choice><reg>χυδαίας</reg><orig>χ<unclear>υ</unclear>δέας</orig></choice> ἐπιορκ<unclear>η</unclear>σ<gap reason="illegible" quantity="1" unit="character"/><gap reason="lost" extent="unknown" unit="character"/>
+<lb n="3"/>ὤμοσε εἰς <num value="3"><hi rend="supraline">γ</hi></num> τόπους <gap reason="lost" extent="unknown" unit="character"/>
+4 εἶπεν· καὶ πάντα <gap reason="illegible" quantity="1" unit="character"/><gap reason="lost" extent="unknown" unit="character"/>
+<lb n="5"/>λαβὼν τὰ λίνα <gap reason="illegible" quantity="1" unit="character"/><gap reason="lost" extent="unknown" unit="character"/>
+<lb n="6"/><choice><reg>ἀνέρρηξεν</reg><orig>ἀνέρηξεν</orig></choice>.
+<lb n="7"/>τὰ <choice><reg>ὑπολελειμμέ<unclear>ν</unclear><supplied reason="lost">α</supplied></reg><orig>ὑπολελιμμέ<unclear>ν</unclear><supplied reason="lost">α</supplied></orig></choice> <gap reason="lost" extent="unknown" unit="character"/>
+<lb n="8"/>ἔκλεψεν.
+<lb n="9"/>διὰ <unclear>τ</unclear>ὴν κλοπὴν <gap reason="lost" extent="unknown" unit="character"/>
+<lb n="10"/>λα<unclear>μ</unclear>εν δημίους <gap reason="illegible" quantity="1" unit="character"/><gap reason="lost" extent="unknown" unit="character"/>
+<lb n="11"/><unclear>π</unclear>ολλάκι ἔχων <gap reason="lost" extent="unknown" unit="character"/>
+</ab></div>
+         </body>
+      </text>
+   </TEI>
+   <TEI xml:lang="en">
+      <teiHeader>
+         <fileDesc>
+            <titleStmt>
+               <title type="main"/>
+            </titleStmt>
+            <publicationStmt>
+               <authority>Duke Collaboratory for Classics Computing (DC3)</authority>
+               <idno type="filename"/>
+               <idno type="TM"/>
+               <idno type="HGV"/>
+               <availability>
+                  <p>© Heidelberger Gesamtverzeichnis der griechischen Papyrusurkunden Ägyptens. This work is licensed under 
+                a <ref target="http://creativecommons.org/licenses/by/3.0/" type="license">Creative Commons Attribution 3.0 License</ref>.</p>
+               </availability>
+            </publicationStmt>
+            <sourceDesc>
+               <p>The contents of this document are generated from SOSOL.</p>
+            </sourceDesc>
+         </fileDesc>
+         <profileDesc>
+            <langUsage>
+               <language ident="fr">Französisch</language>
+               <language ident="en">Englisch</language>
+               <language ident="de">Deutsch</language>
+               <language ident="it">Italienisch</language>
+               <language ident="es">Spanisch</language>
+               <language ident="la">Latein</language>
+               <language ident="el">Griechisch</language>
+               <language ident="ar">Arabisch</language>
+            </langUsage>
+         </profileDesc>
+      </teiHeader>
+      <text>
+         <body>
+            <div xml:id="trans4" xml:lang="en" type="translation" xml:space="preserve"><p>
+Concerning (?) the purple dye/purple coloured wool … common, he swore falsely/perjury … he swore in three (different) places (?) … he said; and everything … having taken the nets/linen garments/linen yarns … he broke up. The remaining items … he stole. Because of the theft … public executioners (?) … having many times …
+</p></div>
+         </body>
+      </text>
+   </TEI>
+   <TEI>
+      <teiHeader>
+         <fileDesc>
+            <titleStmt>
+               <title/>
+            </titleStmt>
+            <publicationStmt>
+               <authority>Papyri.info</authority>
+               <idno type="TM"/>
+               <idno type="HGV"/>
+            </publicationStmt>
+            <sourceDesc>
+               <msDesc>
+                  <msIdentifier>
+                     <repository/>
+                     <idno type="invNo"/>
+                  </msIdentifier>
+                  <history/>
+               </msDesc>
+            </sourceDesc>
+         </fileDesc>
+         <encodingDesc>
+            <p>This file encoded to comply with EpiDoc Guidelines and Schema version 8</p>
+         </encodingDesc>
+         <profileDesc>
+            <langUsage>
+               <language ident="fr">Französisch</language>
+               <language ident="en">Englisch</language>
+               <language ident="de">Deutsch</language>
+               <language ident="it">Italienisch</language>
+               <language ident="es">Spanisch</language>
+               <language ident="la">Latein</language>
+               <language ident="el">Griechisch</language>
+            </langUsage>
+         </profileDesc>
+      </teiHeader>
+      <text>
+         <body>
+            <div type="bibliography" subtype="principalEdition"/>
+         </body>
+      </text>
+   </TEI>
+   <TEI xml:lang="en">
+      <teiHeader>
+         <fileDesc>
+            <titleStmt>
+               <title/>
+            </titleStmt>
+            <publicationStmt>
+               <authority>Duke Collaboratory for Classics Computing (DC3)</authority>
+               <idno type="filename"/>
+               <idno type="ddb-hybrid"/>
+               <idno type="HGV"/>
+               <idno type="TM"/>
+               <availability>
+                  <p>© Duke Databank of Documentary Papyri. This work is licensed under a
+                <ref type="license" target="http://creativecommons.org/licenses/by/3.0/">Creative 
+                  Commons Attribution 3.0 License</ref>.</p>
+               </availability>
+            </publicationStmt>
+            <sourceDesc>
+               <p/>
+            </sourceDesc>
+         </fileDesc>
+         <profileDesc>
+            <langUsage>
+               <language ident="en">English</language>
+               <language ident="grc">Greek</language>
+               <language ident="la">Latin</language>
+            </langUsage>
+         </profileDesc>
+      </teiHeader>
+      <text>
+         <body>
+            <head xml:lang="en"/>
+            <div xml:id="ed5" xml:lang="grc" type="edition" xml:space="preserve"><ab>
+<lb n="1"/><gap reason="lost" extent="unknown" unit="line"/>
+<lb n="1"/><gap reason="illegible" quantity="3" unit="character"/><unclear>α</unclear><gap reason="illegible" quantity="4" unit="character"/><gap reason="lost" quantity="3" unit="character"/><gap reason="illegible" quantity="1" unit="character"/><gap reason="lost" quantity="2" unit="character"/><gap reason="illegible" quantity="1" unit="character"/><gap reason="lost" atLeast="2" atMost="3" unit="character"/>
+<lb n="2"/><gap reason="lost" quantity="2" unit="character"/> <unclear>ἀ</unclear>νθ’ ἑαυτῶν εἰς τὴν
+<lb n="3"/><supplied reason="lost">αὐ</supplied><unclear>τ</unclear>ὴν κωμαρχίαν τῆς
+<lb n="4"/><supplied reason="lost">αὐ</supplied><unclear>τ</unclear>ῆς κώμης τ<unclear>ο</unclear>ῦ ἐνεσ
+<lb n="5" break="no"/><supplied reason="lost">τῶ</supplied>τος <num value="11">ια</num> <expan><ex>ἔτους</ex></expan> τοὺς ὑπογε-
+<lb n="6"/><supplied reason="lost">γραμμ</supplied><unclear>έ</unclear>νους ὄντας
+<lb n="7"/><supplied reason="lost">εὐπόρου</supplied><unclear>ς</unclear> καὶ <choice><reg>ἐπιτηδείους</reg><orig>ἐπιτηδίου</orig></choice>.
+<lb n="8"/><supplied reason="lost">εἰσὶ δέ· Αὐρ</supplied>ήλιοι  <space extent="unknown" unit="character"/>
+<lb n="8"/><space extent="unknown" unit="character"/>
+<lb n="9"/><gap reason="lost" atLeast="16" atMost="17" unit="character"/><gap reason="illegible" quantity="1" unit="character"/><gap reason="lost" atLeast="1" atMost="2" unit="character"/><gap reason="illegible" quantity="1" unit="character"/><gap reason="lost" atLeast="1" atMost="2" unit="character"/><gap reason="illegible" quantity="3" unit="character"/><gap reason="lost" atLeast="2" atMost="3" unit="character"/><gap reason="illegible" quantity="2" unit="character"/>
+<lb n="9"/><gap reason="lost" extent="unknown" unit="line"/> </ab></div>
+         </body>
+      </text>
+   </TEI>
+   <TEI xml:lang="en">
+      <teiHeader>
+         <fileDesc>
+            <titleStmt>
+               <title type="main"/>
+            </titleStmt>
+            <publicationStmt>
+               <authority>Duke Collaboratory for Classics Computing (DC3)</authority>
+               <idno type="filename"/>
+               <idno type="TM"/>
+               <idno type="HGV"/>
+               <availability>
+                  <p>© Heidelberger Gesamtverzeichnis der griechischen Papyrusurkunden Ägyptens. This work is licensed under 
+                a <ref target="http://creativecommons.org/licenses/by/3.0/" type="license">Creative Commons Attribution 3.0 License</ref>.</p>
+               </availability>
+            </publicationStmt>
+            <sourceDesc>
+               <p>The contents of this document are generated from SOSOL.</p>
+            </sourceDesc>
+         </fileDesc>
+         <profileDesc>
+            <langUsage>
+               <language ident="fr">Französisch</language>
+               <language ident="en">Englisch</language>
+               <language ident="de">Deutsch</language>
+               <language ident="it">Italienisch</language>
+               <language ident="es">Spanisch</language>
+               <language ident="la">Latein</language>
+               <language ident="el">Griechisch</language>
+               <language ident="ar">Arabisch</language>
+            </langUsage>
+         </profileDesc>
+      </teiHeader>
+      <text>
+         <body>
+            <div xml:id="trans5" xml:lang="en" type="translation" xml:space="preserve"><p>
+… instead of ourselves in the same comarchy of the same village for the current 11th year, the undermentioned persons, who are of sufficient means and suitable. They are: Aurelii …
+</p></div>
+         </body>
+      </text>
+   </TEI>
+</TEI>
