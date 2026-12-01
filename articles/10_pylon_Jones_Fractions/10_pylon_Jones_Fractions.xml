@@ -1,0 +1,1870 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="https://tei-c.org/release/xml/tei/custom/schema/relaxng/tei_all.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<?xml-model href="https://tei-c.org/release/xml/tei/custom/schema/relaxng/tei_all.rng" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+   <teiHeader>
+      <fileDesc>
+         <titleStmt>
+            <title>Fractions and Fraction Calculations in Astronomical Papyri</title>
+            <author>
+               <name>
+                  <forename>Alexander</forename>
+                  <surname>Jones</surname>
+               </name>
+               <affiliation>Institute for the Study of the Ancient World, New York University</affiliation>
+               <email>alexander.jones@nyu.edu</email>
+            </author>
+         </titleStmt>
+         <editionStmt>
+            <edition>
+               <date>2026-12-01</date>
+            </edition>
+         </editionStmt>
+         <publicationStmt>
+            <p>unknown</p>
+         </publicationStmt>
+         <sourceDesc>
+            <p>Converted from a Word document</p>
+         </sourceDesc>
+      </fileDesc>
+      <encodingDesc>
+         <ab>Converted from a Word document for Pylon.</ab>
+      </encodingDesc>
+      <revisionDesc>
+         <listChange>
+            <change>
+               <date>2026-12-01T23:22:05Z</date>
+               <name>Alexander R Jones</name>
+            </change>
+         </listChange>
+      </revisionDesc>
+   </teiHeader>
+   <text>
+      <front>
+         <docTitle>
+            <titlePart type="MainTitle">Fractions and Fraction Calculations in Astronomical Papyri</titlePart>
+         </docTitle>
+      </front>
+      <body>
+         <div type="article">
+            <div type="section">
+               <head>1. Introduction</head>
+               <p xml:id="p1">Astronomical papyri, both in Greek and demotic Egyptian, contain a lot of numbers, and many of them are not whole numbers but have fractional parts.<note place="foot" xml:id="ftn1" n="1"><p> On astronomical papyri in general see <ref target="https://papyri.info/biblio/103273">Jones 2023</ref>.</p></note> Fractions arose in ancient astronomy in basically two ways: through observations and measurements, and through calculation. Observational data are rather rare in the papyri, but we can see examples of observed fractions in <ref target="https://papyri.info/current/65925"><seg style="text-decoration: underline;">P.Oxy. astr. 4133</seg></ref>, a fragment of a theoretical treatise written in the early second century CE dealing with an observation of Jupiter made on December 31, 104 CE, according to which Jupiter was “half a lunar diameter” from an imagined line passing through two fixed stars and “one lunar diameter or in addition a fifth part of one diameter from one of those stars” (col. i 8–18). Such observational fractions tend to be rather simple and do not give rise to elaborate arithmetic. Fractions arising from calculations are abundant, and tend to have precise values.</p>
+               <p xml:id="p2">	This precision in the fractions was important, because the numbers in question were usually not just obtained as the products of some computation but also were meant to be used in subsequent computations. This was especially the case for what I call “sequence-calculations,” in which a whole series of quantities was generated, each from its predecessor or predecessors, according to an arithmetical rule. Sequence-calculations were quite common in ancient predictive astronomy; an example is the kind of sequence (prevalent in Babylonian mathematical astronomy but not exclusive to that tradition) known as “zigzag functions,” in which the numbers are made to ascend by constant steps until they “bounce off” some maximum value, after which they descend by steps of the same size until they “bounce off” a minimum, and so forth.<note place="foot" xml:id="ftn2" n="2"><p> <ref target="https://papyri.info/biblio/5579"><seg style="text-decoration: underline;">Neugebauer 1957</seg></ref>: 100 and 110–112.</p></note> When a sequence like this is meant to describe some astronomical quantity that goes through a periodic cycle of alternate increase and decrease, the arithmetic must keep track of fractions scrupulously so that errors do not build up in the repeated operations.</p>
+               <p xml:id="p3">	My aim in this article is to consider how these fractions were written and what kinds of calculation they were involved in. In particular, I will discuss the two kinds of notation for fractions that we find in astronomical papyri, Egyptian fractions and sexagesimals, asking why one or the other notation was used and what mathematical knowledge and skills they required of the people who wrote and used the papyri. An interesting outcome of this investigation is that the changing requirements of astronomical calculations with fractions helped to bring about a change in late antiquity in the way that astrologers, the chief users of astronomical tables at that time,<note place="foot" xml:id="ftn3" n="3"><p> <ref target="https://papyri.info/biblio/64035"><seg style="text-decoration: underline;">Jones 1994</seg></ref>.</p></note> obtained their tables, contributing to the ascendance of Ptolemy’s tables as their prime resource. </p>
+               <p xml:id="p4">	As we will use the expression in this article, “Egyptian fraction” means a string of one or more numerals and, in some cases, symbols, that individually represent part-fractions. Part-fractions are fractions that we would write as <mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML"><mfrac xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>1</mn></mrow><mrow><mi>n</mi></mrow></mfrac></mml:math> where <seg style="font-style: italic;">n</seg> is a whole number greater than 1, the quantities that one might express verbally in Greek as, for example, “fifth-part” (πέμπτον μέρος or πεμτημόριον, meaning <mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML"><mfrac xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>1</mn></mrow><mrow><mn>5</mn></mrow></mfrac><mo xmlns="http://www.w3.org/1998/Math/MathML">)</mo></mml:math>. In the Egyptian<note place="foot" xml:id="ftn4" n="4"><p> <ref target="https://papyri.info/biblio/103239"><seg style="text-decoration: underline;">Gillings 1982</seg></ref>: 20–23; <ref target="https://papyri.info/biblio/103238"><seg style="text-decoration: underline;">Imhausen 2016</seg></ref>: 52–54.</p></note> and Greek<note place="foot" xml:id="ftn5" n="5"><p> <ref target="https://papyri.info/biblio/55718"><seg style="text-decoration: underline;">Fowler and Turner 1983</seg></ref>: 352; <ref target="https://papyri.info/biblio/96058"><seg style="text-decoration: underline;">Fowler 1999</seg></ref>: 227–229.</p></note> versions of Egyptian fractions the quantity we would write as <mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML"><mfrac xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>2</mn></mrow><mrow><mn>3</mn></mrow></mfrac></mml:math> (in Greek δίμοιρον) is commonly treated as a part-fraction. The part-fractions in an Egyptian fraction, which must all be of different magnitudes and are listed in decreasing order, are to be understood as added together to form a sum less than 1. The term is not restricted to quantities written in one of the specifically Egyptian scripts, and in fact most of the examples we will discuss in this article are in Greek alphabetic script. Except for a few basic ones that were written using special symbols (<mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML"><mfrac xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>2</mn></mrow><mrow><mn>3</mn></mrow></mfrac></mml:math>, <mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML"><mfrac xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>1</mn></mrow><mrow><mn>2</mn></mrow></mfrac></mml:math>, and, in the Greek version of the notation, <mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML"><mfrac xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>1</mn></mrow><mrow><mn>4</mn></mrow></mfrac></mml:math>), the part-fraction representing an <seg style="font-style: italic;">n</seg>th-part was written using the same numerals one would use to write the cardinal number <seg style="font-style: italic;">n</seg> but with a marker to indicate its fractional status.</p>
+               <p xml:id="p5">	It should be emphasized that part-fractions were thought of as elementary entities in antiquity, and not, as we tend to do, as a particular kind of common fraction—a fraction expressed with a numerator and denominator—whose numerator happens to be 1. For this reason I prefer to call them “part-fractions” rather than “unit fractions.” Historians of ancient mathematics sometimes employ special notations for translating part-fractions, such as a horizontal stroke over the numeral for <seg style="font-style: italic;">n</seg> to represent an <seg style="font-style: italic;">n</seg>th part, instead of writing <mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML"><mfrac xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>1</mn></mrow><mrow><mi>n</mi></mrow></mfrac></mml:math>.<note place="foot" xml:id="ftn6" n="6"><p> The horizontal-stroke notation was introduced by <ref target="https://papyri.info/biblio/103248"><seg style="text-decoration: underline;">Neugebauer 1926</seg></ref>: 7.</p></note> In this article, however, I will use the modern fraction notation for part-fractions because it will be more familiar and recognizable to most readers.</p>
+               <p xml:id="p6">	Here are a few examples of Egyptian fractions, taken from the third century BCE papyrus <ref target="https://papyri.info/current/65691"><seg style="text-decoration: underline;">P.Hib. 1 27</seg></ref> which will be the subject of the next section of this article. For each, I give the fraction as it is written in the papyrus, a translation, and the equivalent expressed as a common fraction. In this papyrus, <mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML"><mfrac xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>2</mn></mrow><mrow><mn>3</mn></mrow></mfrac></mml:math> is written as a beta (since in Greek it is spoken of as “two parts,” understood as two third-parts), and <mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML"><mfrac xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>1</mn></mrow><mrow><mn>2</mn></mrow></mfrac></mml:math> as , and each letter belonging to a part-fraction is marked as such by an ascending diagonal stroke (<seg style="font-style: italic;">keraia</seg>).<note place="foot" xml:id="ftn7" n="7"><p> Examples of these writings may be seen in the (often reproduced) photograph of fr. b (col. iv) in P.Hib. 1, plate VIII.</p></note> </p>
+               <table>
+                  <row>
+                     <cell style="text-align: left;">Column and line</cell>
+                     <cell style="text-align: left;">Greek</cell>
+                     <cell style="text-align: left;">Translation</cell>
+                     <cell style="text-align: left;">Common fraction</cell>
+                  </row>
+                  <row>
+                     <cell style="text-align: left;">9.128</cell>
+                     <cell style="text-align: left;">β΄ δ΄ λ΄ ρ΄π΄</cell>
+                     <cell style="text-align: left;">
+                        <mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML">
+                           <mfrac xmlns="http://www.w3.org/1998/Math/MathML">
+                              <mrow>
+                                 <mn>2</mn>
+                              </mrow>
+                              <mrow>
+                                 <mn>3</mn>
+                              </mrow>
+                           </mfrac>
+                        </mml:math>
+                        <mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML">
+                           <mfrac xmlns="http://www.w3.org/1998/Math/MathML">
+                              <mrow>
+                                 <mn>1</mn>
+                              </mrow>
+                              <mrow>
+                                 <mn>4</mn>
+                              </mrow>
+                           </mfrac>
+                        </mml:math>
+                        <mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML">
+                           <mfrac xmlns="http://www.w3.org/1998/Math/MathML">
+                              <mrow>
+                                 <mn>1</mn>
+                              </mrow>
+                              <mrow>
+                                 <mn>30</mn>
+                              </mrow>
+                           </mfrac>
+                        </mml:math>
+                        <mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML">
+                           <mfrac xmlns="http://www.w3.org/1998/Math/MathML">
+                              <mrow>
+                                 <mn>1</mn>
+                              </mrow>
+                              <mrow>
+                                 <mn>180</mn>
+                              </mrow>
+                           </mfrac>
+                        </mml:math>
+                     </cell>
+                     <cell style="text-align: left;">
+                        <mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML">
+                           <mfrac xmlns="http://www.w3.org/1998/Math/MathML">
+                              <mrow>
+                                 <mn>43</mn>
+                              </mrow>
+                              <mrow>
+                                 <mn>45</mn>
+                              </mrow>
+                           </mfrac>
+                        </mml:math>
+                     </cell>
+                  </row>
+                  <row>
+                     <cell style="text-align: left;">9.134</cell>
+                     <cell style="text-align: left;"> ι΄ λ΄ ϙ΄</cell>
+                     <cell style="text-align: left;">
+                        <mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML">
+                           <mfrac xmlns="http://www.w3.org/1998/Math/MathML">
+                              <mrow>
+                                 <mn>1</mn>
+                              </mrow>
+                              <mrow>
+                                 <mn>2</mn>
+                              </mrow>
+                           </mfrac>
+                        </mml:math>
+                        <mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML">
+                           <mfrac xmlns="http://www.w3.org/1998/Math/MathML">
+                              <mrow>
+                                 <mn>1</mn>
+                              </mrow>
+                              <mrow>
+                                 <mn>10</mn>
+                              </mrow>
+                           </mfrac>
+                        </mml:math>
+                        <mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML">
+                           <mfrac xmlns="http://www.w3.org/1998/Math/MathML">
+                              <mrow>
+                                 <mn>1</mn>
+                              </mrow>
+                              <mrow>
+                                 <mn>30</mn>
+                              </mrow>
+                           </mfrac>
+                        </mml:math>
+                        <mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML">
+                           <mfrac xmlns="http://www.w3.org/1998/Math/MathML">
+                              <mrow>
+                                 <mn>1</mn>
+                              </mrow>
+                              <mrow>
+                                 <mn>90</mn>
+                              </mrow>
+                           </mfrac>
+                        </mml:math>
+                     </cell>
+                     <cell style="text-align: left;">
+                        <mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML">
+                           <mfrac xmlns="http://www.w3.org/1998/Math/MathML">
+                              <mrow>
+                                 <mn>29</mn>
+                              </mrow>
+                              <mrow>
+                                 <mn>45</mn>
+                              </mrow>
+                           </mfrac>
+                        </mml:math>
+                     </cell>
+                  </row>
+                  <row>
+                     <cell style="text-align: left;">8.114</cell>
+                     <cell style="text-align: left;">ι΄ε΄</cell>
+                     <cell style="text-align: left;">
+                        <mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML">
+                           <mfrac xmlns="http://www.w3.org/1998/Math/MathML">
+                              <mrow>
+                                 <mn>1</mn>
+                              </mrow>
+                              <mrow>
+                                 <mn>15</mn>
+                              </mrow>
+                           </mfrac>
+                        </mml:math>
+                     </cell>
+                     <cell style="text-align: left;">
+                        <mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML">
+                           <mfrac xmlns="http://www.w3.org/1998/Math/MathML">
+                              <mrow>
+                                 <mn>1</mn>
+                              </mrow>
+                              <mrow>
+                                 <mn>15</mn>
+                              </mrow>
+                           </mfrac>
+                        </mml:math>
+                     </cell>
+                  </row>
+               </table>
+               <p xml:id="p7">As the third example illustrates, a single part-fraction can be considered an Egyptian fraction when it appears in a context where Egyptian fractions are used.</p>
+               <p xml:id="p8">	Egyptian fractions have two mathematical properties that are relevant for their potential uses in ancient astronomy. Firstly, any rational quantity between 0 and 1, that is, any quantity we would write as <mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML"><mfrac xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi>m</mi></mrow><mrow><mi>n</mi></mrow></mfrac></mml:math> where <seg style="font-style: italic;">m</seg> and <seg style="font-style: italic;">n</seg> are positive whole numbers and <seg style="font-style: italic;">m</seg> &lt; <seg style="font-style: italic;">n</seg>, can be expressed exactly as an Egyptian fraction comprising a finite number of part-fractions. This is in fact true even if <mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML"><mfrac xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>2</mn></mrow><mrow><mn>3</mn></mrow></mfrac></mml:math> is not given the status of a part-fraction. Secondly, there are always infinitely many ways that <mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML"><mfrac xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi>m</mi></mrow><mrow><mi>n</mi></mrow></mfrac></mml:math> can be expressed as an Egyptian fraction so long as one does not impose a limit on the number of part-fractions in the string. Even with an added constraint that one should use the shortest possible string, there are sometimes more ways than one to write a given fractional quantity; to use an example we will return to in section 2, <mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML"><mfrac xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>11</mn></mrow><mrow><mn>45</mn></mrow></mfrac></mml:math> can be written as a string of three part-fractions—the minimum possible in this case—either as <mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML"><mfrac xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>1</mn></mrow><mrow><mn>5</mn></mrow></mfrac></mml:math> <mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML"><mfrac xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>1</mn></mrow><mrow><mn>30</mn></mrow></mfrac></mml:math> <mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML"><mfrac xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>1</mn></mrow><mrow><mn>90</mn></mrow></mfrac></mml:math> or as <mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML"><mfrac xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>1</mn></mrow><mrow><mn>9</mn></mrow></mfrac></mml:math> <mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML"><mfrac xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>1</mn></mrow><mrow><mn>10</mn></mrow></mfrac></mml:math> <mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML"><mfrac xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>1</mn></mrow><mrow><mn>30</mn></mrow></mfrac></mml:math> (in fact there are <seg style="font-style: italic;">fifteen</seg> ways of writing it using three part-fractions). In ancient practice, we find that writers of texts and tables made different choices among the available expressions, not always giving preference to the shortest. As the foregoing example shows, it is not always obvious that two equivalent Egyptian fractions <seg style="font-style: italic;">are</seg> equivalent, nor is it always obvious when an Egyptian fraction could be replaced by an equivalent shorter one, even by a simple part-fraction. Which is the greater of two Egyptian fractions of different value is also not something that generally leaps to the eye.</p>
+               <p xml:id="p9">	Arithmetic with Egyptian fractions was not a direct extension of arithmetic with whole numbers. Both the Egyptian and the Greek Ionian notations for whole numbers are non-place-value decimal systems, that is, they break up a number into tens, hundreds, etc. but use different sets of symbols for the successive orders of magnitude. Hence basic arithmetical operations such as addition are a bit harder than with our place-value decimal numerals since, to a Greek, for example, 40 + 50 (μ + ν) is visually distinct from 4 + 5 (δ + ε), though the number <seg style="font-style: italic;">words</seg> would have helped one to recognize the relation. Even so, whole-number arithmetic stood toward the beginner’s end of mathematical education. Arithmetic with Egyptian fractions was a considerably more advanced skill, because of the rules governing their construction, in particular the requirement that no part-fraction be repeated and the general (if not invariable) preference for shorter expressions over longer ones.<note place="foot" xml:id="ftn8" n="8"><p><ref target="https://papyri.info/biblio/16383"> <seg style="text-decoration: underline;">Cribiore 2001</seg></ref>: 180–183. <ref target="https://papyri.info/biblio/103244"><seg style="text-decoration: underline;">Sidoli 2015</seg></ref>: 389–390 considers the learning of both whole-number arithmetic and arithmetic with fractions to have been part of elementary education, but this was only the case for very basic fractions.</p></note> Even the basic tasks of finding an Egyptian fraction for the quotient of a division of two whole numbers, or of adding or subtracting a pair of Egyptian fractions, turn out to be nontrivial problems that cannot be solved in a mechanical way. Hence in mathematical handbooks as diverse as the mid-second-millennium BCE hieratic <ref target="https://www.trismegistos.org/text/380851"><seg style="font-style: italic;text-decoration: underline;">Rhind Mathematical Papyrus</seg></ref> and the fourth-century CE Greek codex <ref target="https://papyri.info/current/92734"><seg style="text-decoration: underline;">P.Math</seg></ref><ref target="https://papyri.info/current/92734"><seg style="font-style: italic;text-decoration: underline;">.</seg></ref> we find such problems in fraction arithmetic alongside problems in mensuration and metrological conversions that were clearly part of an advanced level of mathematical education. It should be stressed, however, that this was part of a <seg style="font-style: italic;">general</seg> scribal and administrative training, not something exclusive to specialized “scientific” work.</p>
+               <p xml:id="p10">	The sexagesimal (base-60) notation found in astronomical papyri was originally a Babylonian way of writing numbers in cuneiform, and I will describe it here as we find it in cuneiform tablets from the early second millennium BCE through to the disappearance of cuneiform in the first century CE; how it was modified for use in Greek and demotic Egyptian will be discussed below in section 3.<note place="foot" xml:id="ftn9" n="9"><p> <ref target="https://papyri.info/biblio/103256">Proust 2022</ref>; <ref target="https://papyri.info/biblio/103246"><seg style="text-decoration: underline;">Ossendrijver 2012</seg></ref>: 17–19.</p></note> In Babylonian texts, a number written sexagesimally is a string of sexagesimal “digits,” each of which is a whole number less than sixty, written using a non-place-value decimal notation based on two forms of cuneiform “wedge” that respectively represent units and tens. The basic concept of the notation is familiar to us from our sexagesimal way of writing times as hours, minutes, and seconds, but the Babylonian practice was less rigid.</p>
+               <p xml:id="p11">	It is easiest to explain the notation in anachronistic terms: reading the digits from left to right (the reading direction of Babylonian cuneiform), each is to be understood as multiplied by a power of sixty, 60<seg style="font-style: italic;">n</seg>, where <seg style="font-style: italic;">n</seg> is some positive or negative whole number or zero (i.e. the digit in this case simply represents units), and each successive <seg style="font-style: italic;">n</seg> is less than its predecessors. Unlike Egyptian fractions, this is not a notation specifically for fractional quantities, but for all numerical quantities, and it is inherently underdetermined because nothing in the notation informs the reader what the actual values of <seg style="font-style: italic;">n</seg> for each digit are. Thus, if we have the sequence of sexagesimal digits 12 22 8, it is possible to read them as respectively numbers of sixty-times-sixties, sixties, and units, but also possible to read them as units, sixtieths, and sixtieths-of-sixtieths. Or, using modern mathematical notation, 12 22 8 could mean 12×602 + 22×601 + 8×600, which is 12×3600 + 22×60 + 8 or 44,528 in decimal, but it could also mean 12×600 + 22×60–1 + 8×60–2, which is 12 + 22÷60 + 8÷3600 or 12.36888… in decimal. In fact, since the successive <seg style="font-style: italic;">n</seg>s do not need to decrease by just 1, 12 22 8 could be read as 12×602 + 22×601 + 8×60–1, which is 12×3600 + 22×60 + 8÷60 or 44,520.333… in decimal, or any of a profusion of other possible interpretations. Anyone operating with these numerals would have to know what order of magnitude was intended for each digit from the context in which they were being used. We can contrast the sexagesimal notation with Egyptian fractions by saying that, whereas with Egyptian fractions there are multiple ways of writing any quantity but, once it is written, there is only one value it can be read as having, with sexagesimals there is only one way to write a quantity, but once it is written, there are multiple values it can be read as having. </p>
+               <p xml:id="p12">	The Babylonian sexagesimal notation is thus a place-value system analogous to our decimal notation, but obviously with a much larger base, and with the ambiguities that would subsist in decimal notation if we did not employ either a decimal point to mark where the whole number part of a quantity ends and the fractional part begins or a zero to mark “empty” digits. Our decimal numerals can express with a finite number of digits any whole number or any number whose fractional part makes a whole number when multiplied by some power of 10, so that this notation can represent any fraction whose denominator’s only prime factors are 2 and 5, the prime factors of 10; thus we can write <mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML"><mfrac xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>1</mn></mrow><mrow><mn>50</mn></mrow></mfrac></mml:math> in decimal, as 0.02, but we cannot write <mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML"><mfrac xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>1</mn></mrow><mrow><mn>48</mn></mrow></mfrac></mml:math> or <mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML"><mfrac xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>1</mn></mrow><mrow><mn>49</mn></mrow></mfrac></mml:math> as decimal numerals with a finite number of digits because the denominators have prime factors (respectively 3 and 7) that are not 2 or 5. Analogously, sexagesimal numerals can express any whole number or any number whose fractional part is a fraction whose denominator’s only prime factors are 2, 3, and 5, so we can write <mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML"><mfrac xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>1</mn></mrow><mrow><mn>48</mn></mrow></mfrac></mml:math> and  <mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML"><mfrac xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>1</mn></mrow><mrow><mn>50</mn></mrow></mfrac></mml:math>, but still not <mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML"><mfrac xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>1</mn></mrow><mrow><mn>49</mn></mrow></mfrac></mml:math>, as sexagesimals with a finite number of digits. Arithmetical operations can be performed using procedures similar to operations with decimals, though the larger number base makes multiplication and especially division harder, hence much use was made of reference tables of multiples and reciprocals; and the ambiguity of the orders of magnitude of digits added further complications.</p>
+               <p xml:id="p13">	In its early use, as we find it in Old Babylonian mathematical texts, the sexagesimal notation was a medium for the arithmetical calculations that arose in many spheres of administrative and professional activity, and sexagesimal arithmetic was a major component of elementary scribal education.<note place="foot" xml:id="ftn10" n="10"><p> To be more precise, sexagesimal notation was employed, as abstract numbers without associated metrological units, while calculations were being carried out, but in the first instance data were expressed as non-sexagesimal numbers of units and results were converted into non-sexagesimal numbers of units; hence sexagesimals seldom appear in categories of text other than mathematical texts, such as administrative documents (<ref target="https://papyri.info/biblio/103256">Proust 2022</ref>: 55 n. 1). Their “internal” function can be loosely likened to that of binary arithmetic in calculators and computers, where the input and output are normally decimal.</p></note> By the early first millennium, sexagesimals had begun to appear in astronomical tables and texts to represent such quantities as the duration of the part of night in which the Moon is above the horizon at various stages of the year,<note place="foot" xml:id="ftn11" n="11"><p> For example the numerical tables in Tablet 14 of the omen series <seg style="font-style: italic;">Enūma Anu Enlil</seg>, for which see <ref target="https://papyri.info/biblio/103255">Al-Rawi and George 1992</ref>.</p></note> and in the Babylonian mathematical astronomy of the last three or so centuries BCE many kinds of quantitative data including lengths of day and night, longitudes of the Moon and planets, dates of their first and last visibilities and other synodic phenomena, and circumstances of eclipses were computed using complex algorithms and arithmetical sequences based on the repeated application of sexagesimal arithmetic.<note place="foot" xml:id="ftn12" n="12"><p> Most texts of Babylonian mathematical astronomy are edited in <ref target="https://papyri.info/biblio/103251"><seg style="text-decoration: underline;">Neugebauer 1955</seg></ref>, in part now superseded by <ref target="https://papyri.info/biblio/103246"><seg style="text-decoration: underline;">O</seg></ref><ref target="https://papyri.info/biblio/103246"><seg style="text-decoration: underline;">ssendrijver 2012</seg></ref> and <ref target="https://papyri.info/biblio/103247"><seg style="text-decoration: underline;">2026</seg></ref>.</p></note> But though they were much more elaborate than the “everyday” calculations that sexagesimals were originally intended for, these astronomical computations required essentially the same repertoire of arithmetical skills.</p>
+               <p xml:id="p14">	In some of the texts of this late period, a kind of punctuation mark (𒑱, called <seg style="font-style: italic;">Glossenkeil</seg> by Assyriologists) was used to indicate an “empty” place in a string of sexagesimal digits; rendering this symbol as “0,” a number written 6 0 5 could be read as, for example, 6×3600 + 5 or 6×60 + 5÷60, but we know it cannot be 6×60 + 5, and, since there is only one <seg style="font-style: italic;">Glossenkeil</seg>, it also cannot be 6×3600 + 5÷60. The same symbol, however, could also be used between two successive digits which do <seg style="font-style: italic;">not</seg> have an “empty” place between them but such that the first is a multiple of ten and the second is a number of units less than ten (for example 60 followed by 5), because in the non-place-value decimal notation used to write the digits there was a danger of reading such a pair of digits as a single digit combining the tens and the ones (in the preceding example, as 65); so one ambiguity was removed at the expense of adding another. </p>
+            </div>
+            <div type="section">
+               <head>2. Egyptian Fractions in an Early Hellenistic Astronomical Text: P.Hib. 1 27</head>
+               <p xml:id="p15">The earliest Greek astronomical papyrus containing computed quantities—probably the earliest astronomical papyrus we have at all—is <ref target="https://papyri.info/current/65691"><seg style="text-decoration: underline;">P.Hib. 1 27</seg></ref>, a substantial set of fragments extracted from mummies datable to about 240 BCE; on astronomical grounds the contents appear to have been composed around 300 BCE, though the existing copy could have been written later.<note place="foot" xml:id="ftn13" n="13"><p> The present discussion follows the text as edited by Grenfell and Hunt in P.Hib. 1 with assistance from Smyly. Francesca Schironi and I intend to prepare a new edition and study of the papyrus; see our preliminary discussion in <ref target="https://papyri.info/biblio/103275">Jones and Schironi forthcoming</ref>.</p></note> The text, whose astronomy is of a more or less popular, nontechnical nature, has two parts, neither of which is preserved complete: an introduction in more or less epistolary form (using first and second persons for the ostensible writer and recipient), and a list of selected dates, in chronological order in the Egyptian calendar year. The first three months of this “Calendar Text” are lost, but we have the part from Choiak 1 through the end of the year with only modest gaps, comprising 39 dates spaced at irregular intervals, or about one day in seven, so that the complete Calendar Text would have contained something like fifty selected dates. These are dates on which various astronomical events (appearances and disappearances of stars and constellations, and solstices and equinoxes), religious festivals, and a few natural phenomena are supposed to take place annually. For each date, with a single exception, the text also gives the lengths of night and of day in equinoctial hours, that is, time-units equal to one twenty-fourth of a complete day-and-night.<note place="foot" xml:id="ftn14" n="14"><p> The exception is Phamenoth 9 (col. vi 92–93), which is also the only date that has a festival but not an astronomical event, so there may be a lacuna here.</p></note></p>
+               <p xml:id="p16">	These lengths of night and day are calculated values, based on simple arithmetical rules so as to display the seasonal variation of these quantities. On the 90th day before the Spring Equinox, the night is assumed to be 14 equinoctial hours long and the day 10 equinoctial hours long. Thereafter for each of the 90 days leading up to the Spring Equinox and the next 90 days following the Spring Equinox, the night is shortened and the day lengthened by a constant 1/45 of an equinoctial hour each day, eventually reaching 10 and 14 equinoctial hours respectively. And again, starting with these same values on the 90th day before Autumn Equinox, the night gets longer and the day shorter by the same constant amount each day for 180 days, eventually reaching 14 and 10 equinoctial hours respectively. The Spring Equinox, when the day and night are both exactly 12 equinoctial hours long, is set on Tybi 20, and the Autumn Equinox on Epeiph 23, 183 days later (i.e. half a 365-day year rounded up). Because of this, the 90th day after Spring Equinox and the 90th day before Autumn Equinox are three days apart, and on the intervening days the night stays at 10 hours and the day at 14, so that the Summer Solstice is effectively a prolonged event lasting four consecutive days from Pharmouthi 20 to 23; similarly, it may be presumed that the Winter Solstice was represented in the lost part of the text by the three consecutive days Phaophi 18–20, with night staying at 14 and day at 10 hours. These rules can be deduced from the actual values for lengths of night and day in the Calendar Text, and they were at least partially asserted in explicit terms. Thus when the text reaches the 90th day after Spring Equinox (Pharmouthi 20), which is the first date having a 10-hour night and 14-hour day (viii 116–117), it states “and the Sun rises from the same place for 3 days” (καὶ ἐκ τοῦ αὐτοῦ ἀνατέλλει ὁ ἥλιος ἡμέρας γ), which is a way of saying that the solstice persists for four days counting inclusively; and a few lines further down (viii 121–122), with the 89th day before Autumn Equinox which is the first on which the day shortens and the night lengthens, it states that the night becomes longer at the expense of the day by <mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML"><mfrac xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>1</mn></mrow><mrow><mn>45</mn></mrow></mfrac></mml:math> of an hour.<note place="foot" xml:id="ftn15" n="15"><p> The text is a bit garbled here: καὶ ἡ νὺξ μείζω⟨γ⟩ γίνεται τῆς ἡμέρας ὥρας δωδεκατημόρου μ΄ε΄, where δωδεκατημόρου is an unwanted intrusion, but the intended sense is clear. A verbal description of the same scheme, without assigning specific calendar dates, is incorporated in a passage of the second century BCE        <seg style="font-style: italic;">Ars Eudoxi</seg> papyrus <ref target="https://www.trismegistos.org/text/59770"><seg style="text-decoration: underline;">P.Paris 1</seg></ref> col. i 9–ii 32 (<ref target="https://papyri.info/biblio/66384"><seg style="text-decoration: underline;">Blass 1887</seg></ref>: 13–14; in the continuous line numbering of the 1865 <ref target="https://papyri.info/biblio/95241"><seg style="text-decoration: underline;">Letronne and Brunet de Presle</seg></ref> P.Paris 1 edition these are ll. 8–51).</p></note> Analogous statements probably flanked the days corresponding to the Winter Solstice.</p>
+               <p xml:id="p17">	A consequence of these rules is that the length of night or day for any day of the year is either a whole number of hours between 10 and 14 or a whole number between 10 and 13 plus a fraction <mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML"><mfrac xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi>n</mi></mrow><mrow><mn>45</mn></mrow></mfrac></mml:math>, where the numerator <seg style="font-style: italic;">n</seg> can be any whole number between 1 and 44. In the papyrus, the fractions are written as Egyptian fractions, which represent the expected quantities exactly except for a few easily corrected instances of omissions or miscopyings of the part-fractions.</p>
+               <p xml:id="p18">	How were these numbers calculated? A present-day person accustomed to writing and working with common fractions would naturally think of the rules as a sequence-calculation; it is, after all, a kind of zigzag function with short pauses at the maximum and minimum. If one wants to find, say, the lengths of all the days for the half-year starting with Winter Solstice, one starts with 10 for the first day, 10 <mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML"><mfrac xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>1</mn></mrow><mrow><mn>45</mn></mrow></mfrac></mml:math> for the second day, and one goes on by adding 1 to the numerator until 10 <mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML"><mfrac xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>44</mn></mrow><mrow><mn>45</mn></mrow></mfrac></mml:math> is reached, then 11, 11 <mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML"><mfrac xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>1</mn></mrow><mrow><mn>45</mn></mrow></mfrac></mml:math>, and so on up to 14. Or if one wants to find the lengths just of selected days as in the papyrus, an interval of <seg style="font-style: italic;">n</seg> days between dates corresponds to an increase by <seg style="font-style: italic;">n</seg> in the numerator; if the sum is 45, one goes to the next whole number and leaves off the fraction, and if the sum is greater than 45, one subtracts 45 from the new numerator and adds 1 to the whole number.</p>
+               <p xml:id="p19">	If one is using Egyptian fractions, however, this kind of sequence-calculation is not viable, because no part-fraction may be repeated in the notation of a fractional quantity. One can start as before with 10 for the first day and 10 <mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML"><mfrac xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>1</mn></mrow><mrow><mn>45</mn></mrow></mfrac></mml:math> for the second, but for the third day one cannot write 10 <mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML"><mfrac xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>1</mn></mrow><mrow><mn>45</mn></mrow></mfrac></mml:math> <mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML"><mfrac xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>1</mn></mrow><mrow><mn>45</mn></mrow></mfrac></mml:math>; one has to find somehow that, say, 10 <mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML"><mfrac xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>1</mn></mrow><mrow><mn>30</mn></mrow></mfrac></mml:math> <mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML"><mfrac xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>1</mn></mrow><mrow><mn>90</mn></mrow></mfrac></mml:math> is the next number according to the rule. Notionally one could then write the number for the fourth day as 10 <mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML"><mfrac xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>1</mn></mrow><mrow><mn>30</mn></mrow></mfrac></mml:math> <mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML"><mfrac xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>1</mn></mrow><mrow><mn>45</mn></mrow></mfrac></mml:math> <mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML"><mfrac xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>1</mn></mrow><mrow><mn>90</mn></mrow></mfrac></mml:math>, but this would never be done because the simpler notation 10 <mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML"><mfrac xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>1</mn></mrow><mrow><mn>15</mn></mrow></mfrac></mml:math> is obviously preferable. In fact only one step in three of the forty-five steps from one whole number to the next can be done by appending or inserting <mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML"><mfrac xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>1</mn></mrow><mrow><mn>45</mn></mrow></mfrac></mml:math> in the immediately preceding Egyptian fraction.</p>
+               <p xml:id="p20">	The author of the Calendar Text could, in principle, have treated each length of night or day as a separate problem of a kind frequently encountered in Egyptian mathematical texts: for a date <seg style="font-style: italic;">n</seg> days after the initial 10-hour day, what is a way of writing “<seg style="font-style: italic;">n</seg> divided by 45” as an Egyptian fraction? But this would be an inefficient way of proceeding. If about fifty dates were included in the complete Calendar Text, that would amount to about a hundred day-lengths and night-lengths, and their fractional parts would have accounted for most of the possible multiples of <mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML"><mfrac xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>1</mn></mrow><mrow><mn>45</mn></mrow></mfrac></mml:math> up to 44 times <mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML"><mfrac xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>1</mn></mrow><mrow><mn>45</mn></mrow></mfrac></mml:math>, with many repetitions scattered through the document. Better, then, to find or, more likely, construct a table of multiples of <mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML"><mfrac xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>1</mn></mrow><mrow><mn>45</mn></mrow></mfrac></mml:math> by all the whole numbers from 2 through 44;<note place="foot" xml:id="ftn16" n="16"><p> As suggested by <ref target="https://papyri.info/biblio/8622"><seg style="text-decoration: underline;">Neugebauer 1975</seg></ref>: 2.706. Fraction tables for divisions by numbers as large as 45 are comparatively uncommon among the papyri. The demotic B.M. inv. 10794 contains a table for divisions by 90 (edited in <ref target="https://papyri.info/biblio/96040"><seg style="text-decoration: underline;">Parker 1972</seg></ref>: 72–73), which of course provides also for divisions by 45, but the table stops at 10 for the largest dividend.</p></note> then one could read off the required fractions for consecutive days by stepping line-by-line through the table (going upwards for the half of the year during which the lengths are diminishing), or for dates separated by <seg style="font-style: italic;">n</seg> days, one can just skip down (or up) by <seg style="font-style: italic;">n</seg> lines.</p>
+               <table>
+                  <row>
+                     <cell style="text-align: left;">1</cell>
+                     <cell style="text-align: center;">
+                        <mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML">
+                           <mfrac xmlns="http://www.w3.org/1998/Math/MathML">
+                              <mrow>
+                                 <mn>1</mn>
+                              </mrow>
+                              <mrow>
+                                 <mn>45</mn>
+                              </mrow>
+                           </mfrac>
+                        </mml:math>
+                     </cell>
+                     <cell style="text-align: left;">16</cell>
+                     <cell style="text-align: left;">
+                        <mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML">
+                           <mfrac xmlns="http://www.w3.org/1998/Math/MathML">
+                              <mrow>
+                                 <mn>1</mn>
+                              </mrow>
+                              <mrow>
+                                 <mn>3</mn>
+                              </mrow>
+                           </mfrac>
+                        </mml:math>
+                        <mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML">
+                           <mfrac xmlns="http://www.w3.org/1998/Math/MathML">
+                              <mrow>
+                                 <mn>1</mn>
+                              </mrow>
+                              <mrow>
+                                 <mn>45</mn>
+                              </mrow>
+                           </mfrac>
+                        </mml:math>
+                     </cell>
+                     <cell style="text-align: left;">31</cell>
+                     <cell style="text-align: left;">[ <mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML">
+                           <mfrac xmlns="http://www.w3.org/1998/Math/MathML">
+                              <mrow>
+                                 <mn>2</mn>
+                              </mrow>
+                              <mrow>
+                                 <mn>3</mn>
+                              </mrow>
+                           </mfrac>
+                        </mml:math>
+                        <mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML">
+                           <mfrac xmlns="http://www.w3.org/1998/Math/MathML">
+                              <mrow>
+                                 <mn>1</mn>
+                              </mrow>
+                              <mrow>
+                                 <mn>45</mn>
+                              </mrow>
+                           </mfrac>
+                        </mml:math> ]</cell>
+                  </row>
+                  <row>
+                     <cell style="text-align: left;">2</cell>
+                     <cell style="text-align: left;">
+                        <mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML">
+                           <mfrac xmlns="http://www.w3.org/1998/Math/MathML">
+                              <mrow>
+                                 <mn>1</mn>
+                              </mrow>
+                              <mrow>
+                                 <mn>30</mn>
+                              </mrow>
+                           </mfrac>
+                        </mml:math>
+                        <mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML">
+                           <mfrac xmlns="http://www.w3.org/1998/Math/MathML">
+                              <mrow>
+                                 <mn>1</mn>
+                              </mrow>
+                              <mrow>
+                                 <mn>90</mn>
+                              </mrow>
+                           </mfrac>
+                        </mml:math>
+                     </cell>
+                     <cell style="text-align: left;">17</cell>
+                     <cell style="text-align: left;">
+                        <mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML">
+                           <mfrac xmlns="http://www.w3.org/1998/Math/MathML">
+                              <mrow>
+                                 <mn>1</mn>
+                              </mrow>
+                              <mrow>
+                                 <mn>3</mn>
+                              </mrow>
+                           </mfrac>
+                        </mml:math>
+                        <mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML">
+                           <mfrac xmlns="http://www.w3.org/1998/Math/MathML">
+                              <mrow>
+                                 <mn>1</mn>
+                              </mrow>
+                              <mrow>
+                                 <mn>30</mn>
+                              </mrow>
+                           </mfrac>
+                        </mml:math>
+                        <mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML">
+                           <mfrac xmlns="http://www.w3.org/1998/Math/MathML">
+                              <mrow>
+                                 <mn>1</mn>
+                              </mrow>
+                              <mrow>
+                                 <mn>90</mn>
+                              </mrow>
+                           </mfrac>
+                        </mml:math>
+                     </cell>
+                     <cell style="text-align: left;">32</cell>
+                     <cell style="text-align: left;">
+                        <mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML">
+                           <mfrac xmlns="http://www.w3.org/1998/Math/MathML">
+                              <mrow>
+                                 <mn>2</mn>
+                              </mrow>
+                              <mrow>
+                                 <mn>3</mn>
+                              </mrow>
+                           </mfrac>
+                        </mml:math>
+                        <mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML">
+                           <mfrac xmlns="http://www.w3.org/1998/Math/MathML">
+                              <mrow>
+                                 <mn>1</mn>
+                              </mrow>
+                              <mrow>
+                                 <mn>30</mn>
+                              </mrow>
+                           </mfrac>
+                        </mml:math>
+                        <mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML">
+                           <mfrac xmlns="http://www.w3.org/1998/Math/MathML">
+                              <mrow>
+                                 <mn>1</mn>
+                              </mrow>
+                              <mrow>
+                                 <mn>90</mn>
+                              </mrow>
+                           </mfrac>
+                        </mml:math>
+                     </cell>
+                  </row>
+                  <row>
+                     <cell style="text-align: left;">3</cell>
+                     <cell style="text-align: center;">
+                        <mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML">
+                           <mfrac xmlns="http://www.w3.org/1998/Math/MathML">
+                              <mrow>
+                                 <mn>1</mn>
+                              </mrow>
+                              <mrow>
+                                 <mn>15</mn>
+                              </mrow>
+                           </mfrac>
+                        </mml:math>
+                     </cell>
+                     <cell style="text-align: left;">18</cell>
+                     <cell style="text-align: left;">[ <mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML">
+                           <mfrac xmlns="http://www.w3.org/1998/Math/MathML">
+                              <mrow>
+                                 <mn>1</mn>
+                              </mrow>
+                              <mrow>
+                                 <mn>3</mn>
+                              </mrow>
+                           </mfrac>
+                        </mml:math>
+                        <mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML">
+                           <mfrac xmlns="http://www.w3.org/1998/Math/MathML">
+                              <mrow>
+                                 <mn>1</mn>
+                              </mrow>
+                              <mrow>
+                                 <mn>15</mn>
+                              </mrow>
+                           </mfrac>
+                        </mml:math> ]</cell>
+                     <cell style="text-align: left;">33</cell>
+                     <cell style="text-align: left;">[ <mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML">
+                           <mfrac xmlns="http://www.w3.org/1998/Math/MathML">
+                              <mrow>
+                                 <mn>2</mn>
+                              </mrow>
+                              <mrow>
+                                 <mn>3</mn>
+                              </mrow>
+                           </mfrac>
+                        </mml:math>
+                        <mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML">
+                           <mfrac xmlns="http://www.w3.org/1998/Math/MathML">
+                              <mrow>
+                                 <mn>1</mn>
+                              </mrow>
+                              <mrow>
+                                 <mn>15</mn>
+                              </mrow>
+                           </mfrac>
+                        </mml:math> ]</cell>
+                  </row>
+                  <row>
+                     <cell style="text-align: left;">4</cell>
+                     <cell style="text-align: left;">
+                        <mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML">
+                           <mfrac xmlns="http://www.w3.org/1998/Math/MathML">
+                              <mrow>
+                                 <mn>1</mn>
+                              </mrow>
+                              <mrow>
+                                 <mn>15</mn>
+                              </mrow>
+                           </mfrac>
+                        </mml:math>
+                        <mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML">
+                           <mfrac xmlns="http://www.w3.org/1998/Math/MathML">
+                              <mrow>
+                                 <mn>1</mn>
+                              </mrow>
+                              <mrow>
+                                 <mn>45</mn>
+                              </mrow>
+                           </mfrac>
+                        </mml:math>
+                     </cell>
+                     <cell style="text-align: left;">19</cell>
+                     <cell style="text-align: left;">
+                        <mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML">
+                           <mfrac xmlns="http://www.w3.org/1998/Math/MathML">
+                              <mrow>
+                                 <mn>1</mn>
+                              </mrow>
+                              <mrow>
+                                 <mn>3</mn>
+                              </mrow>
+                           </mfrac>
+                        </mml:math>
+                        <mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML">
+                           <mfrac xmlns="http://www.w3.org/1998/Math/MathML">
+                              <mrow>
+                                 <mn>1</mn>
+                              </mrow>
+                              <mrow>
+                                 <mn>15</mn>
+                              </mrow>
+                           </mfrac>
+                        </mml:math>
+                        <mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML">
+                           <mfrac xmlns="http://www.w3.org/1998/Math/MathML">
+                              <mrow>
+                                 <mn>1</mn>
+                              </mrow>
+                              <mrow>
+                                 <mn>45</mn>
+                              </mrow>
+                           </mfrac>
+                        </mml:math>
+                     </cell>
+                     <cell style="text-align: left;">34</cell>
+                     <cell style="text-align: left;">
+                        <mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML">
+                           <mfrac xmlns="http://www.w3.org/1998/Math/MathML">
+                              <mrow>
+                                 <mn>2</mn>
+                              </mrow>
+                              <mrow>
+                                 <mn>3</mn>
+                              </mrow>
+                           </mfrac>
+                        </mml:math>
+                        <mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML">
+                           <mfrac xmlns="http://www.w3.org/1998/Math/MathML">
+                              <mrow>
+                                 <mn>1</mn>
+                              </mrow>
+                              <mrow>
+                                 <mn>15</mn>
+                              </mrow>
+                           </mfrac>
+                        </mml:math>
+                        <mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML">
+                           <mfrac xmlns="http://www.w3.org/1998/Math/MathML">
+                              <mrow>
+                                 <mn>1</mn>
+                              </mrow>
+                              <mrow>
+                                 <mn>45</mn>
+                              </mrow>
+                           </mfrac>
+                        </mml:math>
+                     </cell>
+                  </row>
+                  <row>
+                     <cell style="text-align: left;">5</cell>
+                     <cell style="text-align: left;">[ <mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML">
+                           <mfrac xmlns="http://www.w3.org/1998/Math/MathML">
+                              <mrow>
+                                 <mn>1</mn>
+                              </mrow>
+                              <mrow>
+                                 <mn>9</mn>
+                              </mrow>
+                           </mfrac>
+                        </mml:math> ]</cell>
+                     <cell style="text-align: left;">20</cell>
+                     <cell style="text-align: left;">[ <mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML">
+                           <mfrac xmlns="http://www.w3.org/1998/Math/MathML">
+                              <mrow>
+                                 <mn>1</mn>
+                              </mrow>
+                              <mrow>
+                                 <mn>3</mn>
+                              </mrow>
+                           </mfrac>
+                        </mml:math>
+                        <mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML">
+                           <mfrac xmlns="http://www.w3.org/1998/Math/MathML">
+                              <mrow>
+                                 <mn>1</mn>
+                              </mrow>
+                              <mrow>
+                                 <mn>9</mn>
+                              </mrow>
+                           </mfrac>
+                        </mml:math> ]</cell>
+                     <cell style="text-align: left;">35</cell>
+                     <cell style="text-align: left;">[ <mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML">
+                           <mfrac xmlns="http://www.w3.org/1998/Math/MathML">
+                              <mrow>
+                                 <mn>2</mn>
+                              </mrow>
+                              <mrow>
+                                 <mn>3</mn>
+                              </mrow>
+                           </mfrac>
+                        </mml:math>
+                        <mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML">
+                           <mfrac xmlns="http://www.w3.org/1998/Math/MathML">
+                              <mrow>
+                                 <mn>1</mn>
+                              </mrow>
+                              <mrow>
+                                 <mn>9</mn>
+                              </mrow>
+                           </mfrac>
+                        </mml:math> ]</cell>
+                  </row>
+                  <row>
+                     <cell style="text-align: left;">6</cell>
+                     <cell style="text-align: left;">[ <mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML">
+                           <mfrac xmlns="http://www.w3.org/1998/Math/MathML">
+                              <mrow>
+                                 <mn>1</mn>
+                              </mrow>
+                              <mrow>
+                                 <mn>10</mn>
+                              </mrow>
+                           </mfrac>
+                        </mml:math>
+                        <mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML">
+                           <mfrac xmlns="http://www.w3.org/1998/Math/MathML">
+                              <mrow>
+                                 <mn>1</mn>
+                              </mrow>
+                              <mrow>
+                                 <mn>30</mn>
+                              </mrow>
+                           </mfrac>
+                        </mml:math> ]</cell>
+                     <cell style="text-align: left;">21</cell>
+                     <cell style="text-align: left;">
+                        <mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML">
+                           <mfrac xmlns="http://www.w3.org/1998/Math/MathML">
+                              <mrow>
+                                 <mn>1</mn>
+                              </mrow>
+                              <mrow>
+                                 <mn>3</mn>
+                              </mrow>
+                           </mfrac>
+                        </mml:math>
+                        <mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML">
+                           <mfrac xmlns="http://www.w3.org/1998/Math/MathML">
+                              <mrow>
+                                 <mn>1</mn>
+                              </mrow>
+                              <mrow>
+                                 <mn>10</mn>
+                              </mrow>
+                           </mfrac>
+                        </mml:math>
+                        <mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML">
+                           <mfrac xmlns="http://www.w3.org/1998/Math/MathML">
+                              <mrow>
+                                 <mn>1</mn>
+                              </mrow>
+                              <mrow>
+                                 <mn>30</mn>
+                              </mrow>
+                           </mfrac>
+                        </mml:math>
+                     </cell>
+                     <cell style="text-align: left;">36</cell>
+                     <cell style="text-align: left;">
+                        <mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML">
+                           <mfrac xmlns="http://www.w3.org/1998/Math/MathML">
+                              <mrow>
+                                 <mn>2</mn>
+                              </mrow>
+                              <mrow>
+                                 <mn>3</mn>
+                              </mrow>
+                           </mfrac>
+                        </mml:math>
+                        <mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML">
+                           <mfrac xmlns="http://www.w3.org/1998/Math/MathML">
+                              <mrow>
+                                 <mn>1</mn>
+                              </mrow>
+                              <mrow>
+                                 <mn>10</mn>
+                              </mrow>
+                           </mfrac>
+                        </mml:math>
+                        <mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML">
+                           <mfrac xmlns="http://www.w3.org/1998/Math/MathML">
+                              <mrow>
+                                 <mn>1</mn>
+                              </mrow>
+                              <mrow>
+                                 <mn>30</mn>
+                              </mrow>
+                           </mfrac>
+                        </mml:math>
+                     </cell>
+                  </row>
+                  <row>
+                     <cell style="text-align: left;">7</cell>
+                     <cell style="text-align: left;">
+                        <mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML">
+                           <mfrac xmlns="http://www.w3.org/1998/Math/MathML">
+                              <mrow>
+                                 <mn>1</mn>
+                              </mrow>
+                              <mrow>
+                                 <mn>10</mn>
+                              </mrow>
+                           </mfrac>
+                        </mml:math>
+                        <mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML">
+                           <mfrac xmlns="http://www.w3.org/1998/Math/MathML">
+                              <mrow>
+                                 <mn>1</mn>
+                              </mrow>
+                              <mrow>
+                                 <mn>30</mn>
+                              </mrow>
+                           </mfrac>
+                        </mml:math>
+                        <mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML">
+                           <mfrac xmlns="http://www.w3.org/1998/Math/MathML">
+                              <mrow>
+                                 <mn>1</mn>
+                              </mrow>
+                              <mrow>
+                                 <mn>45</mn>
+                              </mrow>
+                           </mfrac>
+                        </mml:math>
+                     </cell>
+                     <cell style="text-align: left;">22</cell>
+                     <cell style="text-align: left;">
+                        <mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML">
+                           <mfrac xmlns="http://www.w3.org/1998/Math/MathML">
+                              <mrow>
+                                 <mn>1</mn>
+                              </mrow>
+                              <mrow>
+                                 <mn>3</mn>
+                              </mrow>
+                           </mfrac>
+                        </mml:math>
+                        <mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML">
+                           <mfrac xmlns="http://www.w3.org/1998/Math/MathML">
+                              <mrow>
+                                 <mn>1</mn>
+                              </mrow>
+                              <mrow>
+                                 <mn>10</mn>
+                              </mrow>
+                           </mfrac>
+                        </mml:math>
+                        <mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML">
+                           <mfrac xmlns="http://www.w3.org/1998/Math/MathML">
+                              <mrow>
+                                 <mn>1</mn>
+                              </mrow>
+                              <mrow>
+                                 <mn>30</mn>
+                              </mrow>
+                           </mfrac>
+                        </mml:math>
+                        <mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML">
+                           <mfrac xmlns="http://www.w3.org/1998/Math/MathML">
+                              <mrow>
+                                 <mn>1</mn>
+                              </mrow>
+                              <mrow>
+                                 <mn>45</mn>
+                              </mrow>
+                           </mfrac>
+                        </mml:math>
+                     </cell>
+                     <cell style="text-align: left;">37</cell>
+                     <cell style="text-align: left;">
+                        <mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML">
+                           <mfrac xmlns="http://www.w3.org/1998/Math/MathML">
+                              <mrow>
+                                 <mn>2</mn>
+                              </mrow>
+                              <mrow>
+                                 <mn>3</mn>
+                              </mrow>
+                           </mfrac>
+                        </mml:math>
+                        <mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML">
+                           <mfrac xmlns="http://www.w3.org/1998/Math/MathML">
+                              <mrow>
+                                 <mn>1</mn>
+                              </mrow>
+                              <mrow>
+                                 <mn>10</mn>
+                              </mrow>
+                           </mfrac>
+                        </mml:math>
+                        <mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML">
+                           <mfrac xmlns="http://www.w3.org/1998/Math/MathML">
+                              <mrow>
+                                 <mn>1</mn>
+                              </mrow>
+                              <mrow>
+                                 <mn>30</mn>
+                              </mrow>
+                           </mfrac>
+                        </mml:math>
+                        <mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML">
+                           <mfrac xmlns="http://www.w3.org/1998/Math/MathML">
+                              <mrow>
+                                 <mn>1</mn>
+                              </mrow>
+                              <mrow>
+                                 <mn>45</mn>
+                              </mrow>
+                           </mfrac>
+                        </mml:math>
+                     </cell>
+                  </row>
+                  <row>
+                     <cell style="text-align: left;">8</cell>
+                     <cell style="text-align: left;">
+                        <mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML">
+                           <mfrac xmlns="http://www.w3.org/1998/Math/MathML">
+                              <mrow>
+                                 <mn>1</mn>
+                              </mrow>
+                              <mrow>
+                                 <mn>6</mn>
+                              </mrow>
+                           </mfrac>
+                        </mml:math>
+                        <mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML">
+                           <mfrac xmlns="http://www.w3.org/1998/Math/MathML">
+                              <mrow>
+                                 <mn>1</mn>
+                              </mrow>
+                              <mrow>
+                                 <mn>90</mn>
+                              </mrow>
+                           </mfrac>
+                        </mml:math>
+                     </cell>
+                     <cell style="text-align: left;">23</cell>
+                     <cell style="text-align: left;">
+                        <mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML">
+                           <mfrac xmlns="http://www.w3.org/1998/Math/MathML">
+                              <mrow>
+                                 <mn>1</mn>
+                              </mrow>
+                              <mrow>
+                                 <mn>2</mn>
+                              </mrow>
+                           </mfrac>
+                        </mml:math>
+                        <mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML">
+                           <mfrac xmlns="http://www.w3.org/1998/Math/MathML">
+                              <mrow>
+                                 <mn>1</mn>
+                              </mrow>
+                              <mrow>
+                                 <mn>90</mn>
+                              </mrow>
+                           </mfrac>
+                        </mml:math>
+                     </cell>
+                     <cell style="text-align: left;">38</cell>
+                     <cell style="text-align: left;">
+                        <mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML">
+                           <mfrac xmlns="http://www.w3.org/1998/Math/MathML">
+                              <mrow>
+                                 <mn>2</mn>
+                              </mrow>
+                              <mrow>
+                                 <mn>3</mn>
+                              </mrow>
+                           </mfrac>
+                        </mml:math>
+                        <mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML">
+                           <mfrac xmlns="http://www.w3.org/1998/Math/MathML">
+                              <mrow>
+                                 <mn>1</mn>
+                              </mrow>
+                              <mrow>
+                                 <mn>6</mn>
+                              </mrow>
+                           </mfrac>
+                        </mml:math>
+                        <mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML">
+                           <mfrac xmlns="http://www.w3.org/1998/Math/MathML">
+                              <mrow>
+                                 <mn>1</mn>
+                              </mrow>
+                              <mrow>
+                                 <mn>90</mn>
+                              </mrow>
+                           </mfrac>
+                        </mml:math>
+                     </cell>
+                  </row>
+                  <row>
+                     <cell style="text-align: left;">9</cell>
+                     <cell style="text-align: center;">
+                        <mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML">
+                           <mfrac xmlns="http://www.w3.org/1998/Math/MathML">
+                              <mrow>
+                                 <mn>1</mn>
+                              </mrow>
+                              <mrow>
+                                 <mn>5</mn>
+                              </mrow>
+                           </mfrac>
+                        </mml:math>
+                     </cell>
+                     <cell style="text-align: left;">24</cell>
+                     <cell style="text-align: left;">
+                        <mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML">
+                           <mfrac xmlns="http://www.w3.org/1998/Math/MathML">
+                              <mrow>
+                                 <mn>1</mn>
+                              </mrow>
+                              <mrow>
+                                 <mn>2</mn>
+                              </mrow>
+                           </mfrac>
+                        </mml:math>
+                        <mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML">
+                           <mfrac xmlns="http://www.w3.org/1998/Math/MathML">
+                              <mrow>
+                                 <mn>1</mn>
+                              </mrow>
+                              <mrow>
+                                 <mn>30</mn>
+                              </mrow>
+                           </mfrac>
+                        </mml:math>
+                     </cell>
+                     <cell style="text-align: left;">39</cell>
+                     <cell style="text-align: left;">[ <mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML">
+                           <mfrac xmlns="http://www.w3.org/1998/Math/MathML">
+                              <mrow>
+                                 <mn>2</mn>
+                              </mrow>
+                              <mrow>
+                                 <mn>3</mn>
+                              </mrow>
+                           </mfrac>
+                        </mml:math>
+                        <mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML">
+                           <mfrac xmlns="http://www.w3.org/1998/Math/MathML">
+                              <mrow>
+                                 <mn>1</mn>
+                              </mrow>
+                              <mrow>
+                                 <mn>5</mn>
+                              </mrow>
+                           </mfrac>
+                        </mml:math> ]</cell>
+                  </row>
+                  <row>
+                     <cell style="text-align: left;">10</cell>
+                     <cell style="text-align: left;">[ <mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML">
+                           <mfrac xmlns="http://www.w3.org/1998/Math/MathML">
+                              <mrow>
+                                 <mn>1</mn>
+                              </mrow>
+                              <mrow>
+                                 <mn>5</mn>
+                              </mrow>
+                           </mfrac>
+                        </mml:math>
+                        <mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML">
+                           <mfrac xmlns="http://www.w3.org/1998/Math/MathML">
+                              <mrow>
+                                 <mn>1</mn>
+                              </mrow>
+                              <mrow>
+                                 <mn>45</mn>
+                              </mrow>
+                           </mfrac>
+                        </mml:math> ]</cell>
+                     <cell style="text-align: left;">25</cell>
+                     <cell style="text-align: left;">
+                        <mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML">
+                           <mfrac xmlns="http://www.w3.org/1998/Math/MathML">
+                              <mrow>
+                                 <mn>1</mn>
+                              </mrow>
+                              <mrow>
+                                 <mn>2</mn>
+                              </mrow>
+                           </mfrac>
+                        </mml:math>
+                        <mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML">
+                           <mfrac xmlns="http://www.w3.org/1998/Math/MathML">
+                              <mrow>
+                                 <mn>1</mn>
+                              </mrow>
+                              <mrow>
+                                 <mn>30</mn>
+                              </mrow>
+                           </mfrac>
+                        </mml:math>
+                        <mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML">
+                           <mfrac xmlns="http://www.w3.org/1998/Math/MathML">
+                              <mrow>
+                                 <mn>1</mn>
+                              </mrow>
+                              <mrow>
+                                 <mn>45</mn>
+                              </mrow>
+                           </mfrac>
+                        </mml:math>
+                     </cell>
+                     <cell style="text-align: left;">40</cell>
+                     <cell style="text-align: left;">[ <mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML">
+                           <mfrac xmlns="http://www.w3.org/1998/Math/MathML">
+                              <mrow>
+                                 <mn>2</mn>
+                              </mrow>
+                              <mrow>
+                                 <mn>3</mn>
+                              </mrow>
+                           </mfrac>
+                        </mml:math>
+                        <mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML">
+                           <mfrac xmlns="http://www.w3.org/1998/Math/MathML">
+                              <mrow>
+                                 <mn>1</mn>
+                              </mrow>
+                              <mrow>
+                                 <mn>5</mn>
+                              </mrow>
+                           </mfrac>
+                        </mml:math>
+                        <mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML">
+                           <mfrac xmlns="http://www.w3.org/1998/Math/MathML">
+                              <mrow>
+                                 <mn>1</mn>
+                              </mrow>
+                              <mrow>
+                                 <mn>45</mn>
+                              </mrow>
+                           </mfrac>
+                        </mml:math> ]</cell>
+                  </row>
+                  <row>
+                     <cell style="text-align: left;">11</cell>
+                     <cell style="text-align: left;">
+                        <mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML">
+                           <mfrac xmlns="http://www.w3.org/1998/Math/MathML">
+                              <mrow>
+                                 <mn>1</mn>
+                              </mrow>
+                              <mrow>
+                                 <mn>5</mn>
+                              </mrow>
+                           </mfrac>
+                        </mml:math>
+                        <mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML">
+                           <mfrac xmlns="http://www.w3.org/1998/Math/MathML">
+                              <mrow>
+                                 <mn>1</mn>
+                              </mrow>
+                              <mrow>
+                                 <mn>30</mn>
+                              </mrow>
+                           </mfrac>
+                        </mml:math>
+                        <mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML">
+                           <mfrac xmlns="http://www.w3.org/1998/Math/MathML">
+                              <mrow>
+                                 <mn>1</mn>
+                              </mrow>
+                              <mrow>
+                                 <mn>90</mn>
+                              </mrow>
+                           </mfrac>
+                        </mml:math> or <mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML">
+                           <mfrac xmlns="http://www.w3.org/1998/Math/MathML">
+                              <mrow>
+                                 <mn>1</mn>
+                              </mrow>
+                              <mrow>
+                                 <mn>9</mn>
+                              </mrow>
+                           </mfrac>
+                        </mml:math>
+                        <mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML">
+                           <mfrac xmlns="http://www.w3.org/1998/Math/MathML">
+                              <mrow>
+                                 <mn>1</mn>
+                              </mrow>
+                              <mrow>
+                                 <mn>10</mn>
+                              </mrow>
+                           </mfrac>
+                        </mml:math>
+                        <mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML">
+                           <mfrac xmlns="http://www.w3.org/1998/Math/MathML">
+                              <mrow>
+                                 <mn>1</mn>
+                              </mrow>
+                              <mrow>
+                                 <mn>30</mn>
+                              </mrow>
+                           </mfrac>
+                        </mml:math>
+                     </cell>
+                     <cell style="text-align: left;">26</cell>
+                     <cell style="text-align: left;">
+                        <mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML">
+                           <mfrac xmlns="http://www.w3.org/1998/Math/MathML">
+                              <mrow>
+                                 <mn>1</mn>
+                              </mrow>
+                              <mrow>
+                                 <mn>2</mn>
+                              </mrow>
+                           </mfrac>
+                        </mml:math>
+                        <mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML">
+                           <mfrac xmlns="http://www.w3.org/1998/Math/MathML">
+                              <mrow>
+                                 <mn>1</mn>
+                              </mrow>
+                              <mrow>
+                                 <mn>15</mn>
+                              </mrow>
+                           </mfrac>
+                        </mml:math>
+                        <mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML">
+                           <mfrac xmlns="http://www.w3.org/1998/Math/MathML">
+                              <mrow>
+                                 <mn>1</mn>
+                              </mrow>
+                              <mrow>
+                                 <mn>90</mn>
+                              </mrow>
+                           </mfrac>
+                        </mml:math>
+                     </cell>
+                     <cell style="text-align: left;">41</cell>
+                     <cell style="text-align: left;">
+                        <mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML">
+                           <mfrac xmlns="http://www.w3.org/1998/Math/MathML">
+                              <mrow>
+                                 <mn>2</mn>
+                              </mrow>
+                              <mrow>
+                                 <mn>3</mn>
+                              </mrow>
+                           </mfrac>
+                        </mml:math>
+                        <mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML">
+                           <mfrac xmlns="http://www.w3.org/1998/Math/MathML">
+                              <mrow>
+                                 <mn>1</mn>
+                              </mrow>
+                              <mrow>
+                                 <mn>5</mn>
+                              </mrow>
+                           </mfrac>
+                        </mml:math>
+                        <mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML">
+                           <mfrac xmlns="http://www.w3.org/1998/Math/MathML">
+                              <mrow>
+                                 <mn>1</mn>
+                              </mrow>
+                              <mrow>
+                                 <mn>30</mn>
+                              </mrow>
+                           </mfrac>
+                        </mml:math>
+                        <mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML">
+                           <mfrac xmlns="http://www.w3.org/1998/Math/MathML">
+                              <mrow>
+                                 <mn>1</mn>
+                              </mrow>
+                              <mrow>
+                                 <mn>90</mn>
+                              </mrow>
+                           </mfrac>
+                        </mml:math>
+                     </cell>
+                  </row>
+                  <row>
+                     <cell style="text-align: left;">12</cell>
+                     <cell style="text-align: left;">[ <mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML">
+                           <mfrac xmlns="http://www.w3.org/1998/Math/MathML">
+                              <mrow>
+                                 <mn>1</mn>
+                              </mrow>
+                              <mrow>
+                                 <mn>4</mn>
+                              </mrow>
+                           </mfrac>
+                        </mml:math>
+                        <mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML">
+                           <mfrac xmlns="http://www.w3.org/1998/Math/MathML">
+                              <mrow>
+                                 <mn>1</mn>
+                              </mrow>
+                              <mrow>
+                                 <mn>60</mn>
+                              </mrow>
+                           </mfrac>
+                        </mml:math> ]</cell>
+                     <cell style="text-align: left;">27</cell>
+                     <cell style="text-align: left;">[ <mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML">
+                           <mfrac xmlns="http://www.w3.org/1998/Math/MathML">
+                              <mrow>
+                                 <mn>1</mn>
+                              </mrow>
+                              <mrow>
+                                 <mn>2</mn>
+                              </mrow>
+                           </mfrac>
+                        </mml:math>
+                        <mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML">
+                           <mfrac xmlns="http://www.w3.org/1998/Math/MathML">
+                              <mrow>
+                                 <mn>1</mn>
+                              </mrow>
+                              <mrow>
+                                 <mn>10</mn>
+                              </mrow>
+                           </mfrac>
+                        </mml:math> ]</cell>
+                     <cell style="text-align: left;">42</cell>
+                     <cell style="text-align: left;">
+                        <mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML">
+                           <mfrac xmlns="http://www.w3.org/1998/Math/MathML">
+                              <mrow>
+                                 <mn>2</mn>
+                              </mrow>
+                              <mrow>
+                                 <mn>3</mn>
+                              </mrow>
+                           </mfrac>
+                        </mml:math>
+                        <mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML">
+                           <mfrac xmlns="http://www.w3.org/1998/Math/MathML">
+                              <mrow>
+                                 <mn>1</mn>
+                              </mrow>
+                              <mrow>
+                                 <mn>4</mn>
+                              </mrow>
+                           </mfrac>
+                        </mml:math>
+                        <mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML">
+                           <mfrac xmlns="http://www.w3.org/1998/Math/MathML">
+                              <mrow>
+                                 <mn>1</mn>
+                              </mrow>
+                              <mrow>
+                                 <mn>60</mn>
+                              </mrow>
+                           </mfrac>
+                        </mml:math>
+                     </cell>
+                  </row>
+                  <row>
+                     <cell style="text-align: left;">13</cell>
+                     <cell style="text-align: left;">
+                        <mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML">
+                           <mfrac xmlns="http://www.w3.org/1998/Math/MathML">
+                              <mrow>
+                                 <mn>1</mn>
+                              </mrow>
+                              <mrow>
+                                 <mn>4</mn>
+                              </mrow>
+                           </mfrac>
+                           <mfrac xmlns="http://www.w3.org/1998/Math/MathML">
+                              <mrow>
+                                 <mn>1</mn>
+                              </mrow>
+                              <mrow>
+                                 <mn>30</mn>
+                              </mrow>
+                           </mfrac>
+                        </mml:math>
+                        <mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML">
+                           <mfrac xmlns="http://www.w3.org/1998/Math/MathML">
+                              <mrow>
+                                 <mn>1</mn>
+                              </mrow>
+                              <mrow>
+                                 <mn>180</mn>
+                              </mrow>
+                           </mfrac>
+                        </mml:math>
+                     </cell>
+                     <cell style="text-align: left;">28</cell>
+                     <cell style="text-align: left;">
+                        <mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML">
+                           <mfrac xmlns="http://www.w3.org/1998/Math/MathML">
+                              <mrow>
+                                 <mn>1</mn>
+                              </mrow>
+                              <mrow>
+                                 <mn>2</mn>
+                              </mrow>
+                           </mfrac>
+                        </mml:math>
+                        <mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML">
+                           <mfrac xmlns="http://www.w3.org/1998/Math/MathML">
+                              <mrow>
+                                 <mn>1</mn>
+                              </mrow>
+                              <mrow>
+                                 <mn>10</mn>
+                              </mrow>
+                           </mfrac>
+                        </mml:math>
+                        <mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML">
+                           <mfrac xmlns="http://www.w3.org/1998/Math/MathML">
+                              <mrow>
+                                 <mn>1</mn>
+                              </mrow>
+                              <mrow>
+                                 <mn>45</mn>
+                              </mrow>
+                           </mfrac>
+                        </mml:math>
+                     </cell>
+                     <cell style="text-align: left;">43</cell>
+                     <cell style="text-align: left;">
+                        <mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML">
+                           <mfrac xmlns="http://www.w3.org/1998/Math/MathML">
+                              <mrow>
+                                 <mn>2</mn>
+                              </mrow>
+                              <mrow>
+                                 <mn>3</mn>
+                              </mrow>
+                           </mfrac>
+                        </mml:math>
+                        <mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML">
+                           <mfrac xmlns="http://www.w3.org/1998/Math/MathML">
+                              <mrow>
+                                 <mn>1</mn>
+                              </mrow>
+                              <mrow>
+                                 <mn>4</mn>
+                              </mrow>
+                           </mfrac>
+                           <mfrac xmlns="http://www.w3.org/1998/Math/MathML">
+                              <mrow>
+                                 <mn>1</mn>
+                              </mrow>
+                              <mrow>
+                                 <mn>30</mn>
+                              </mrow>
+                           </mfrac>
+                        </mml:math>
+                        <mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML">
+                           <mfrac xmlns="http://www.w3.org/1998/Math/MathML">
+                              <mrow>
+                                 <mn>1</mn>
+                              </mrow>
+                              <mrow>
+                                 <mn>180</mn>
+                              </mrow>
+                           </mfrac>
+                        </mml:math>
+                     </cell>
+                  </row>
+                  <row>
+                     <cell style="text-align: left;">14</cell>
+                     <cell style="text-align: left;">[ <mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML">
+                           <mfrac xmlns="http://www.w3.org/1998/Math/MathML">
+                              <mrow>
+                                 <mn>1</mn>
+                              </mrow>
+                              <mrow>
+                                 <mn>4</mn>
+                              </mrow>
+                           </mfrac>
+                        </mml:math>
+                        <mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML">
+                           <mfrac xmlns="http://www.w3.org/1998/Math/MathML">
+                              <mrow>
+                                 <mn>1</mn>
+                              </mrow>
+                              <mrow>
+                                 <mn>20</mn>
+                              </mrow>
+                           </mfrac>
+                        </mml:math>
+                        <mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML">
+                           <mfrac xmlns="http://www.w3.org/1998/Math/MathML">
+                              <mrow>
+                                 <mn>1</mn>
+                              </mrow>
+                              <mrow>
+                                 <mn>90</mn>
+                              </mrow>
+                           </mfrac>
+                        </mml:math> ]</cell>
+                     <cell style="text-align: left;">29</cell>
+                     <cell style="text-align: left;">
+                        <mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML">
+                           <mfrac xmlns="http://www.w3.org/1998/Math/MathML">
+                              <mrow>
+                                 <mn>1</mn>
+                              </mrow>
+                              <mrow>
+                                 <mn>2</mn>
+                              </mrow>
+                           </mfrac>
+                        </mml:math>
+                        <mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML">
+                           <mfrac xmlns="http://www.w3.org/1998/Math/MathML">
+                              <mrow>
+                                 <mn>1</mn>
+                              </mrow>
+                              <mrow>
+                                 <mn>10</mn>
+                              </mrow>
+                           </mfrac>
+                        </mml:math>
+                        <mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML">
+                           <mfrac xmlns="http://www.w3.org/1998/Math/MathML">
+                              <mrow>
+                                 <mn>1</mn>
+                              </mrow>
+                              <mrow>
+                                 <mn>30</mn>
+                              </mrow>
+                           </mfrac>
+                        </mml:math>
+                        <mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML">
+                           <mfrac xmlns="http://www.w3.org/1998/Math/MathML">
+                              <mrow>
+                                 <mn>1</mn>
+                              </mrow>
+                              <mrow>
+                                 <mn>90</mn>
+                              </mrow>
+                           </mfrac>
+                        </mml:math>
+                     </cell>
+                     <cell style="text-align: left;">44</cell>
+                     <cell style="text-align: left;">
+                        <mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML">
+                           <mfrac xmlns="http://www.w3.org/1998/Math/MathML">
+                              <mrow>
+                                 <mn>2</mn>
+                              </mrow>
+                              <mrow>
+                                 <mn>3</mn>
+                              </mrow>
+                           </mfrac>
+                        </mml:math>
+                        <mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML">
+                           <mfrac xmlns="http://www.w3.org/1998/Math/MathML">
+                              <mrow>
+                                 <mn>1</mn>
+                              </mrow>
+                              <mrow>
+                                 <mn>4</mn>
+                              </mrow>
+                           </mfrac>
+                        </mml:math>
+                        <mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML">
+                           <mfrac xmlns="http://www.w3.org/1998/Math/MathML">
+                              <mrow>
+                                 <mn>1</mn>
+                              </mrow>
+                              <mrow>
+                                 <mn>20</mn>
+                              </mrow>
+                           </mfrac>
+                        </mml:math>
+                        <mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML">
+                           <mfrac xmlns="http://www.w3.org/1998/Math/MathML">
+                              <mrow>
+                                 <mn>1</mn>
+                              </mrow>
+                              <mrow>
+                                 <mn>90</mn>
+                              </mrow>
+                           </mfrac>
+                        </mml:math>
+                     </cell>
+                  </row>
+                  <row>
+                     <cell style="text-align: left;">15</cell>
+                     <cell style="text-align: left;">[ <mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML">
+                           <mfrac xmlns="http://www.w3.org/1998/Math/MathML">
+                              <mrow>
+                                 <mn>1</mn>
+                              </mrow>
+                              <mrow>
+                                 <mn>3</mn>
+                              </mrow>
+                           </mfrac>
+                        </mml:math> ]</cell>
+                     <cell style="text-align: left;">30</cell>
+                     <cell style="text-align: left;">[ <mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML">
+                           <mfrac xmlns="http://www.w3.org/1998/Math/MathML">
+                              <mrow>
+                                 <mn>2</mn>
+                              </mrow>
+                              <mrow>
+                                 <mn>3</mn>
+                              </mrow>
+                           </mfrac>
+                        </mml:math> ]</cell>
+                     <cell style="text-align: left;"/>
+                     <cell style="text-align: left;"/>
+                  </row>
+               </table>
+               <p xml:id="p21">Table 1. Reconstruction of a fraction-table for forty-fifths from the fractions in <seg style="font-style: italic;">P.Hib.</seg> 1 27. Fractions in brackets are not attested in the papyrus.</p>
+               <p xml:id="p22">	Fowler and Turner reconstructed the parts of such a table represented by the surviving fractions in the papyrus (taking the probable corrections of scribal errors into account).<note place="foot" xml:id="ftn17" n="17"><p> <ref target="https://papyri.info/biblio/55718"><seg style="text-decoration: underline;">Fowler and Turner 1983</seg></ref>: 355–357.</p></note> The gaps in their reconstruction can in fact be filled with some plausibility, especially in the case of the simpler fractions, some of which could have been taken over from a preexisting fraction table for <mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML"><mfrac xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>1</mn></mrow><mrow><mn>15</mn></mrow></mfrac></mml:math>. Certain labor-saving patterns are apparent. Thus from line 8 onward, the fraction consistently begins with the largest possible part-fraction; and the entire final third of the table, from line 31 on, reproduces the first third (lines 1–14) with <mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML"><mfrac xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>2</mn></mrow><mrow><mn>3</mn></mrow></mfrac></mml:math> inserted in each fraction, and similarly lines 16–22 reproduce lines 1–7 with <mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML"><mfrac xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>1</mn></mrow><mrow><mn>3</mn></mrow></mfrac></mml:math> inserted. Hence half the table could have been executed with minimal effort. One anomaly is the occurrence in line 11 of <mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML"><mfrac xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>1</mn></mrow><mrow><mn>9</mn></mrow></mfrac></mml:math> <mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML"><mfrac xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>1</mn></mrow><mrow><mn>10</mn></mrow></mfrac></mml:math> <mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML"><mfrac xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>1</mn></mrow><mrow><mn>30</mn></mrow></mfrac></mml:math> as an alternative to the expected <mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML"><mfrac xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>1</mn></mrow><mrow><mn>5</mn></mrow></mfrac></mml:math> <mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML"><mfrac xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>1</mn></mrow><mrow><mn>30</mn></mrow></mfrac></mml:math> <mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML"><mfrac xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>1</mn></mrow><mrow><mn>90</mn></mrow></mfrac></mml:math> which does appear in line 188. Perhaps the author, instead of relying on his table for once, noticed that he could combine the part-fractions in lines 5 and 6.</p>
+               <p xml:id="p23">	It is worth pointing out in passing that, so far as its lengths of night and day are concerned, the Calendar Text appears to have been designed for ostentation rather than for use. While a Greek living in early third century Egypt might have wanted a general sense of how much time was available between sunrise and sunset and <seg style="font-style: italic;">vice versa</seg>, the fine gradations in the papyrus—changes from day to day of just eighty seconds!—had no practical utility in either astronomy or daily life.<note place="foot" xml:id="ftn18" n="18"><p> Egyptian water-clocks (inventory by Sarah Symons at https://aea.physics.mcmaster.ca/index.php/en/database/water-clocks) did reflect the seasonal variation in the lengths of night or day through their interior hour-marks, but as a variation in the spacing of seasonal hours, not a variation in the number of equinoctial hours; and the variation is displayed in steps of calendar months, not single days; see <ref target="https://papyri.info/biblio/103277">Schomberg 2018</ref>. The hour marks for the same hour in different months are occasionally joined by lines, perhaps allowing for a crude visual interpolation. The narrator of <ref target="https://papyri.info/current/65691"><seg style="text-decoration: underline;">P.Hib. 1 27</seg></ref>’s introductory text, col. ii 24–28, speaks of having been shown “the whole truth” (about the seasonal variation?) by a “really wise man” from Sais by means of a “stone bowl” (ὅλμος λίθινος), by which he clearly means a water-clock, not a sundial as Grenfell and Hunt rendered it. </p></note></p>
+            </div>
+            <div type="section">
+               <head>3. The Adaptation of Babylonian Sexagesimal Fractions in Greco-Egyptian Astronomy</head>
+               <p xml:id="p24">As a set of numbers computed to a precision of small fractions and representing a variable quantity arising in astronomy and subject to mathematical rules, the lengths of night and day in <ref target="https://papyri.info/current/65691"><seg style="text-decoration: underline;">P.Hib. 1 27</seg></ref> have no precedent in earlier Greek astronomy. It is in earlier Egyptian texts that we find schemes describing the seasonal variation of the lengths of day and night, expressed numerically in equinoctial hours, and also the principle of making the lengths increase and decrease in constant steps.<note place="foot" xml:id="ftn19" n="19"><p> The earliest example of such a scheme is in the hieratic New Kingdom papyrus P.Cairo inv. JE 86637 (edited in <ref target="https://papyri.info/biblio/103249"><seg style="text-decoration: underline;">Leitz 1989</seg></ref>: 22–34), with lengths of day given for each calendar month and represented as a zigzag function with extreme values 6 and 18 equinoctial hours (obviously not accurate for anywhere in Egypt). See <ref target="https://papyri.info/biblio/103276">Quack 2018</ref>: 79–80 for a survey of such schemes. I cannot agree with the opinion of <ref target="https://papyri.info/biblio/103245"><seg style="text-decoration: underline;">Spalinger 1991</seg></ref>: 362–363 that the scheme of <ref target="https://papyri.info/current/65691"><seg style="text-decoration: underline;">P.Hib. 1 27</seg></ref> is “unegyptian” because it assigns the five days left over beyond the two periods of 180 days on which the lengths of night and day increase or decrease to the solstices instead of to the Epagomenae.</p></note> The earlier schemes assigned these values to entire months or half-months, whereas <ref target="https://papyri.info/current/65691"><seg style="text-decoration: underline;">P.Hib. 1 27</seg></ref> has the more refined granularity of single days, while assigning specific dates to the equinoxes and (as we have seen, less narrowly) to the solstices. The extreme values of 10 and 14 hours for the shortest and longest days and nights are also unattested before this papyrus; they are in fact reasonably accurate for northern Egypt, and later texts specify them for Lower Egypt (Ptolemy), Alexandria, and as far south as Hermopolis (<ref target="https://papyri.info/current/23940"><seg style="text-decoration: underline;">P.Lond. 1 130</seg></ref>.200–207).</p>
+               <p xml:id="p25">	In the first half of the third century BCE the only options available to a Greek who wanted to write down the individual values of lengths of day and night generated by the rules underlying <ref target="https://papyri.info/current/65691"><seg style="text-decoration: underline;">P.Hib. 1 27</seg></ref>’s Calendar Text would have been Egyptian fractions and fractions expressed as a whole number of some particular part-fraction—more or less equivalent to a modern common fraction with numerator and denominator. The latter kind of fraction does occur in some Hellenistic scientific texts, for example Archimedes’s <seg style="font-style: italic;">De planorum aequilibriis</seg> and Hipparchus’s <seg style="font-style: italic;">Exegesis</seg>, generally for fractions with small denominator such as 5 (πεμπταμόρια/πεμπτημόρια). In Aristarchus of Samos’s <seg style="font-style: italic;">De magnitudinibus</seg>, written just a couple of decades after the probable composition date of the Calendar Text, we even find in Prop. 11 the fraction <mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML"><mfrac xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>2</mn></mrow><mrow><mn>45</mn></mrow></mfrac></mml:math> written (according to the manuscript tradition) as δύο μ΄ε΄, so there was nothing to prevent the author of the Calendar Text from employing such expressions, which would have made the calculations much easier and, one might suppose, would also have made the relative magnitudes of the times more transparent. However, the author probably was not conversant with the technical scientific literature which seems to have been the only context in which these multiple part-fractions occur, whereas Egyptian fractions were in long-standing nontechnical use in Egypt, originally in Egyptian scripts of course, but from this time on also in Greek.</p>
+               <p xml:id="p26">	At some point in the second century BCE, or at the latest the early first century, a large part of Babylonian mathematical astronomy was transmitted into both Greek and (demotic) Egyptian, most probably as the computational apparatus for Babylonian zodiac-based astrology.<note place="foot" xml:id="ftn20" n="20"><p> <ref target="https://papyri.info/biblio/103273">Jones 2023</ref>: 278–288.</p></note> We have seen above that, as practiced in cuneiform in the tablets from later-first-millennium BCE Babylon and Uruk that are our direct sources for Babylonian astronomy, the computations of astronomical quantities were performed using sexagesimal notation and arithmetic that were hardly changed from the form in which they appear in Old Babylonian mathematical texts. Whoever it was that adapted these computations for use in Greek and demotic probably did not encounter them as cuneiform on clay but in some intermediate language, script, and physical medium employed by the so-called “Chaldeans” who are known to have been practicing Babylonian astral science in the Mediterranean world as early as the second century;<note place="foot" xml:id="ftn21" n="21"><p> See <ref target="https://epigraphy.packhum.org/text/296450"><seg style="text-decoration: underline;">SEG 31 576</seg></ref> (a second-century BCE inscription from Larisa honoring Antipatros, described as a Chaldean <seg style="font-style: italic;">astronomos</seg> from Hierapolis in Syria); Cato, <seg style="font-style: italic;">De agri cultura</seg> 5.4.5 (farm administrators should not consult Chaldeans or other diviners); and Valerius Maximus 1.3.3 and <ref target="https://papyri.info/current/61429"><seg style="text-decoration: underline;">P.Oxy. 4 668</seg></ref>.191–192 (expulsion of Chaldeans from Italy in 139 BCE).</p></note> but the calculations must still have been in sexagesimals. </p>
+               <p xml:id="p27">	For an adapter of this repertoire of methods into Greek or demotic, the choice between notating quantities as non-place-value decimal whole numbers with Egyptian fractions or as sexagesimals would not have been as one-sided as we might suppose with hindsight and influenced by the view prevalent in histories of the exact sciences that place-value notations are inherently superior to other numerical notations. This was, after all, an environment in which numeracy with non-place-value decimals—that is, either the traditional Egyptian or Ionian alphabetic numerals—and Egyptian fractions was established as part of higher-level scribal education, and the example of <ref target="https://papyri.info/current/65691"><seg style="text-decoration: underline;">P.Hib. 1 27</seg></ref> shows that these numerals could be adapted to represent arithmetical sequences of the kind that pervaded Babylonian astronomy.<note place="foot" xml:id="ftn22" n="22"><p> One may compare the <seg style="font-style: italic;">Preceptum Canonis Ptolomei</seg>, an early medieval partial translation of Ptolemy’s <seg style="font-style: italic;">Handy Tables</seg> with commentaries derived from Theon of Alexandria and other sources; here Ptolemy’s Ionian numerals and sexagesimals are rendered as Roman numerals (but incorporating the Greek zero symbol), a notation utterly unsuited to the kind of calculation the tables call for; it is hardly surprising that no tradition of computational astronomy based on Ptolemy took hold in the Latin West at this time. Regrettably the tables are omitted in <ref target="https://papyri.info/biblio/103250"><seg style="text-decoration: underline;">Pingree 1997</seg></ref>; for a digitization of the copy in British Library <seg style="font-style: italic;">Harl.</seg> 2506 (c. 1000 CE) see https://ptolemaeus.badw.de/ms/289 .</p></note> On the other hand, sexagesimal notation was undoubtedly more suited to sequence-calculations, and many of the numerical details of the Babylonian algorithms were determined with a view to convenient arithmetic with sexagesimals, for example preference for increments and decrements that can be written with just two or three sexagesimal digits, and for divisors whose factors result in quotients that terminate as sexagesimals. But sexagesimal arithmetic demanded a whole new training, and in any case the notation as it is found in our cuneiform sources had some less convenient features, in particular the absence of a clear indication of the order of magnitude of sexagesimal digits, and the problem of “empty” sexagesimal places that was only imperfectly solved by the introduction of the <seg style="font-style: italic;">Glossenkeil</seg> as a quasi-zero.</p>
+               <p xml:id="p28">	The notation that was adopted for both Greek and demotic Egyptian astronomy combined elements from the Greco-Egyptian and Babylonian traditions.<note place="foot" xml:id="ftn23" n="23"><p> <ref target="https://papyri.info/biblio/103274">Jones 2025</ref>.</p></note> Whole numbers, and the whole-number parts of quantities in general, continued to be expressed in the non-place-value decimal numerals. Fractional parts of times in hours—a metrology of Egyptian, not Babylonian, origin—were normally written as Egyptian fractions. Other fractions, however, including fractional parts of arcs in degrees and times in equatorial time-degrees (equivalent to the Babylonian water-clock time units called UŠ), were written as sexagesimals following the whole-number part. This mix of decimal and sexagesimal notation, an inelegance in the eyes of a modern mathematician, resolved the ambiguity about orders of magnitude: in a string of numerals representing an astronomical quantity, the first numeral was always the whole-number part, the next sixtieths, the next thirty-six-hundredths, and so on. What made this reformation of the Babylonian sexagesimals complete was a consistent and exclusive use of a zero symbol only to indicate “empty” places among the sexagesimal digits of the fractional part or to indicate a zero whole-number part—a true zero, in other words, whereas its Babylonian predecessor was not. </p>
+            </div>
+            <div type="section">
+               <head>4. Sexagesimal Arithmetic in the Service of Astrology in the Papyri</head>
+               <p xml:id="p29">The modifications of the Babylonian sexagesimal notation in its new Greco-Egyptian environment that I have described were already a <seg style="font-style: italic;">fait accompli</seg> by the later first century BC when we begin to see papyri in significant numbers containing computed astronomical data. Our ability to make sense of this material is in large part due to its manifest derivation from the Babylonian mathematical methods that we know from the substantially larger body of astronomical tablets from Babylon and Uruk; yet paradoxically we have a clearer idea of the coherence and purpose of the system of astronomy of Roman Egypt represented in the papyri than we do for Babylonian mathematical astronomy, whose original motivations and applications remain largely obscure. In Egypt computational astronomy was the necessary adjunct for several kinds of astrology: horoscopic astrology, which interpreted the instantaneous configuration of the heavenly bodies in the zodiac and in relation to a local horizon, catarchic astrology, which evaluated times as auspicious or inauspicious for various actions, and general astrology, which used the positions and phenomena of the heavenly bodies to forecast environmental and social conditions on the scale of geographical regions.</p>
+               <p xml:id="p30">	Two mathematical approaches can be distinguished in the papyri: computations employing numerical tables in which the fractions are sexagesimals and based on arithmetical sequences and algorithms of the Babylonian kind (though not always involving methods directly transferred from Babylonian astronomy), and computations employing numerical tables in which the fractions are again sexagesimals but now based on theories describing the paths in space of the heavenly bodies geometrically as combinations of circular motions—namely the epicyclic and eccentric models most familiar from Ptolemy’s <seg style="font-style: italic;">Almagest</seg>. What mathematical skills did the astrologers who owned and used these tables need to have? Let us first look at what was involved when the tables were of the first kind, based on arithmetical rules without underlying geometry, using as an example some calculations concerning the Moon.</p>
+               <p xml:id="p31">	<ref target="https://papyri.info/current/65983"><seg style="text-decoration: underline;">P.Oxy. astr. 4179</seg></ref> is an ephemeris, a calendrically structured table giving day-by-day computed positions of the Sun, the Moon, and the five planets for a calendar month—in this instance the Roman month May, 348 CE—as raw material for catarchic evaluations of each day.<note place="foot" xml:id="ftn24" n="24"><p> <ref target="https://papyri.info/biblio/15610"><seg style="text-decoration: underline;">Jones 1999</seg></ref>: 1.40–42.</p></note> The tabulated positions were probably all obtained from arithmetically-based tables; this is certainly the case for the Moon, since it can be shown just what tables the lunar data came from. These were a pair of coordinated tables constituting a system that I call the Standard Lunar Scheme, which happens to be one of the best attested and most fully understood elements of the astronomy of the Roman period.<note place="foot" xml:id="ftn25" n="25"><p> <ref target="https://papyri.info/biblio/103241"><seg style="text-decoration: underline;">Jones 1997</seg></ref>.</p></note> To show what these tables were like and how one used them, we can extract from <ref target="https://papyri.info/current/65983"><seg style="text-decoration: underline;">P.Oxy. astr. 4179</seg></ref> the calendrical, lunar, and solar data in cols i–ix for a run of four days, May 13–16; some of the numbers given below are secure restorations:</p>
+               <table>
+                  <row>
+                     <cell style="text-align: center;">i</cell>
+                     <cell style="text-align: center;">ii</cell>
+                     <cell style="text-align: center;">iii</cell>
+                     <cell style="text-align: center;">iv</cell>
+                     <cell style="text-align: center;" cols="2">v–vi</cell>
+                     <cell style="text-align: center;">vii</cell>
+                     <cell style="text-align: center;">viii</cell>
+                     <cell style="text-align: center;">ix</cell>
+                  </row>
+                  <row>
+                     <cell style="text-align: left;" cols="2">
+                        <seg style="font-style: italic;">Roman calendar</seg>
+                     </cell>
+                     <cell style="text-align: left;">
+                        <seg style="font-style: italic;">Egypt. calendar</seg>
+                     </cell>
+                     <cell style="text-align: left;">
+                        <seg style="font-style: italic;">Lunar day</seg>
+                     </cell>
+                     <cell style="text-align: left;" cols="2">
+                        <seg style="font-style: italic;">Moon’s longitude</seg>
+                     </cell>
+                     <cell style="text-align: left;">
+                        <seg style="font-style: italic;">Sign-entry</seg>
+                     </cell>
+                     <cell style="text-align: left;">
+                        <seg style="font-style: italic;">Syzygy</seg>
+                     </cell>
+                     <cell style="text-align: left;">
+                        <seg style="font-style: italic;">Sun’s longitude</seg>
+                     </cell>
+                  </row>
+                  <row>
+                     <cell style="text-align: left;">3</cell>
+                     <cell style="text-align: left;">13</cell>
+                     <cell style="text-align: left;">18</cell>
+                     <cell style="text-align: left;">29</cell>
+                     <cell style="text-align: left;">Taurus 	  </cell>
+                     <cell style="text-align: left;">5° 59′</cell>
+                     <cell style="text-align: left;">day hour 1</cell>
+                     <cell style="text-align: left;"/>
+                     <cell style="text-align: left;">Taurus 22° 12′</cell>
+                  </row>
+                  <row>
+                     <cell style="text-align: left;">1</cell>
+                     <cell style="text-align: left;">14</cell>
+                     <cell style="text-align: left;">19</cell>
+                     <cell style="text-align: left;">30</cell>
+                     <cell style="text-align: left;">Taurus 	</cell>
+                     <cell style="text-align: left;">18° 19′</cell>
+                     <cell style="text-align: left;"/>
+                     <cell style="text-align: left;">conjunction</cell>
+                     <cell style="text-align: left;">Taurus 23° 9′</cell>
+                  </row>
+                  <row>
+                     <cell style="text-align: left;">ides</cell>
+                     <cell style="text-align: left;">15</cell>
+                     <cell style="text-align: left;">20</cell>
+                     <cell style="text-align: left;">1</cell>
+                     <cell style="text-align: left;">Gemini</cell>
+                     <cell style="text-align: left;">0° 53′</cell>
+                     <cell style="text-align: left;">day hour 1 <mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML">
+                           <mfrac xmlns="http://www.w3.org/1998/Math/MathML">
+                              <mrow>
+                                 <mn>1</mn>
+                              </mrow>
+                              <mrow>
+                                 <mn>4</mn>
+                              </mrow>
+                           </mfrac>
+                        </mml:math>
+                     </cell>
+                     <cell style="text-align: left;">Taurus 23° 33′</cell>
+                     <cell style="text-align: left;">Taurus 24° 6′</cell>
+                  </row>
+                  <row>
+                     <cell style="text-align: left;">17</cell>
+                     <cell style="text-align: left;">16</cell>
+                     <cell style="text-align: left;">21</cell>
+                     <cell style="text-align: left;">2</cell>
+                     <cell style="text-align: left;">Gemini</cell>
+                     <cell style="text-align: left;">13° 39′</cell>
+                     <cell style="text-align: left;"/>
+                     <cell style="text-align: left;">night hour 10</cell>
+                     <cell style="text-align: left;">Taurus 25° 3′</cell>
+                  </row>
+               </table>
+               <p xml:id="p32">Table 2. Extract from <ref target="https://papyri.info/current/65983"><seg style="text-decoration: underline;">P.Oxy. astr. 4179</seg></ref></p>
+               <p xml:id="p33">The meaning of these columns is as follows:</p>
+               <table>
+                  <row>
+                     <cell style="text-align: left;">
+                        <seg style="font-style: italic;">Column</seg>
+                     </cell>
+                     <cell style="text-align: left;">
+                        <seg style="font-style: italic;">Contents</seg>
+                     </cell>
+                  </row>
+                  <row>
+                     <cell style="text-align: left;">i</cell>
+                     <cell style="text-align: left;">Roman calendar day (backwards count)</cell>
+                  </row>
+                  <row>
+                     <cell style="text-align: left;">ii</cell>
+                     <cell style="text-align: left;">Roman calendar day (forwards count)</cell>
+                  </row>
+                  <row>
+                     <cell style="text-align: left;">iii</cell>
+                     <cell style="text-align: left;">Day in the Egyptian civil calendar month (Pachon)</cell>
+                  </row>
+                  <row>
+                     <cell style="text-align: left;">iv</cell>
+                     <cell style="text-align: left;">Day counted from the preceding conjunction of Sun and Moon</cell>
+                  </row>
+                  <row>
+                     <cell style="text-align: left;">v–vi</cell>
+                     <cell style="text-align: left;">Longitude of the Moon</cell>
+                  </row>
+                  <row>
+                     <cell style="text-align: left;">vii</cell>
+                     <cell style="text-align: left;">Time of the Moon’s entry into a new zodiacal sign</cell>
+                  </row>
+                  <row>
+                     <cell style="text-align: left;">viii</cell>
+                     <cell style="text-align: left;">Longitude and time of the conjunction</cell>
+                  </row>
+                  <row>
+                     <cell style="text-align: left;">ix</cell>
+                     <cell style="text-align: left;">Longitude of the Sun</cell>
+                  </row>
+               </table>
+               <p xml:id="p34">We need not concern ourselves with the coordination of the Roman and Egyptian civil calendar dates, which followed a fixed four-year cycle, but where did the rest come from? In outline, the order has to have been: (a) find the Moon’s longitude and the Sun’s longitude for each day; (b) when the Moon’s longitude has a different zodiacal sign from that of the preceding day, find the time when the Moon must have crossed the boundary between the signs; (c) when the Moon passes the Sun, find the time when they had the same longitude, and what that longitude was; and lastly (d) restart the lunar day count at 1 on the day of the conjunction.</p>
+               <p xml:id="p35">	Let us reconstruct how the ephemeris’s author found the Moon’s longitude for May 14 = Pachon 19. Like most tables of this period for computing positions of the heavenly bodies, the Standard Scheme tables employed the Egyptian calendar in the continuation of its pre-Roman form which had constant years of 365 days with no intercalary days every fourth year. The author therefore needed to know the number of days by which the civil calendar had diverged from the old calendar by the dates in question; this number (which was in fact 93) could be derived by trivial arithmetic from the year number.<note place="foot" xml:id="ftn26" n="26"><p> <ref target="https://papyri.info/biblio/15610"><seg style="text-decoration: underline;">Jones 1999</seg></ref>: 1.312–313; the divergence in days equals one-quarter of the number of calendar years since Augustus year 5, ignoring any fraction. Several epoch tables in papyri have a column giving the divergence.</p></note> Adding 93 days to the civil calendar date, he would have found Mesore 22 in the year Era Diocletian 64 as the date to use with the tables.<note place="foot" xml:id="ftn27" n="27"><p> For the use of the Era Diocletian as the common way of specifying years in post-Diocletianic horoscopes see <ref target="https://papyri.info/biblio/17873"><seg style="text-decoration: underline;">Bagnall and Worp 2004</seg></ref>: 63–64.</p></note></p>
+               <p xml:id="p36">	The first table to be used was one I call an “epoch table,” which listed the Moon’s longitude calculated for a series of dates spaced at intervals of either 248 or 303 days over a run of several decades, and specifically for the time six equinoctial hours after noon on each of these dates (an approximation of the beginning of the first seasonal hour of night). We have fragments of several Standard Scheme epoch tables including P.Lund inv. 35a (= <ref target="https://papyri.info/current/63530"><seg style="text-decoration: underline;">P.Lund 5 1</seg></ref>, covering 59–108 CE), <ref target="https://papyri.info/current/65943"><seg style="text-decoration: underline;">P.Oxy. astr. 4149</seg></ref> (96–166 CE), <ref target="https://papyri.info/current/65944"><seg style="text-decoration: underline;">P.Oxy. astr. 4150</seg></ref> (187–198 CE),<ref target="https://papyri.info/current/65945"> <seg style="text-decoration: underline;">P.Oxy. astr. 4151</seg></ref> (217–254 CE), and the demotic P.Tebt. astr. 26 (152–165 CE).<note place="foot" xml:id="ftn28" n="28"><p> For P.Tebt. astr. 26 see <ref target="https://papyri.info/biblio/103259">Jones, Quack, and Ryholt 2027</ref>.</p></note> The epoch table used by our author obviously covered a range of years a full century later than the latest of these papyri, which shows the longevity of the Standard Scheme. The rows of the table that our author would have consulted would have looked more or less like this:<note place="foot" xml:id="ftn29" n="29"><p> Adapted from the corresponding rows of my reconstruction of the epoch table in <ref target="https://papyri.info/biblio/15610"><seg style="text-decoration: underline;">Jones 1999</seg></ref>: 1.323–336, specifically the rows for epochs in Era Augustus 376–379. I have reduced all longitudes by a small constant sufficient so that they approximate the epoch longitudes that must have been used to make <ref target="https://papyri.info/current/65983"><seg style="text-decoration: underline;">P.Oxy. astr. 4179</seg></ref>.</p></note></p>
+               <table>
+                  <row>
+                     <cell style="text-align: left;">
+                        <seg style="font-style: italic;">Year (Era Diocletian)</seg>
+                     </cell>
+                     <cell style="text-align: left;">
+                        <seg style="font-style: italic;">Month</seg>
+                     </cell>
+                     <cell style="text-align: left;">
+                        <seg style="font-style: italic;">Day</seg>
+                     </cell>
+                     <cell style="text-align: center;" cols="2">
+                        <seg style="font-style: italic;">Longitude</seg>
+                     </cell>
+                  </row>
+                  <row>
+                     <cell style="text-align: left;">63</cell>
+                     <cell style="text-align: left;">Pharmouthi</cell>
+                     <cell style="text-align: left;">7</cell>
+                     <cell style="text-align: left;">Aquarius</cell>
+                     <cell style="text-align: left;">4° 47′ 28′′</cell>
+                  </row>
+                  <row>
+                     <cell style="text-align: left;">64</cell>
+                     <cell style="text-align: left;">Choiak</cell>
+                     <cell style="text-align: left;">10</cell>
+                     <cell style="text-align: left;">Pisces</cell>
+                     <cell style="text-align: left;">2° 30′ 52′′</cell>
+                  </row>
+                  <row>
+                     <cell style="text-align: left;">64</cell>
+                     <cell style="text-align: left;">Mesore</cell>
+                     <cell style="text-align: left;">18</cell>
+                     <cell style="text-align: left;">Aries</cell>
+                     <cell style="text-align: left;">0° 14′ 17′′</cell>
+                  </row>
+                  <row>
+                     <cell style="text-align: left;">65</cell>
+                     <cell style="text-align: left;">Pharmouthi</cell>
+                     <cell style="text-align: left;">21</cell>
+                     <cell style="text-align: left;">Aries</cell>
+                     <cell style="text-align: left;">27° 57′ 42′′</cell>
+                  </row>
+                  <row>
+                     <cell style="text-align: left;">66</cell>
+                     <cell style="text-align: left;">Choiak</cell>
+                     <cell style="text-align: left;">24</cell>
+                     <cell style="text-align: left;">Taurus</cell>
+                     <cell style="text-align: left;">25° 41′ 7′′</cell>
+                  </row>
+               </table>
+               <p xml:id="p37">Table 3. Part of a reconstructed Standard Scheme epoch table</p>
+               <p xml:id="p38">In this list, the date falling closest to and preceding Diocletian 64 Mesore 22 is in the third row, in fact just four days before the target date, so the author would write down this epoch date, Era Diocletian 64 Mesore 18, and the corresponding longitude, Aries 0° 14′ 17′′.</p>
+               <p xml:id="p39">	Next he would resort to the second table, which I call a “template,” in which we are given the number of degrees that the Moon will have progressed since any of the epoch dates on each of the 303 days following the epoch date at 6 equinoctial hours after noon. Unlike the epoch table, which provides information referring to a specific range of years, the template is a numerical description of a fixed, repeating pattern of motion valid for all time. Extant fragments of the Standard Scheme template include <ref target="https://papyri.info/current/65583"><seg style="text-decoration: underline;">PSI 15 1493</seg></ref> (third century), <ref target="https://papyri.info/current/65944"><seg style="text-decoration: underline;">P.Oxy. astr. 4150</seg></ref> (c. 200 CE, on the other side of the epoch table for 187–198), <ref target="https://papyri.info/current/65945"><seg style="text-decoration: underline;">P.Oxy. astr. 4164</seg></ref> (later third century, on the other side of the epoch table P.Oxy. astr. 4151 for 217–254), and <ref target="https://papyri.info/current/65963"><seg style="text-decoration: underline;">P.Oxy. astr. 4164a</seg></ref> (second or third century). The first few rows of the template would give these numbers:<note place="foot" xml:id="ftn30" n="30"><p> Extracted from my reconstruction of the template table in <ref target="https://papyri.info/biblio/15610"><seg style="text-decoration: underline;">Jones 1999</seg></ref>: 1.337–342.</p></note></p>
+               <table>
+                  <row>
+                     <cell style="text-align: left;">
+                        <seg style="font-style: italic;">day</seg>
+                     </cell>
+                     <cell style="text-align: left;">
+                        <seg style="font-style: italic;">total progress</seg>
+                     </cell>
+                     <cell style="text-align: left;">
+                        <seg style="font-style: italic;">daily progress</seg>
+                     </cell>
+                  </row>
+                  <row>
+                     <cell style="text-align: left;">1</cell>
+                     <cell style="text-align: left;">11° 42′ 10′′</cell>
+                     <cell style="text-align: left;">11° 42′ 10′′</cell>
+                  </row>
+                  <row>
+                     <cell style="text-align: left;">2</cell>
+                     <cell style="text-align: left;">23° 37′ 11′′</cell>
+                     <cell style="text-align: left;">11° 55′ 0′′</cell>
+                  </row>
+                  <row>
+                     <cell style="text-align: left;">3</cell>
+                     <cell style="text-align: left;">35° 45′ 1′′</cell>
+                     <cell style="text-align: left;">12° 7′ 50′′</cell>
+                  </row>
+                  <row>
+                     <cell style="text-align: left;">4</cell>
+                     <cell style="text-align: left;">48° 5′ 42′′</cell>
+                     <cell style="text-align: left;">12° 20′ 40′′</cell>
+                  </row>
+                  <row>
+                     <cell style="text-align: left;">5</cell>
+                     <cell style="text-align: left;">60° 39′ 13′′</cell>
+                     <cell style="text-align: left;">12° 33′ 30′′</cell>
+                  </row>
+                  <row>
+                     <cell style="text-align: left;">6</cell>
+                     <cell style="text-align: left;">73° 25′ 33′′</cell>
+                     <cell style="text-align: left;">12° 46′ 20′′</cell>
+                  </row>
+               </table>
+               <p xml:id="p40">Table 4. Part of a reconstructed Standard Scheme template</p>
+               <p xml:id="p41">Since the target date was four days after the nearest epoch date, he would look up day 4, and, reading off the total progress since epoch as 48° 5′ 42′′, he would add this to the epoch longitude (Aries 0° 14′ 17′′) to get Taurus 18° 19′ 59′′ the longitude on the target date, which he truncated to Taurus 18° 19′. In the same way he would have got all the lunar longitudes in the ephemeris. The only arithmetical operation with sexagesimal fractions he needed for this part was addition.</p>
+               <p xml:id="p42">	Since the longitude for May 15 = Pachon 20 was found as Gemini 0° 53′, the Moon crossed the boundary Taurus 30° = Gemini 0° at some time between the two dates. To find out when this happened, our author needed to know how far the Moon advanced between the dates, that is, between 6 equinoctial hours after noon on Pachon 19 and Pachon 20, as well as how far the Moon had to advance between 6 hours after noon on Pachon 19 and the moment when it crossed from Taurus to Gemini. In the template table as reconstructed above, there is a column giving for each day the progress in longitude since the preceding day, which is simply the difference between the progress since epoch on the two days. If the template used by our author lacked that column, he could have done the subtraction himself, getting 12° 34′ (again ignoring the minutes). On the other hand, the Moon’s progress from Taurus 18° 19′ to the sign boundary was 30° – 18° 19′ = 11° 41′, so to obtain the fraction of a day needed to bring the Moon to the sign boundary, he would divide 11° 41′ by 12° 34′, obtaining approximately <mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML"><mfrac xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>56</mn></mrow><mrow><mn>60</mn></mrow></mfrac></mml:math> (supposing he did the division sexagesimally).<note place="foot" xml:id="ftn31" n="31"><p> One way to perform the division would be to convert both dividend and divisor into minutes, 11° 41′ becoming 701 and 12° 34′ becoming 754; then one would multiply 701 by 60 and divide the product by 754 to obtain approximately 56 as the number of sixtieths. For Theon of Alexandria’s discussion of methods of multiplying and dividing with sexagesimals see <ref target="https://papyri.info/biblio/103270">Rome 1936</ref>: 452–462.</p></note> Since the interval between the tabulated longitudes is 24 equinoctial hours, the sign-entry would take place approximately 22 <mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML"><mfrac xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>19</mn></mrow><mrow><mn>60</mn></mrow></mfrac></mml:math> equinoctial hours after the preceding tabulated date, which we recall was the 6th equinoctial hour after noon on May 14. The author appears to have chosen to give these times of sign-entry rounded to quarter-hours, so, using 22 <mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML"><mfrac xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>1</mn></mrow><mrow><mn>4</mn></mrow></mfrac></mml:math> hours, and subtracting 12 hours for the night, he was left with 10 <mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML"><mfrac xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>1</mn></mrow><mrow><mn>4</mn></mrow></mfrac></mml:math> hours which he treated as the seasonal hour of day of the sign-entry. For this calculation, therefore, he had to be able to perform subtraction and division with sexagesimals. A similar kind of calculation, a bit more complicated but requiring the same operations, would have given him the time and longitude of the conjunction. (We leave the verification of this as an exercise for the reader.)</p>
+               <p xml:id="p43">	Where would the ephemeris’s author have got the Standard Scheme tables? As it happens, we have a procedure text giving instructions for generating a Standard Scheme epoch table in <ref target="https://papyri.info/current/64100"><seg style="text-decoration: underline;">P.Ryl. 1 27</seg></ref> (third century) and a fragment of one for generating the template in P.Mich. 23 933 (edition forthcoming, P.Mich. inv. 6635, late first or early second century), so that it appears that one was expected to make the tables for oneself—though of course making copies of existing ones was also a possibility. We need not go into the details of how the numbers in the tables were calculated, but the arithmetical operations on sexagesimals that would be required are addition, subtraction, and multiplication of sexagesimal fractions by whole numbers. In other words, any astrologer who had the numerical skills to use the Standard Scheme tables also had the skills to make them. The same situation applies with respect to Babylonian-style tables for finding longitudes of the planets, which also employed the epoch-table-and-template format. We can generalize by saying that an astrologer working with arithmetically-based tables never needed to be able to do anything more advanced with sexagesimals than the four basic arithmetical operations addition, subtraction, multiplication, and division, and that he also had the skills required to make his own tables so long as he had the instructions for doing so. Perhaps it is worth remarking here that he did not need to <seg style="font-style: italic;">understand</seg> the astronomical meaning behind these calculations.</p>
+            </div>
+            <div type="section">
+               <head>5. Tables Based on Geometrical Theories, and Their Consequences</head>
+               <p xml:id="p44">The other kind of tables used for calculating positions of the Sun, Moon, and planets, namely those that were based on theories involving circular motions, also consisted of a pair of tables for each heavenly body, and again, one of them provided information referring to specific ranges of dates, while the other table was not date-specific but was valid, so to speak, for all time. The established terms for these tables are “mean motion table” and “anomaly table.”</p>
+               <p xml:id="p45">	The mean motion table gives the arcs in degrees (normally with sexagesimal fractions) that each moving component in the theory travels in units of time. To take a comparatively simple example (see Figure 1), a theory for the Moon may involve having the Moon travel along a circle (its “epicycle”) whose center travels at a different angular speed along a larger circle concentric with the Earth (its “deferent”). The mean motion table would accordingly list the arcs traveled by the Moon along its epicycle (the “mean motion in anomaly”) and the epicycle’s center along the deferent (the “mean motion in longitude”) corresponding to Egyptian calendar years, Egyptian 30-day months, single days, and equinoctial hours. The table would assume some “zero-date” for which the actual locations of the Moon on its epicycle and of the epicycle’s center on the deferent are given, so that by means of the numbers in the table, one could find these locations (the “mean position in anomaly” and “mean motion in longitude”) for any chosen date later than the zero-date. The only operation with sexagesimals required in using the mean motion table is addition.</p>
+               <p xml:id="p46">Figure 1. A simple geometrical theory of the Moon’s motion. The Moon revolves at a uniform speed along its epicycle circle, while the center of the epicycle revolves at a different uniform speed along the deferent circle which is concentric with the Earth. The arcs (measured in degrees) that the epicycle’s center and the Moon itself travel on their respective circles are the mean motions.</p>
+               <p xml:id="p47">	The anomaly table contains columns of data that allow one to derive the longitude of the body, that is, the direction within the zodiac in which it is seen by an observer on the Earth, from the “mean” positions that one has previously found using the mean motion table. For example, in an anomaly table based on the epicyclic theory of Moon described above, there would be a so-called “argument” column consisting of a list of numbers of degrees ascending in small steps from 0° to 360°, and a so-called “equation” column giving quantities, in degrees with sexagesimal fractions, that have been calculated by a trigonometrical formula derived from the theory. The user of the table would look up the mean position in anomaly in the argument column, read off the corresponding number in the equation column, and either add this number to or subtract it from the mean position in longitude to obtain the Moon’s actual longitude. Required operations on sexagesimals for this table include addition and subtraction but also interpolation (since a given value for the mean position in anomaly will normally fall between two tabulated argument values). The arithmetic for interpolation is similar to the calculations of sign-entries and conjunctions using the Standard Scheme that are discussed above in section 4, requiring multiplication and division of sexagesimals.</p>
+               <p xml:id="p48">	Fragments of mean motion tables in papyri include <ref target="https://papyri.info/current/65976"><seg style="text-decoration: underline;">P.Oxy. astr. 4174</seg></ref> (Moon, second or third century), <ref target="https://papyri.info/current/65977"><seg style="text-decoration: underline;">P.Oxy. astr. 4174a</seg></ref> (Sun, late second or early third century), <ref target="https://papyri.info/current/66031"><seg style="text-decoration: underline;">P.Oxy. astr. 4220</seg></ref> (Moon, second or third century), and the demotic PSI inv. 3051 (Moon, first century BCE, giving mean motions as degrees with no fractions);<note place="foot" xml:id="ftn32" n="32"><p> For PSI inv. 3051 see <ref target="https://papyri.info/biblio/103260">Jones, Ryholt, and Steele 2027</ref>.</p></note> P.Oxy. astr. 4220 also includes a fragment of an anomaly table for Venus. Notably, we have fragments of the mean motion tables and anomaly tables of Ptolemy’s <seg style="font-style: italic;">Handy Tables</seg> in <ref target="https://papyri.info/current/65969"><seg style="text-decoration: underline;">P.Oxy. astr. 4168</seg></ref> (mean motions of Sun and Moon and anomalies of the planets, fourth century), <ref target="https://papyri.info/current/65970"><seg style="text-decoration: underline;">P.Oxy. astr. 4169</seg></ref> (anomalies of the planets, third century), and <ref target="https://papyri.info/current/65971"><seg style="text-decoration: underline;">P.Oxy. astr. 4170</seg></ref> (mean motions of the planets, fifth century), as well as tables based on Ptolemy’s theories but with differences of format in <ref target="https://papyri.info/current/63834"><seg style="text-decoration: underline;">P.Lond. 3 1278</seg></ref> (mean motions of the planets, third century),<note place="foot" xml:id="ftn33" n="33"><p> <ref target="https://papyri.info/biblio/42657"><seg style="text-decoration: underline;">Neugebauer and Skeat 1958</seg></ref>.</p></note> <ref target="https://papyri.info/current/65974"><seg style="text-decoration: underline;">P.Oxy. astr. 4173</seg></ref> (mean motions of the planets, fourth century), and possibly <ref target="https://papyri.info/current/65975"><seg style="text-decoration: underline;">P.Oxy. astr. 4173a</seg></ref> (anomalies of the planets?, fourth century). The tables based on Ptolemy are particularly well understood because we can compare them with the <seg style="font-style: italic;">Handy Tables</seg> as transmitted through the medieval tradition and with Ptolemy’s <seg style="font-style: italic;">Almagest</seg> where the original versions of his tables were presented together with their derivations from the underlying theories.</p>
+               <p xml:id="p49">	Ptolemy’s theories for the motions of the Moon and planets are of a more complex nature than the simple epicyclic theory described above, and consequently his anomaly tables are more complex too. There are more columns of data, and to calculate a longitude one has to consult the table more than once, entering the argument column with different quantities and reading off the corresponding quantities in different columns. Though a single calculation involves more arithmetical operations than with the simpler kind of anomaly table, they are all of the same kinds as before, comprising additions, subtractions, multiplications, and divisions. In other words, even Ptolemy’s tables did not ask for more with respect to sexagesimal computation than the tables deriving from the Babylonian arithmetical tradition.</p>
+               <p xml:id="p50">	But could the users of this kind of table also construct them for themselves? In the case of mean motion tables, the answer is yes; they are in fact simpler in structure than epoch tables, since the part of a table for multiples of a particular time unit, say years or days, is obtained just by repeated addition of the same quantities, which could have been specified very succinctly in a procedure text along with the necessary zero-date information. Moreover one can get the quantities for the other time units from just the quantities for a single day by multiplying or dividing sexagesimals by whole numbers. And in fact users of these tables would from time to time have wanted to extend the part pertaining to motions in calendar years to enable calculations for dates after the latest date that the original table accommodated.</p>
+               <p xml:id="p51">	The anomaly tables are an entirely different matter. Even the equation column of the anomaly table for the simple epicyclic theory of the Moon has to be obtained by a multi-step trigonometrical calculation, while the chapters in Ptolemy’s <seg style="font-style: italic;">Almagest</seg> where he explains in full detail the derivation of his more elaborate lunar and planetary anomaly tables (<seg style="font-style: italic;">Alm.</seg> 5.7 and 11.10) are full of steps involving repeated use of his table of chords in a standard circle (<seg style="font-style: italic;">Alm.</seg> 1.11), which is the counterpart of modern tables of trigonometric functions, and extractions of square roots of sexagesimals. This is definitely beyond what an astrologer could be expected to do or even would have known how to do, and Ptolemy shows that he does not expect it since he did not include the chord table in the <seg style="font-style: italic;">Handy Tables</seg>, the version of his tables that was intended for practical use.</p>
+               <p xml:id="p52">	It is conceivable that there existed anomaly tables in which the numbers were computed using arithmetical sequences that only approximated the correct trigonometrical formulas, so that their construction would be within the competence of a typical numerically adept astrologer. However, the papyrus record attests to an increasing reliance on Ptolemy through the third and fourth centuries at the expense of the Babylonian-style tables, so that by the end of this period Ptolemy’s tables had achieved the primacy as practically the sole resource of astronomical calculation that they maintained in the Greek-speaking world until translations of Islamic tables began to appear around the end of the first millennium.<note place="foot" xml:id="ftn34" n="34"><p> <ref target="https://papyri.info/biblio/103273">Jones 2023</ref>: 288–293.</p></note> Hence the shift from tables based on arithmetical algorithms to tables based on trigonometrical calculations entailed a transition in the economy of astronomical tables, from localized production relying on procedure texts and general knowledge (among the astrological community) of sexagesimal arithmetic to circulation of pre-made packages of tables that provided the means of obtaining all the frequently required categories of astronomical data, while embodying a coherent system of astronomical theory—in a word, the <seg style="font-style: italic;">Handy Tables</seg>.</p>
+            </div>
+            <div type="bibliography">
+               <listBibl>
+                  <bibl>
+                     <ref target="https://papyri.info/biblio/103255">Al-Rawi, F. N. H. and George, A. (1992)</ref> “Enūma Anu Enlil XIV and Other Early Astronomical Tables,” Archiv für Orientforschung 38/39: 52–73. </bibl>
+                  <bibl>
+                     <ref target="https://papyri.info/biblio/17873">
+                        <seg style="text-decoration: underline;">Bagnall, R. S. and Worp, K. A. (2004)</seg>
+                     </ref> Chronological Systems of Byzantine Egypt. 2nd edition. Leiden. </bibl>
+                  <bibl>
+                     <ref target="https://papyri.info/biblio/66384">
+                        <seg style="text-decoration: underline;">Blass, F. (1887)</seg>
+                     </ref> Eudoxi ars astronomica qualis in charta aegyptiaca superest. Kiel. </bibl>
+                  <bibl>
+                     <ref target="https://papyri.info/biblio/16383">
+                        <seg style="text-decoration: underline;">Cribiore, R. (2001)</seg>
+                     </ref> Gymnastics of the Mind: Greek Education in Hellenistic and Roman Egypt. Princeton. </bibl>
+                  <bibl>
+                     <ref target="https://papyri.info/biblio/96058">
+                        <seg style="text-decoration: underline;">Fowler, D. H. (1999)</seg>
+                     </ref> The Mathematics of Plato's Academy: A New Reconstruction. 2nd edition. Oxford. </bibl>
+                  <bibl>
+                     <ref target="https://papyri.info/biblio/55718">
+                        <seg style="text-decoration: underline;">Fowler, D. H. and Turner, E. G. (1983)</seg>
+                     </ref> “Hibeh Papyrus i 27: An Early Example of Greek Arithmetical Notation,” Historia Mathematica 10: 344–359. </bibl>
+                  <bibl>
+                     <ref target="https://papyri.info/biblio/103239">
+                        <seg style="text-decoration: underline;">Gillings, R. J. (1982)</seg>
+                     </ref> Mathematics in the Time of the Pharaohs. New York.</bibl>
+                  <bibl>
+                     <ref target="https://papyri.info/biblio/103238">
+                        <seg style="text-decoration: underline;">Imhausen, A. (2016)</seg>
+                     </ref> Mathematics in Ancient Egypt: A Contextual History. Princeton. </bibl>
+                  <bibl>
+                     <ref target="https://papyri.info/biblio/64035">
+                        <seg style="text-decoration: underline;">Jones, A. (1994)</seg>
+                     </ref> “The Place of Astronomy in Roman Egypt,” Apeiron 27: 25–51.</bibl>
+                  <bibl>
+                     <ref target="https://papyri.info/biblio/103241">
+                        <seg style="text-decoration: underline;">Jones, A. (1997)</seg>
+                     </ref> “Studies in the Astronomy of the Roman Period I: The Standard Lunar Scheme,” Centaurus 39: 1–36. </bibl>
+                  <bibl>
+                     <ref target="https://papyri.info/biblio/15610">
+                        <seg style="text-decoration: underline;">Jones, A. (1999)</seg>
+                     </ref> Astronomical Papyri from Oxyrhynchus. 2 volumes. Philadelphia. </bibl>
+                  <bibl>
+                     <ref target="https://papyri.info/biblio/103273">Jones, A. (2023)</ref> “The Study of Astronomical Papyri from Neugebauer to Today,” in S. Schiødt, A. Jacob, and K. Ryholt (eds), Scientific Traditions in the Ancient Mediterranean and Near East: Joint Proceedings of the 1st and 2nd Scientific Papyri from Ancient Egypt International Conferences, May 2018, Copenhagen, and September 2019, New York. New York: 253–322. </bibl>
+                  <bibl>
+                     <ref target="https://papyri.info/biblio/103274">Jones, A. (2025)</ref> “Greek Sexagesimals and Zeros,” in L. Totelin and E. Perkins (eds), Tools, Techniques, and Technologies: Essays on Ancient Science and its Reception in Honour of Liba Taub. Berlin: 231–251. </bibl>
+                  <bibl>
+                     <ref target="https://papyri.info/biblio/103259">Jones, A., Quack, J. F., and Ryholt, K. (2027)</ref> “New Astral Papyri from Tebtunis III: A Demotic Epoch Table with an Archaeological Context (P.Tebt. astr. 26),” ZPE 241: forthcoming.</bibl>
+                  <bibl>
+                     <ref target="https://papyri.info/biblio/103260">Jones, A., Ryholt, K., and Steele, J. (2027)</ref> “A Lunar Mean Motion Table in a Demotic Papyrus: PSI inv. 3051 recto,” Journal for the History of Astronomy 58: forthcoming.</bibl>
+                  <bibl>
+                     <ref target="https://papyri.info/biblio/103275">Jones, A. and Schironi, F. (forthcoming)</ref> “P.Hib. 1.27 Revisited: A Hellenistic Astronomical Text Fusing Egyptian and Greek Elements,” in A. Jacob, S. Schiødt, and I. Christensen (eds), Proceedings of the Scientific Papyri from Ancient Egypt International Conferences, Leipzig, 5–6 October, 2023, and Tübingen, 30 September–1 October, 2024. New York: forthcoming.</bibl>
+                  <bibl>
+                     <ref target="https://papyri.info/biblio/103249">
+                        <seg style="text-decoration: underline;">Leitz, C. (1989)</seg>
+                     </ref> Studien zur ägyptischen Astronomie. Wiesbaden: 22–34.</bibl>
+                  <bibl>
+                     <ref target="https://papyri.info/biblio/103248">
+                        <seg style="text-decoration: underline;">Neugebauer, O. (1926)</seg>
+                     </ref> Die Grundlagen der ägyptischen Bruchrechnung. Berlin. </bibl>
+                  <bibl>
+                     <ref target="https://papyri.info/biblio/103251">
+                        <seg style="text-decoration: underline;">Neugebauer, O. (1955)</seg>
+                     </ref> Astronomical Cuneiform Texts. 3 volumes. London. </bibl>
+                  <bibl>
+                     <ref target="https://papyri.info/biblio/5579">
+                        <seg style="text-decoration: underline;">Neugebauer, O. (1957)</seg>
+                     </ref> The Exact Sciences in Antiquity. 2nd edition. Providence.</bibl>
+                  <bibl>
+                     <ref target="https://papyri.info/biblio/8622">
+                        <seg style="text-decoration: underline;">Neugebauer, O. (1975)</seg>
+                     </ref> A History of Ancient Mathematical Astronomy. 3 volumes. Berlin. </bibl>
+                  <bibl>
+                     <ref target="https://papyri.info/biblio/42657">
+                        <seg style="text-decoration: underline;">Neugebauer, O. and Skeat, T. L. (1958)</seg>
+                     </ref> “The Astronomical Tables P. Lond. 1278. With a Note on the Palaeography of the Fragments,” Osiris 13: 93–113. </bibl>
+                  <bibl>
+                     <ref target="https://papyri.info/biblio/103246">
+                        <seg style="text-decoration: underline;">Ossendrijver, M. (2012)</seg>
+                     </ref> Babylonian Mathematical Astronomy: Procedure Texts. New York. </bibl>
+                  <bibl>
+                     <ref target="https://papyri.info/biblio/103247">
+                        <seg style="text-decoration: underline;">Ossendrijver, M. (2026)</seg>
+                     </ref> Babylonian Mathematical Astronomy: Planetary Tables. Cham. </bibl>
+                  <bibl>
+                     <ref target="https://papyri.info/biblio/96040">
+                        <seg style="text-decoration: underline;">Parker, R. A. (1972)</seg>
+                     </ref> Demotic Mathematical Papyri. Providence.</bibl>
+                  <bibl>
+                     <ref target="https://papyri.info/biblio/103250">
+                        <seg style="text-decoration: underline;">Pingree, D. E. (1997)</seg>
+                     </ref> Preceptum Canonis Ptolomei. Louvain-la-Neuve.</bibl>
+                  <bibl>
+                     <ref target="https://papyri.info/biblio/103256">Proust, C. (2022)</ref> “The Sexagesimal Place-Value Notation and Abstract Numbers in Mathematical Cuneiform Texts,” Historia Mathematica 59: 54–70. </bibl>
+                  <bibl>
+                     <ref target="https://papyri.info/biblio/103276">Quack, J. F. (2018)</ref> “Egypt as an Astronomical-Astrological Centre Between Mesopotamia, Greece, and India,” in D. Brown (ed.), The Interactions of Ancient Astral Science. Bremen: 69–123.</bibl>
+                  <bibl>
+                     <ref target="https://papyri.info/biblio/103270">Rome, A. (1936)</ref> Commentaires de Pappus et de Théon d’Alexandrie sur l’Almageste. Tome II. Théon d’Alexandrie, Commentaires sur les livres 1 et 2 de l’Almageste. Città del Vaticano.</bibl>
+                  <bibl>
+                     <ref target="https://papyri.info/biblio/103277">Schomberg, A. (2018)</ref> “The Karnak Clepsydra and its Successors: Egypt's Contribution to the Invention of Time Measurement,” in J. Berking (ed.), Water Management in Ancient Civilizations. Berlin: 321–346. </bibl>
+                  <bibl>
+                     <ref target="https://papyri.info/biblio/103244">
+                        <seg style="text-decoration: underline;">Sidoli, N. (2015)</seg>
+                     </ref> “Mathematics Education,” in W. M. Bloomer (ed.), A Companion to Ancient Education. Chichester: 387–400. </bibl>
+                  <bibl>
+                     <ref target="https://papyri.info/biblio/103245">
+                        <seg style="text-decoration: underline;">Spalinger, A. (1991)</seg>
+                     </ref> “Remarks on an Egyptian Feast Calendar of Foreign Origin,” Studien zur altägyptischen Kultur 18: 349–373. </bibl>
+               </listBibl>
+            </div>
+         </div>
+      </body>
+   </text>
+</TEI>
