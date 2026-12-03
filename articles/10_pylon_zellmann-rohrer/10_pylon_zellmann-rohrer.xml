@@ -1,0 +1,357 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="https://tei-c.org/release/xml/tei/custom/schema/relaxng/tei_all.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<?xml-model href="https://tei-c.org/release/xml/tei/custom/schema/relaxng/tei_all.rng" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+   <teiHeader>
+      <fileDesc>
+         <titleStmt>
+            <title>Didyme and Her Dowry at Ibion Eikosipentaron: More of P.Fam.Tebt. 23</title>
+            <author>
+               <name>
+                  <forename>Michael</forename>
+                  <surname>Zellmann-Rohrer</surname>
+               </name>
+               <affiliation>Macquarie University</affiliation>
+               <email>michael.zellmann-rohrer@mq.edu.au</email>
+            </author>
+         </titleStmt>
+         <editionStmt>
+            <edition>
+               <date>2026-12-03</date>
+            </edition>
+         </editionStmt>
+         <publicationStmt>
+            <p>unknown</p>
+         </publicationStmt>
+         <sourceDesc>
+            <p>Converted from a Word document</p>
+         </sourceDesc>
+      </fileDesc>
+      <encodingDesc>
+         <ab>Converted from a Word document for Pylon.</ab>
+      </encodingDesc>
+      <revisionDesc>
+         <listChange>
+            <change>
+               <date>2026-12-03T17:03:58Z</date>
+               <name>Microsoft Office User</name>
+            </change>
+         </listChange>
+      </revisionDesc>
+   </teiHeader>
+   <text>
+      <front>
+         <docTitle>
+            <titlePart type="MainTitle">Didyme and Her Dowry at Ibion Eikosipentaron: More of P.Fam.Tebt. 23</titlePart>
+         </docTitle>
+      </front>
+      <body>
+         <div type="article">
+            <note type="acknowledgement">I thank Bianca Borrelli, Graham Claytor, and Nick Gonis for comments on this edition. All remaining errors are my own.</note>
+            <div type="epidoc" subtype="DDB">
+               <div type="introduction">
+                  <p xml:id="p1">The fragmentary <ref target="https://papyri.info/editions/p.hamb/1/62">P.Hamb. 1 62</ref>, which was republished as <ref target="https://papyri.info/editions/p.fam.tebt/23">P.Fam.Tebt. 23</ref>, is missing its left edge, a loss estimated by the first editor at about 20 letters per line. Some of that left part can be identified in a fragment now in London, which makes a nearly direct join. The London papyrus is apparently coterminous with a horizontal strip broken off on either side along vertical fold-lines, of which eleven counterparts, each about 3 cm in width, can be counted in the Hamburg fragment; at least two more are still missing to make up the left edge. The full text is republished here based on facsimiles.</p>
+                  <p xml:id="p2">The papyrus belongs to a well-known archive, of Philosarapis son of Lysimachos <seg style="font-style: italic;">alias</seg> Didymos, a substantial part of which was published in P.Fam.Tebt.<note place="foot" xml:id="ftn1" n="1"><p> <ref target="https://www.trismegistos.org/archive/192">TM Arch 192</ref>; for overviews, see <ref target="https://papyri.info/biblio/103284">Smolders 2015</ref>; <ref target="https://papyri.info/biblio/98646">Rowlandson 2016</ref>; <ref target="https://papyri.info/biblio/100819">Broux 2019</ref>: 399–401; for the texts, add now <ref target="https://papyri.info/biblio/96183">Amory 2022</ref>.</p></note> The London fragment was registered at the British Museum in a group (Papyri 1875–1983) of “[m]iscellaneous documents, official, legal, and private, chiefly of the 1st–3rd cent[uries], with a few Ptolemaic and one Byzantine,”<note place="foot" xml:id="ftn2" n="2"><p> <ref target="https://papyri.info/biblio/103281">British Museum 1925</ref>: 475.</p></note> acquired in 1911.<note place="foot" xml:id="ftn3" n="3"><p> <ref target="https://papyri.info/biblio/34376">Bell 1933</ref>: 514.</p></note> Internal records indicate that the lot to which it belongs (Papyri 1873–2016) was purchased on 15 May of that year from Ali Abd el-Haj,<note place="foot" xml:id="ftn4" n="4"><p> <ref target="https://papyri.info/biblio/96042">Micucci 2022a</ref>: §1.</p></note> <seg style="font-style: italic;">alias</seg> Ali el-Arabi, a dealer active at Giza.<note place="foot" xml:id="ftn5" n="5"><p> <ref target="https://papyri.info/biblio/84769">Hagen and Ryholt 2016</ref>: 192–195.</p></note> From the same lot 46 papyri from the archive have now been published.<note place="foot" xml:id="ftn6" n="6"><p> <ref target="https://papyri.info/search?COLLECTION=current&amp;TRANSC=&amp;DOCS_PER_PAGE=15&amp;SERIES=p.fam.tebt">P.Fam. Tebt.</ref> 1, 2, 4–8, 10–12, 14–16, 17 (with <ref target="https://papyri.info/current/10734">P.Coles 20</ref>), 18, 22, 24–28, 30–35, 38–55; <ref target="https://papyri.info/current/981666">P.Lond. inv. 1979</ref> (<ref target="https://papyri.info/biblio/96207">Micucci 2022b</ref>: 101–104 no. 1). Federica Micucci identified further addenda from this lot in the British Library, which will be published in a volume dedicated to her memory.</p></note> The Hamburg portion was acquired from Maurice Nahman in Cairo on 26 March 1912 through the Deutsches Papyruskartell, along with two others inventoried as P. Hamb. inv. 318 (<ref target="https://papyri.info/current/21047">P.Hamb</ref><ref target="https://papyri.info/current/21047" xml:space="preserve">. </ref><ref target="https://papyri.info/current/21047">1</ref><ref target="https://papyri.info/current/21047" xml:space="preserve"> 6</ref><ref target="https://papyri.info/current/21047">0</ref> [90; Hermopolis Magna]) and 319 (<ref target="https://papyri.info/current/11406">P.Hamb</ref><ref target="https://papyri.info/current/11406" xml:space="preserve">. </ref><ref target="https://papyri.info/current/11406">1</ref><ref target="https://papyri.info/current/11406" xml:space="preserve"> 64</ref> [104; Euhemeria]).<note place="foot" xml:id="ftn7" n="7"><p> <ref target="https://papyri.info/biblio/96031">Essler 2021</ref>: 196.</p></note> I am not aware of other joins between Hamburg and London papyri.</p>
+                  <p xml:id="p3">The archive documents four generations of a wealthy family who belonged to the elite “6475 Hellenes in the Arsinoite nome,” whose land holdings centered around the village of Tebtunis and who eventually became citizens of the new city of Antinoopolis. Here, in a transaction at Tebtunis, Didyme, daughter of Lysimachos, sells by cession to Lysimachos, son of Didymos, some property in Ibion Eikosipentarouron, the name given under the variant Ibion Eikosipentarourou. Both parties are registered in the nome capital, Arsinoe. Didyme had acquired the property through a division of the object of an earlier cession from her husband, Herakleides, son of Maron, which she divided in 119 with three other parties. The buyer, Lysimachos, simultaneously registers the property with the <seg style="font-style: italic;">bibliophylakes</seg>, one of whom confirms its entry into the register. As the hand is the same throughout, and subscriptions are lacking, the document would seem to be a copy. B. A. van Groningen hypothesized that Lysimachos, for the convenience of all concerned, obtained an authorization from the <seg style="font-style: italic;">bibliophylakes</seg> in the capital in advance of the formal registration in the village <seg style="font-style: italic;">grapheion</seg>, the final step that this composite document reflects.<note place="foot" xml:id="ftn8" n="8"><p> Cf., e.g., <ref target="https://papyri.info/current/14474">SB 14 11533</ref> (104; Arsinoite), with copies of three documents (two cessions and a registration), and <ref target="https://papyri.info/current/11677">SB 24 16256</ref> (c. 117/118; Arsinoite), with copies of five (marriage contract, division of property, extract from a census register, and a registration of and a declaration concerning enslaved persons), in both cases copied in the same respective hand.</p></note> The place of the document in the archive of the seller’s family might be explained by the disposition in the cession of rights of use benefitting the land that remained in Didyme’s possession, or the confirmation that she was no longer liable for the corresponding taxes.</p>
+                  <p xml:id="p4">The parcel ceded here, 5 ½ ⅟₆₄ aruras of catoecic land, ⅛ arura of “village impost” (ἐπιβολὴ κώμης ), and ¼ of a watchtower, is the northern part of a larger plot of 10 ½ ⅟₆₄ aruras and ¼ arura of impost. In addition to the sale price of 2000 drachmas, the new fragment establishes that Lysimachos will “leave” (ὑπ]oλ̣ε̣ί̣ψ̣ει, <ref target="#ed1ln8">8</ref>) to Didyme the right to use a drying-place (ψυγμός), apparently for the continued working of the southern part of the plot, which remained in her possession.</p>
+                  <p xml:id="p5">The three partners (κοινωνοί, <ref target="#ed1ln4">4</ref>) to the division of 119 are most likely the three children of Herakleides and Didyme herself. The occasion for that transaction was perhaps the death of Herakleides in 114, or, as Graham Claytor suggests to me, an earlier attempt by Herakleides to save family property in view of his debts, which led his son Herakleides <seg style="font-style: italic;">alias</seg> Valerius to renounce his inheritance (cf. <ref target="https://papyri.info/current/10737">P.Coles 20</ref>). The current sale could have had the further benefit of ensuring that the land remained in the family, while further distancing it from attempts to collect on the previous owner’s debts: the buyer’s heir was Herakleia, wife of Herakleides–Valerius (<ref target="https://papyri.info/current/10746">P.Fam.Tebt</ref><ref target="https://papyri.info/current/10746">. 28</ref>), son of Didyme and Herakleides and her <seg style="font-style: italic;">kyrios</seg> in the present contract.<note place="foot" xml:id="ftn9" n="9"><p> <ref target="https://papyri.info/biblio/98646">Rowlandson 2016</ref>: 332–333.</p></note> That the new fragment identifies the land as previously “ceded” ([παραχ]ω̣ρητῶν, <seg style="font-style: italic;">sc</seg>. ἀρουρῶν, 4) strengthens the proposal of Jane Rowlandson that it may be the same land as that inherited by Herakleides from his mother Thaubarion and cited in <ref target="https://papyri.info/current/10726">P.Fam.Tebt. 1</ref> (89/90) in connection with the dowry of Didyme, to which that document would have confirmed her right.<note place="foot" xml:id="ftn10" n="10"><p> <ref target="https://papyri.info/biblio/98646">Rowlandson 2016</ref>: 335.</p></note></p>
+                  <p xml:id="p6">The other gains from the new fragment are modest, chiefly confirmations or refinements of previous supplements of formulaic language. The transaction does refer after all to a formal transfer of title (μετεπιγραφή, 3) in a register of catoecic land, which the first editor doubted. The receiving official of the registration among the two Arsinoite <seg style="font-style: italic;">bibliophylakes</seg> is now identified as Herakleides, who may also have borne a double name (27 n.).</p>
+                  <p xml:id="p7">Iota adscript is used inconsistently (e.g., ἐνεστώσηι ἡμέρᾳ , <ref target="#ed1ln23">23</ref>) and sometimes wrongly (e.g., Διδύμηι, <ref target="#ed1ln1">1</ref>). Other notable spellings are ἐξυμφώνου for ἐκ συμφώνου  (<ref target="#ed1ln9">9</ref>) and ποτίσζονται for ποτίζονται (<ref target="#ed1ln10">10</ref>), and the rare πυργομάγδωλος, apparently a genitive of πυργομάγδωλ (<ref target="#ed1ln7">7</ref>), as is μάγδωλος (<ref target="#ed1ln8">8</ref>) of μάγδωλ. There are a few corrections in the original hand. Horizontal strokes fill the ends of lines <ref target="#ed1ln5">5–8</ref> and <ref target="#ed1ln10">10–13</ref>. In ἀμετακείνητα (<ref target="#ed1ln18">18</ref>) the copyist has avoided a hole in the original surface. The back of the London fragment is blank, and presumably that of the Hamburg fragment too, which is obscured by its modern mounting. A <seg style="font-style: italic;">kollesis</seg> appears near the right edge of the London fragment, which the writing crosses downhill.</p>
+                  <table>
+                     <row>
+                        <cell style="text-align: justify;">P.Lond. inv. 1967 + P. Hamb. inv. 317</cell>
+                        <cell style="text-align: center;">
+                           <p style="text-align: center;">4.9 × 21.7 cm (London)</p>
+                           <p style="text-align: center;">36.5 × 22.0 cm (Hamburg)</p>
+                           <p style="text-align: center;">39.5 × 22.0 cm (restored)</p>
+                        </cell>
+                        <cell style="text-align: right;">23 March 123</cell>
+                     </row>
+                     <row>
+                        <cell style="text-align: justify;">TM 10741</cell>
+                        <cell style="text-align: justify;"/>
+                        <cell style="text-align: right;">Tebtunis</cell>
+                     </row>
+                  </table>
+               </div>
+               <div copyOf="#ed1" type="edition"/>
+               <div copyOf="#trans1" type="translation"/>
+               <div type="commentary">
+                  <note>
+                     <p xml:id="p11"><ref>1.</ref> ] (ἔτους) ζ: [ἔτους ἑβδόμου  edd.pr. The low, rounded trace crossing the (ἔτους) sign probably (so Graham Claytor, referring to the discussion in the commentary to P.Bas. 2 22.1) belongs to an expression of the fact that the document is a copy (cf. <ref target="#fn22">22 n</ref>. below), but [ἀντίγραφον παραχωρήσεω]ς̣ is difficult. Perhaps the trace is an abbreviation stroke in a shortened writing of the same, as in <ref target="https://papyri.info/editions/sb/16/13072">SB 16 13072</ref>.1 (Soknopaiou Nesos, 155) [ἀντίγραφον παραχωρήσ]ε̣(ως), though the stroke is not the same; a photograph shows there the end of an oblique stroke at topline.</p>
+                  </note>
+                  <note>
+                     <p xml:id="p12"><ref>2.</ref> [μετὰ κυρίου τοῦ υἱοῦ Ἡρ]ακλείδου τοῦ καί     : [μετὰ κυρίου τοῦ υἱοῦ αὐτῆς]    P.Fam. Tebt., [μετὰ κυρίου τοῦ συγγενοῦς]    ed.pr.</p>
+                  </note>
+                  <note>
+                     <p xml:id="p13"><ref>3.</ref> [αὐτοῦ καὶ τοῖς παρ’ αὐτοῦ εἰς] μ̣ετεπιγραφήν   . With [αὐτοῦ καὶ τοῖς παρ’ αὐτῶν]  ed.pr. filled the entire gap, assuming that there was no space for μετεπιγραφήν; this restoration was also printed in P.Fam.Tebt.</p>
+                  </note>
+                  <note>
+                     <p xml:id="p14"><ref>3–4.</ref> προγεγραμμέ[νης Πολέμωνος μερίδος παραχ]ω̣ρητῶν παρὰ Ἡρακλείδου     : προγεγραμμέ[νης πρότερον Ἡ]ρακλείδου  edd. The anaphoric reference to the <seg style="font-style: italic;">meris </seg>is restored after <ref target="https://papyri.info/current/28792">P.Mert. 3 122 + P.Yale 4 162</ref>.9 (125; Tebtunis); for the expression with παραχωρητός, cf. <ref target="https://papyri.info/current/15026">SPP 20 7</ref>.14 (after 158; Arsinoite).</p>
+                  </note>
+                  <note>
+                     <p xml:id="p15"><ref>4.</ref> ἐπιβεβληκότων: so Wilcken (P.Hamb. 1 p. 269 [<ref target="https://beehive.zaw.uni-heidelberg.de/hgv/10741">BL 3.103</ref>]); ἐπικεκλη⟨ρω⟩κότων, P.Fam.Tebt.</p>
+                  </note>
+                  <note>
+                     <p xml:id="p16"><ref>5.</ref> [γραφείου  ἀ]ρουρῶν  : [γραφείου, ἀρουρῶν edd.; probably κλήρου κατοικικοῦ ἀ]ρουρῶν, cf. κλήρου κατοικικοῦ ἀρούρας in the following line and, e.g.,   <ref target="https://papyri.info/current/9028">BGU 1 282 </ref>.21–22 (175–180; Arsinoite).</p>
+                     <p xml:id="p17">ἐπιβολῆς κώμης . For the category, see P.Ryl. 2 202.1 n; <ref target="https://papyri.info/biblio/3811">Wallace 1938</ref>: 20–21; <ref target="https://papyri.info/biblio/40118">Johnson 1952</ref>. As often in the Arsinoite, the impost is associated with holdings of catoecic land. The rate here (just over ⅟₄₂ aruras of impost per arura of catoecic land) is relatively low: ⅟₂₄ (¼ arura of impost to 6 aruras of catoecic land) and ⅟₃₂ (1 ¼ aruras to 40 aruras) are discussed in P.Coll.Youtie 1 19.10 n.; <ref target="https://papyri.info/current/11690">P.Lond. 2 (p. 220) 311</ref> (149; Herakleia) reflects ⅟₁₅ (⅓ aruras to 5 aruras). For Johnson (<ref target="https://papyri.info/biblio/40118">1952: 64–65</ref>), this document, the latest mention of the impost in a sale of land (which remains the case, to my knowledge), is insufficient evidence to prove the view of ed.pr. that by this date the ἐπιβολή had passed into the ownership of the seller.</p>
+                  </note>
+                  <note>
+                     <p xml:id="p18"><ref>6.</ref> [διατεινούσας λιβὸς ἐπ’ ἀπηλ]ι̣ώτην κλήρου  : [λίβα ἐπ’ ἀπηλιώτην κλήρου  edd. For the restoration cf. <ref target="#fn24">24</ref> below.</p>
+                  </note>
+                  <note>
+                     <p xml:id="p19"><ref>6–7.</ref> κατ’ ἐπι[βολὴν τοῦ ὄντος παντὸς ἐ]δάφους σὺν ταῖς: καὶ ἐπὶ [ταῖς ἐξ αὐτῶν γεινομέναις]         edd. The restoration follows <ref target="https://papyri.info/current/28792">P.Mert. 3 122 + P.Yale 4 162</ref>.15 (125; Tebtunis).</p>
+                  </note>
+                  <note>
+                     <p xml:id="p20"><ref>7.</ref> ἐπιβάλλ̣ο̣ν̣: ἐπ̣ιβά̣λ[ο]ν̣ edd.</p>
+                     <p xml:id="p21">πυργομάγδωλος. The structure appears elsewhere only in <ref target="https://papyri.info/current/9028">BGU 1 282</ref>.13 (175–180; Arsinoite), located in an ἐλαιών (restored in a similar situation in <ref target="https://papyri.info/current/9227">BGU 2 542</ref>.6–7 [165; Athenas Kome]). The nominative πυργομάγδωλ established by the former is noteworthy as a Greek-Aramaic hybrid; cf. also μάγδωλος as the genitive of an apparent μάγδωλ here in 8.</p>
+                  </note>
+                  <note>
+                     <p xml:id="p22"><ref>7–8.</ref> παρακε[χωρημένων ἀρουρῶν ὑπ]ολ̣ε̣ί̣ψ̣ει  : παρακε[χωρημένων παρέξει]  edd. The restoration of a statement of concession follows <ref target="https://papyri.info/current/13809">PSI 8 909</ref>.24–25 (44; Tebtunis).</p>
+                  </note>
+                  <note>
+                     <p xml:id="p23"><ref>8.</ref> ψυγμόν. Without further specification a paved place or otherwise prepared ground for drying chaff seems most likely: so <ref target="https://papyri.info/current/5287" xml:space="preserve"> https://papyri.info/current/5287. 2 69</ref>.9 (34 BCE; Euhemeria); cf. also <ref target="https://papyri.info/current/12925">P.Ryl. 2 139</ref>.12 (34; Euhemeria), where the enigmatic σέννιον containing wheat may be compared to the σέντιον, a loanword in the Coptic <seg style="font-style: italic;">Martyrdom </seg>of Chamoul, belonging to some bakers (cod. p. 103.4–5; <ref target="https://papyri.info/biblio/103283">Zellmann-Rohrer 2023</ref>: 315 [text]; 327 [translation]). Elsewhere it is specified in connection with use for a pottery (<ref target="https://papyri.info/current/15408">P.Oxy</ref><ref target="https://papyri.info/current/15408" xml:space="preserve">. </ref><ref target="https://papyri.info/current/15408">50</ref><ref target="https://papyri.info/current/15408" xml:space="preserve"> 3595</ref>–<ref target="https://papyri.info/current/15410">3597</ref> [240–260]; <ref target="https://papyri.info/current/28415">P.Tebt. 2 342</ref>.22 [late 2nd cent.]), for cultivation of figs (P.Duk. inv. 85, line 8 [<ref target="https://papyri.info/biblio/78084">Mairs 2010</ref>; 14; Bakchias?]; and for fullers (<ref target="https://papyri.info/current/3722">P.Tebt</ref><ref target="https://papyri.info/current/3722" xml:space="preserve">. </ref><ref target="https://papyri.info/current/3722">1</ref><ref target="https://papyri.info/current/3722" xml:space="preserve"> </ref><ref target="https://papyri.info/current/3722">86r</ref>.47, 51 [late 2nd cent. BCE; Krokodilopolis]; cf. the ψυγμογναφεύς on record in <ref target="https://papyri.info/current/25460">SB 24 15920</ref>.5 [87 or 103?; Hermopolis]).</p>
+                     <p xml:id="p24">ἀμμάτων ἐνβαδικῶν . A relatively early application of this land-measure (generally ⅟₆₄ arura: <ref target="https://papyri.info/biblio/96063">Benaissa 2020</ref>: 259, with references to further literature); I know of no parallels before the second century. The qualification ἐμβαδικός is elsewhere in the documents applied only to the cubit; cf. P.Math. fol. E verso 4–8 (4th cent.; Oxyrhynchus?), where the εὐθυμητρικὸς πῆχυς  is opposed to the ἐμβαδικὸς πῆχυς  as units of length and area respectively.</p>
+                  </note>
+                  <note>
+                     <p xml:id="p25"><ref>9.</ref> []ης ε̣ἰ̣ς̣ ἀπόθεσ̣ι̣ν καὶ συνκομιδήν  : [εἰς ]η̣ν  καὶ συνκομιδήν edd.; I have also considered π̣ρ̣ό̣ς̣. For the new reading cf. P.Duk. inv. 85, lines 8–9 (cit. 8 n. above) ἐφ’ ᾧ ἕξω εἰς ἀναξήραν̣σ̣ιν τοῦ φοίνικος ψυγμόν (…) καὶ ταμιῆον̣ εἰς ἀπόθεσιν; <ref target="https://papyri.info/current/9258">BGU 2 606</ref>.5–6 (306; Krokodilopolis), κέλλαι δύο [πρὸς ἀ]πόθεσιν ἀχύρου καὶ χόρτου  ; <ref target="https://papyri.info/current/18355">SB 18 13153</ref>v (238) ἐπιδοχὴ μισθώσεως καμ̣αρ̣ῶν̣ η̣ πρὸς ἀπόθ(εσιν) [   ; <ref target="https://papyri.info/current/12294">P.Mich. 12 629</ref>.7–9 (166–169; Karanis) πρὸς [τὴ]ν̣ τ̣ῶ̣ν γενημάτων συνκομι[δήν.</p>
+                  </note>
+                  <note>
+                     <p xml:id="p26"><ref>10.</ref> [βορρᾶ  κ]α̣ὶ̣ Λυ[σι]μ̣[ά]χου   : [βορρᾶ  καὶ Λυσιμά]χου    P.Fam.Tebt.; [βορρᾶ τοῦ δεῖνος καὶ Ἐπιμά]χου     ed.pr. In addition to Διδύμου and Μύσθου as suggested by van Groningen, a restoration [Ἀπολλωνίου] to make the first of the three brothers a homonym with his father may be considered. A homonym of the middle brother is the husband and <seg style="font-style: italic;">kyrios</seg> of the Tamystha <seg style="font-style: italic;">alias</seg> Mystharion who makes a loan to Herakleides <seg style="font-style: italic;">alias</seg> Valerius, son and <seg style="font-style: italic;">kyrios</seg> of the seller in the present document, in <ref target="https://papyri.info/current/10740">P.Fam.Tebt. 22</ref> (122).</p>
+                  </note>
+                  <note>
+                     <p xml:id="p27"><ref>11.</ref> [διῶρυξ δι’ ἧς ποτίζονται αἱ α]ὐ̣τ̣[α]ὶ̣ [ἄ]ρουραι· [π]ά̣ντα δέ    : [διῶρυξ ]α̣ντα  P.Fam.Tebt.; [διῶρυξ· καὶ ποτίσζεσθαι ⟨μὲν⟩ π]ά̣ντα {δέ}  ed.pr. Cf. the cession <ref target="https://papyri.info/current/14474">SB 14 11533</ref>.1.13 (104; Arsinoite), in the same position following the neighbors, πάντα δὲ [ἀκολούθως τῇ] (…) ἐκχωρήσι     (similarly 2.13). The rest of the restoration is suggested by, e.g., the second cession copied in the same composite document (col. 2), where the southern neighbor Ἡρακλ̣ίου τοῦ Ἡρωδίο(υ) κλῆρος καὶ ποτίστρα δι’ ἧς̣ π̣[ο]τίζεται ἡ ἐκκεχωρη̣μένη γῆι         (10–11) is followed by the northern neighbor Γαίου Οὐαλερίου Φρόντωνο(ς) κλῆρος καὶ ποτίστρα δι’ ἧς ποτίζετ(αι) ἡ αὐτ̣ὴ̣ γ̣ῆι        (11–12).</p>
+                     <p xml:id="p28">ἐπιποτισμ̣ο̣ῖ̣ς̣. I know of no other occurrences of the noun; it seems to indicate additional irrigation, cf. the bare ποτίζω in <ref target="ed1ln10">10</ref> and <ref target="https://papyri.info/current/930">P.Cair.Zen. 2 59286</ref>.3 (250 BCE; Philadelphia) ἵν]α προσβοτανισθῆ̣[ι] κ̣αὶ ἐπιποτι[σθῆι. The canals mentioned as neighbors may be connected with the ἐπιποτισμοί: perhaps Didyme arranged for new channel construction after the cited contract, or additional water rights beyond those previously allotted.</p>
+                  </note>
+                  <note>
+                     <p xml:id="p29"><ref>12.</ref> [κατοίκων οἰκονομίας κ]αὶ ἀπέχειν̣ [τ]ή̣[ν] : read by a suggestion of Bianca Borrelli; [κατοίκων ⟨   ⟩ καὶ ἀπέχειν τήν]   P.Fam.Tebt.; ⟨οἰκονομίας⟩ ed.pr. In <ref target="https://papyri.info/current/14759">SB 18 13764</ref>.15 (148–161; Arsinoite), on the basis of which Sijpesteijn (<ref target="https://papyri.info/biblio/58185">1986: 182</ref>) endorsed the correction of Meyer, there is only τὰς [διὰ] τ̣ῶ̣ν καταλοχισ(μῶν) οἰκονο(μίας); the supplement proposed here follows the name of the register, καταλοχισμοὶ τῶν κατοίκων (cf., e.g., <ref target="https://papyri.info/current/11325">P.Grenf. 2 42</ref>.1 [86; Arsinoite]).</p>
+                  </note>
+                  <note>
+                     <p xml:id="p30"><ref>13.</ref> [ὀγδόου τετρακαιεξηκοστοῦ] πᾶν : [τετρακαιεξηκοστοῦ] edd.</p>
+                  </note>
+                  <note>
+                     <p xml:id="p31"><ref>14.</ref> παρακεχωρ]ημένα καθώς: παρακεχωρημένα] ὡς   edd.</p>
+                  </note>
+                  <note>
+                     <p xml:id="p32"><ref>15.</ref> [πάντων, σιτικῶν τε καὶ] ἀργυρικῶν κα̣ί : [πάντων, ἀρταβιῶν ναυβίων κ]α̣ί  edd. The restoration follows, e.g., <ref target="https://papyri.info/current/10566">P.Coll.Youtie 1 19</ref>.17–18 (44; Krokodilopolis); <ref target="https://papyri.info/current/10748">P.Fam.Tebt. 3</ref>.19–20 (92).</p>
+                     <p xml:id="p33">τοῦ ἕκτου ἔτους: ἔτους    om. P.Fam.Tebt.</p>
+                  </note>
+                  <note>
+                     <p xml:id="p34"><ref>16</ref> [ἐμποιήσεως ἐπὶ τὸν ἅπ]α̣ντα χρόνον πρός τε    : [ἐμποιήσεως διὰ παντός, καὶ] πρὸς {τε}   edd.</p>
+                  </note>
+                  <note>
+                     <p xml:id="p35"><ref>17.</ref> [ἄκυρος ἔστω χωρὶς το]ῦ̣ ἐκτίνειν αὐτήν    : [ἄκυρος ἔστω καὶ ἀποτίσειν τ]ή̣ν   edd.; the articular infinitive construction is not yet paralleled but suggested by χωρὶς τοῦ (…) εἶναι in 18 below. I have also considered καὶ προ]σ̣εκτίνειν (cf. <ref target="https://papyri.info/current/18572">BGU 4 1129</ref>.34 [13 BCE; Alexandria]), but the return to indirect discourse is unexpected.</p>
+                  </note>
+                  <note>
+                     <p xml:id="p36"><ref>18.</ref> [καὶ δαπανήματα καὶ ἐ]π̣ίτιμον ἀργυ[ρίο]υ : [διπλᾶ καὶ ἐπίτιμον ἀργυρίο]υ  edd.</p>
+                  </note>
+                  <note>
+                     <p xml:id="p37"><ref>19.</ref> []ρησεις ἐπε̣[τε]λέσθηι: [ τε]λεσθῆι edd.; perhaps, e.g., [καὶ καθότι ἡ παραχ]ώ̣ρησεις  (for παραχώρησις, as further on in this line), cf. <ref target="https://papyri.info/current/4815">BGU 8 1732</ref>.18 (68/67 BCE; Herakleopolis) καὶ μηδὲν ἧ[σσ]ο̣ν ἡ παραχ̣ώρη̣[σις] κυρία ἔστωι [καθότ]ι ἑκόντες σ̣[υνεχώρησαν] .</p>
+                  </note>
+                  <note>
+                     <p xml:id="p38"><ref>20–26.</ref> The new fragment confirms wherever relevant the restorations of previous editors. A reconstruction of the family of Lourios <seg style="font-style: italic;">alias </seg>Apollonios, keeper of the γραφεῖον, is proposed in P.Kron. pp. xxx–xxxii; his tenure has most recently been dated between 118 and 135: <ref target="https://papyri.info/biblio/103282">Mambrioni and Maravela 2025</ref>: 391 n. 35, with a revised family tree at 401.</p>
+                  </note>
+                  <note>
+                     <p xml:id="p39"><ref>21.</ref> Previous editors have not numbered this line; it remains possible that another heading (cf. 1 n. above) stood in the gap, such as ἀντίγραφον ἀπογραφῆς  (so <ref target="https://papyri.info/current/8886">BGU 1 112</ref> [60/61; Karanis]; <ref target="https://papyri.info/current/41440">4 1034</ref> [197; Ptolemais Euergetis]).</p>
+                  </note>
+                  <note>
+                     <p xml:id="p40"><ref>27.</ref> [  Ἡρακ]λ̣είδης γεγ[υ]μ̣νασιαρχηκώς: [Διονύσιος γεγυ]μνασιαρχηκώς    ed.pr., but considering that the name of either of the <seg style="font-style: italic;">bibliophylakes</seg> addressed in 21 might have stood here; van Groningen leaves the name unrestored. The presence of Herakleides is now assured, and space is lacking for [Διονύσιος γεγυμνασιαρχηκώς]  in full before it; an abbreviation of only one and not the other title would be unexpected. If there was not a simple <seg style="font-style: italic;">vacat</seg> (as in 20), perhaps the colleague of Dionysios, restored from <ref target="https://papyri.info/current/13577">P.Tebt. 2 472</ref> (120/21) to fit the gap in 21, gave a double name here. A Δημήτριος ὁ καὶ Ἡρακλείδης  is on record as <seg style="font-style: italic;">bibliophylax</seg> in the previous decade, whose colleague was Thrakidas (<ref target="https://papyri.info/current/110060">P.Berl.Cohen</ref><ref target="https://papyri.info/current/110060" xml:space="preserve"> 18</ref> [ca. 116, the date of <ref target="https://papyri.info/current/13718">P.Wisc. 2 54</ref>, in which his names appear in reverse order]). The division of property in 119 (3 above), however, was registered with “predecessors,” which does not favor an identification, unless it is taken to refer only to the situation of Dionysos.</p>
+                  </note>
+               </div>
+            </div>
+            <div type="bibliography">
+               <listBibl>
+                  <bibl>
+                     <ref target="https://papyri.info/biblio/96183">Amory, Y. (2022)</ref> “A Glimpse into the Fourth Generation of the Philosarapis Archive: SB III 7244 and Its Unpublished Recto,” <seg style="font-style: italic;">APF</seg> 68: 109–145.</bibl>
+                  <bibl>
+                     <ref target="https://papyri.info/biblio/34376">Bell, H. I. (1933)</ref> “Diplomata Antinoitica,” <seg style="font-style: italic;">Aegyptus</seg> 13: 514–528.</bibl>
+                  <bibl>
+                     <ref target="https://papyri.info/biblio/96063">Benaissa, A. (2020)</ref> “Late Antique Papyri from Hermopolis in the British Library I,” <seg style="font-style: italic;">ZPE</seg> 215: 257–272.</bibl>
+                  <bibl>
+                     <ref target="https://papyri.info/biblio/103281">British Museum (1925)</ref>
+                     <seg style="font-style: italic;">Catalogue of Additions to the Manuscripts in the British Museum in the Years 1911–1915</seg>. London.</bibl>
+                  <bibl>
+                     <ref target="https://papyri.info/biblio/100819">Broux, Y. (2019)</ref> “Life Portraits: People of a Multicultural Generation,” in K. Vandorpe (ed.), <seg style="font-style: italic;">A Companion to Greco-Roman and Late Antique Egypt</seg>. Hoboken, NJ: 395–404.</bibl>
+                  <bibl>
+                     <ref target="https://papyri.info/biblio/96031">Essler, H. (2021)</ref> “Zur Entstehung der Hamburger Papyrussammlung,” <seg style="font-style: italic;">APF</seg> 67 2021: 166–208.</bibl>
+                  <bibl>
+                     <ref target="https://papyri.info/biblio/84769">Hagen, F. and K. Ryholt (2016)</ref>
+                     <seg style="font-style: italic;">The Antiquities Trade in Egypt 1880–1930: The H. O. Lange Papers</seg>. Copenhagen.</bibl>
+                  <bibl>
+                     <ref target="https://papyri.info/biblio/40118">Johnson, A. C. (1952)</ref> “The ἐπιβολή of Land in Roman Egypt,” <seg style="font-style: italic;">Aegyptus </seg>32: 61–72.</bibl>
+                  <bibl>
+                     <ref target="https://papyri.info/biblio/78084">Mairs, R. (2010)</ref> “An Early Roman Application for Lease of a Date Crop (<seg style="font-style: italic;">P. Duk. inv. </seg>85) and the ‘Six-Choinix Measure of the <seg style="font-style: italic;">Hermeneus</seg>,’” <seg style="font-style: italic;">ZPE </seg>172: 183–191.</bibl>
+                  <bibl>
+                     <ref target="https://papyri.info/biblio/103282">Mambrioni, C. and A. Maravela (2025)</ref> “New Information on Two Elite Families of Tebtunis and Ptolemais Euergetis,” <seg style="font-style: italic;">APF</seg> 71: 380–403.</bibl>
+                  <bibl>
+                     <ref target="https://papyri.info/biblio/96042">Micucci, F. (2022a)</ref> “Sale of a House in Soknopaiou Nesos: SB 22 15472 Completed,” <seg style="font-style: italic;">Pylon </seg>1 &lt;https://doi.org/10.48631/pylon.2022.1.89353&gt;.</bibl>
+                  <bibl>
+                     <ref target="https://papyri.info/biblio/96207">Micucci, F. (2022b)</ref> “Seven Second-Century Tax Receipts from the Arsinoite Nome in the British Library,” <seg style="font-style: italic;">BASP</seg> 59: 101–119.</bibl>
+                  <bibl>
+                     <ref target="https://papyri.info/biblio/98646">Rowlandson, J. (2016)</ref> “Additions to the Philosarapis Archive: The Contributions of Women to the Family’s Wealth,” <seg style="font-style: italic;">BASP </seg>53: 315–353.</bibl>
+                  <bibl>
+                     <ref target="https://papyri.info/biblio/58185">Sijpesteijn, P. (1986)</ref> “Six Papyri from the Michigan Collection,” <seg style="font-style: italic;">Tyche </seg>1: 178–188.</bibl>
+                  <bibl>
+                     <ref target="https://papyri.info/biblio/103284">Smolders, R. (2015)</ref> “Philoserapis Son of Lysimachos <seg style="font-style: italic;">alias</seg> Didymos,” in K. Vandorpe, W. Clarysse, and H. Verreth (eds.), <seg style="font-style: italic;">Graeco-Roman Archives from the Fayum</seg>. Leuven: 307–314.</bibl>
+                  <bibl>
+                     <ref target="https://papyri.info/biblio/3811">Wallace, S. L. (1938)</ref>
+                     <seg style="font-style: italic;">Taxation in Egypt from Augustus to Diocletian</seg>. Princeton.</bibl>
+                  <bibl>
+                     <ref target="https://papyri.info/biblio/103283">Zellmann-Rohrer, M. (2023)</ref> “The Coptic Martyrdom of St. Chamoul,” <seg style="font-style: italic;">AB </seg>141: 57–97.</bibl>
+               </listBibl>
+            </div>
+         </div>
+      </body>
+   </text>
+   <TEI>
+      <teiHeader>
+         <fileDesc>
+            <titleStmt>
+               <title/>
+            </titleStmt>
+            <publicationStmt>
+               <authority>Papyri.info</authority>
+               <idno type="TM"/>
+               <idno type="HGV"/>
+            </publicationStmt>
+            <sourceDesc>
+               <msDesc>
+                  <msIdentifier>
+                     <repository/>
+                     <idno type="invNo"/>
+                  </msIdentifier>
+                  <history/>
+               </msDesc>
+            </sourceDesc>
+         </fileDesc>
+         <encodingDesc>
+            <p>This file encoded to comply with EpiDoc Guidelines and Schema version 8</p>
+         </encodingDesc>
+         <profileDesc>
+            <langUsage>
+               <language ident="fr">Französisch</language>
+               <language ident="en">Englisch</language>
+               <language ident="de">Deutsch</language>
+               <language ident="it">Italienisch</language>
+               <language ident="es">Spanisch</language>
+               <language ident="la">Latein</language>
+               <language ident="el">Griechisch</language>
+            </langUsage>
+         </profileDesc>
+      </teiHeader>
+      <text>
+         <body>
+            <div type="bibliography" subtype="principalEdition"/>
+         </body>
+      </text>
+   </TEI>
+   <TEI xml:lang="en">
+      <teiHeader>
+         <fileDesc>
+            <titleStmt>
+               <title/>
+            </titleStmt>
+            <publicationStmt>
+               <authority>Duke Collaboratory for Classics Computing (DC3)</authority>
+               <idno type="filename"/>
+               <idno type="ddb-hybrid"/>
+               <idno type="HGV"/>
+               <idno type="TM"/>
+               <availability>
+                  <p>© Duke Databank of Documentary Papyri. This work is licensed under a
+                <ref type="license" target="http://creativecommons.org/licenses/by/3.0/">Creative 
+                  Commons Attribution 3.0 License</ref>.</p>
+               </availability>
+            </publicationStmt>
+            <sourceDesc>
+               <p/>
+            </sourceDesc>
+         </fileDesc>
+         <profileDesc>
+            <langUsage>
+               <language ident="en">English</language>
+               <language ident="grc">Greek</language>
+               <language ident="la">Latin</language>
+            </langUsage>
+         </profileDesc>
+      </teiHeader>
+      <text>
+         <body>
+            <head xml:lang="en"/>
+            <div xml:id="ed1" xml:lang="grc" type="edition" xml:space="preserve"><ab>
+<lb n="1"/><gap reason="lost" quantity="20" unit="character" precision="low"/><gap reason="illegible" quantity="1" unit="character"/> <expan><ex>ἔτους</ex></expan> <num value="7">ζ</num> Αὐτοκρά<supplied reason="lost">το</supplied>ρος Καίσαρος Τ<unclear>ρ</unclear>αϊανοῦ Ἁδριανοῦ Σεβαστοῦ Φαμεν<supplied reason="lost">ω</supplied>θ <num value="27">κ<unclear>ζ</unclear>̅</num> ἐν Τεπτύνι τῆς Πολέμωνος μερίδος τοῦ Ἀρσινοΐτου νομοῦ. ὁμολογεῖ <choice><reg>Διδύμη</reg><orig>Διδύμηι</orig></choice> Λυσιμάχου τοῦ Λυσιμάχου <expan>ὡ<ex>ς</ex></expan> <expan><ex>ἐτῶν</ex></expan> <num value="75">οε</num> <expan>ο<ex>ὐλὴ</ex></expan> ὀφρύι ἀριστερᾷ
+<lb n="2"/><supplied reason="lost">μετὰ κυρίου τοῦ υἱοῦ Ἡρ</supplied>ακλείδου τοῦ καὶ Οὐαλερίου Ἡρακλείδου <expan>ὡ<ex>ς</ex></expan> <expan><ex>ἐτῶν</ex></expan> <num value="46">μϛ</num> <expan>ο<ex>ὐλὴ</ex></expan> γόνατι <expan>δεξ<ex>ιῶι</ex></expan> Λυ<unclear>σι</unclear>μάχωι Διδύμου τοῦ Λυσιμάχου <expan>ὡ<ex>ς</ex></expan> <expan><ex>ἐτῶν</ex></expan> <num value="68">ξη</num> <expan>ο<ex>ὐλὴ</ex></expan> γόνατι δεξιῶι παρακεχωρηκέναι αὐτῶι Λυσιμάχωι ὥστε καὶ <choice><reg>ἐκγόνοις</reg><orig>ἐγγόνοις</orig></choice>
+<lb n="3"/><supplied reason="lost">αὐτοῦ καὶ τοῖς παρ’ αὐτοῦ εἰς</supplied> <unclear>μ</unclear>ετεπιγραφὴν ἀπὸ τῆς προγεγραμμένης ἡμέρας ἐπὶ τὸν ἅπαντα χρόνον ἀπὸ τῶν <choice><reg>ὑπαρχουσῶν</reg><orig>ὑπαρχόντων</orig></choice> αὐτῆι Διδύμηι περὶ κώμην Ἰβιῶνα Εἰκοσιπενταρούρου τῆς προγεγραμμέ
+<lb n="4" break="no"/><supplied reason="lost">νης Πολέμωνος μερίδος παραχ</supplied><unclear>ω</unclear>ρητῶν παρὰ Ἡρακλείδου Μάρωνος καὶ ἐπιβεβληκότων αὐτῆι <choice><reg>ἐκ</reg><orig>ἐγ</orig></choice> διαιρέσεως ἧς ἀνήνεγκεν πρὸς <num value="3">γ</num> κοινωνοὺς τῷ <num value="3">γ</num> <expan><ex>ἔτει</ex></expan> Ἁδριανοῦ Καίσαρος τοῦ κυρίου μηνὶ Παχων <num value="28"><hi rend="supraline">κη</hi></num> διὰ τοῦ ἐνθάδε
+<lb n="5"/><supplied reason="lost">γραφείου</supplied> <gap reason="lost" quantity="15" unit="character" precision="low"/> <supplied reason="lost">ἀ</supplied>ρουρῶν δέκα ἡμίσους ἑκκαιδεκάτου καὶ ἐπιβολῆς κώμης τετάρτ<unclear>ου</unclear> <unclear>ἀρού</unclear>ρης, τῶν ἐπὶ τὸ αὐτὸ ἀρουρῶν δέκα ἡμίσους τετάρτου ἑκκαιδεκάτου, τὰς ἐκ τοῦ πρὸς βορρᾶ μέρους τούτων
+<lb n="6"/><supplied reason="lost">διατεινούσας λιβὸς ἐπ’ ἀπηλ</supplied><unclear>ι</unclear>ώτην κλήρου κατοικικοῦ ἀρούρας <num value="5">πέντε</num> ἡμίσους τετρακαιεξηκοστοῦ καὶ ἐπιβολῆς ὀγδόου ἀρούρης τὰς ἐπὶ τὸ αὐτὸ <subst><add place="inline">ἀρούρας</add><del rend="corrected"><gap reason="illegible" quantity="1" unit="character"/><certainty match=".." locus="value"/></del></subst> πέντε ἥμισυ ὄγδοον τετρακαιεξηκοστὸν κατ’ ἐπι
+<lb n="7" break="no"/><supplied reason="lost">βολὴν τοῦ ὄντος παντὸς ἐ</supplied>δάφους σὺν ταῖς τοῦ ἐνεστῶτος <num value="7">ζ</num> <expan><ex>ἔτους</ex></expan> προσόδοις πάσαις καὶ τὸ ἐπιβάλ<unclear>λον</unclear> ταῖς παρακεχωρημέ<unclear>ν</unclear>αις ἀρούραις τέταρτον μέρος τοῦ ὄντος πυργομάγδωλος· ἀπὸ δὲ τῶν παρακε-
+<lb n="8"/><supplied reason="lost">χωρημένων ἀρουρῶν ὑπ</supplied>ο<unclear>λείψ</unclear>ει ὁ <unclear>Λ</unclear>υσίμαχος ταῖς <choice><reg>λοιπαῖς</reg><orig>λοιπᾶς</orig></choice> ταῖς ἀπὸ νότου τῆς Διδύμης <unclear>ἀ</unclear>ρ<unclear>ο</unclear>ύραις ψυγμὸν ἐκ τοῦ πρὸς ν<unclear>ότο</unclear>ν ἐξαπηλιώτην μέρους τοῦ μάγδωλος ἀμμάτων <choice><reg>ἐμβαδικῶν</reg><orig>ἐνβαδικῶν</orig></choice> τεσσάρων
+<lb n="9"/><gap reason="lost" quantity="19" unit="character" precision="low"/>ης <unclear>εἰς</unclear> ἀπόθε<unclear>σι</unclear>ν καὶ <choice><reg>συγκομιδὴν</reg><orig>συνκομιδὴν</orig></choice> τῶν ἐν <supplied reason="omitted">αὐ</supplied>τα<add place="above">ῖ</add>ς σπαρησομέ<unclear>ν</unclear>ων· <choice><reg>γείτονες</reg><orig>γίτ<unclear>ο</unclear>ν<unclear>ες</unclear></orig></choice> δὲ τῶν παρακεχωρη<unclear>μέ</unclear>νων ἀρουρῶν καθὼς <choice><reg>ἐκ συμφώνου</reg><orig>ἐξυμφώνου</orig></choice> ὑπηγόρευσαν νότου αἱ λοιπαὶ τῆς Διδύμης ἄρουραι,
+<lb n="10"/><supplied reason="lost">βορρᾶ</supplied> <gap reason="lost" quantity="9" unit="character"/> <supplied reason="lost">κ</supplied><unclear>αὶ</unclear> Λυ<supplied reason="lost">σι</supplied><unclear>μ</unclear><supplied reason="lost">ά</supplied>χου καὶ Ἀρείου τῶν τριῶν Ἀπολλωνίου κλῆρος, λι<unclear>βὸ</unclear>ς γύης δημόσιος μεθ’ ὅν ἐστιν διῶρυξ δι’ ἧς <choice><reg>ποτίζονται</reg><orig>ποτίσζονται</orig></choice> αἱ παρακεχωρημέναι ἄρουραι, ἀπηλιώτου ἑτέρα
+<lb n="11"/><supplied reason="lost">διῶρυξ δι’ ἧς ποτίζονται αἱ α</supplied><unclear>ὐτ</unclear><supplied reason="lost">α</supplied><unclear>ὶ</unclear> <supplied reason="lost">ἄ</supplied>ρουραι· <supplied reason="lost">π</supplied><unclear>ά</unclear>ντα δὲ ἐφ’ οἷς ἐπεκράτησεν ἡ <choice><reg>Διδύμη</reg><orig>Διδύμηι</orig></choice> ἐπιποτισ<unclear>μοῖς</unclear> ἀκ<supplied reason="lost">ολο</supplied>ύθ<unclear>ως</unclear> <unclear>τῆ</unclear>ι π<unclear>ρογε</unclear>γραμ<unclear>μ</unclear>ένηι διαιρέσει· κυρίας δὲ εἶναι καὶ τὰς διὰ τῶν <choice><reg>καταλοχισμῶν</reg><orig>καταλοχεισμῶν</orig></choice> τῶν
+<lb n="12"/><supplied reason="lost">κατοίκων οἰκονομίας κ</supplied>αὶ ἀπέχει<unclear>ν</unclear> <supplied reason="lost">τ</supplied><unclear>ὴ</unclear><supplied reason="lost">ν</supplied> ὁμολογοῦσαν Διδύμην παρὰ τοῦ Λυσιμάχου τὸ ἑσταμένον παραχωρητικὸν κεφάλαιον τῶν παρακεχωρημένων σὺν ἐπιβολῆι ἀρουρῶν πέντε ἡμίσους
+<lb n="13"/><supplied reason="lost">ὀγδόου τετρακαιεξηκοστοῦ</supplied> πᾶν ἐκ <unclear>π</unclear>λήρους ἀργυρίου δραχμὰς <num value="2000"><choice><reg>δισχιλίας</reg><orig>δισχειλίας</orig></choice></num> παραχρῆμα διὰ χειρὸς ἐξ οἴκου καὶ βεβαιώσειν αὐτήν τε Διδύμην καὶ τοὺς παρ’ αὐτῆς τῷ Λυσιμάχωι καὶ τοῖς
+<lb n="14"/><supplied reason="lost">παρ’ αὐτοῦ τὰ παρακεχωρ</supplied>ημένα καθὼς <choice><reg>πρόκειται</reg><orig>πρόκιται</orig></choice> πάσηι βεβαιώσει ἃ καὶ <choice><reg>παρέξεσθαι</reg><orig>παραέξασθαι</orig></choice> ἀνέπαφα καὶ ἀνενεχύραστα καὶ <choice><reg>ἀνεπιδάνειστα</reg><orig>ἀνεπιδάνιστα</orig></choice> καὶ καθαρὰ ἀπὸ μὲν δημοσίων <expan>τελεσμάτ<ex>ων</ex></expan>
+<lb n="15"/><supplied reason="lost">πάντων, σιτικῶν τε καὶ</supplied> ἀργυρικῶν κ<unclear>α</unclear>ὶ παντὸς <subst><add place="inline">δημοσίου</add><del rend="corrected">δημοσσ-</del></subst> εἴδους ἀπ<unclear>ὸ</unclear> <unclear>τ</unclear>ῶν ἔμπροσθεν χρόνων μέχρι τοῦ διεληλυθότος ἕκτου ἔτους καὶ αὐτοῦ τοῦ ἕκτου ἔτους, ἀπὸ δὲ <choice><reg>ἰδιωτικῶν</reg><orig>εἰδιωτικῶν</orig></choice> καὶ πάσης
+<lb n="16"/><supplied reason="lost">ἐμποιήσεως ἐπὶ τὸν ἅπ</supplied><unclear>α</unclear>ντα χρόνον πρός τε τὰ προκείμενα μηδὲν <choice><reg>ἐγκαλέσειν</reg><orig>ἐνκαλέσειν</orig></choice> μηδὲ ἀμφισβητήσειν μηδὲ <choice><reg>ἐπελεύσεσθαι</reg><orig>ἐπελεύσασθαι</orig></choice>· ἐὰν δὲ ἐπέλθῃ ἢ <choice><reg>ἐγκαλέσῃ</reg><orig>ἐνκαλέσηι</orig></choice>, ἡ ἔφοδος καὶ <choice><reg>ἔγκλησις</reg><orig>ἔνκλησις</orig></choice>
+<lb n="17"/><supplied reason="lost">ἄκυρος ἔστω χωρὶς το</supplied><unclear>ῦ</unclear> ἐκτίνειν αὐτὴν Διδύμην τῷ Λυσιμάχωι τοῦ <choice><reg>μὴ</reg><orig>μὴι</orig></choice> <choice><reg>βεβαιοῦν</reg><orig>βεβαιοῖν</orig></choice> ἢ μὴ <choice><reg>παρέχεσθαι</reg><orig>παρέχηται</orig></choice> παραχρῆμα ὅ τε εἴληφεν παραχωρητικὸν κεφάλαιον μεθ’ <choice><reg>ἡμιωλίας</reg><orig>ἡμιωλείας</orig></choice> καὶ τὰ βλάβη
+<lb n="18"/><supplied reason="lost">καὶ δαπανήματα καὶ ἐ</supplied><unclear>π</unclear>ίτιμον ἀργυ<supplied reason="lost">ρίο</supplied>υ δραχμὰς <num value="1000"><choice><reg>χιλίας</reg><orig>χειλίας</orig></choice></num> καὶ εἰς τὸ δημόσιον τὰς <choice><reg>ἴσας</reg><orig>εἴσας</orig></choice> καὶ μηδὲν ἧσσον χωρὶς τοῦ τὰ ὁμολογημένα κύρια εἶναι καὶ <choice><reg>ἀμετακίνητα</reg><orig>ἀμετακείνητα</orig></choice> διὰ παντὸς
+<lb n="19"/><gap reason="lost" quantity="18" unit="character" precision="low"/><gap reason="illegible" quantity="1" unit="character"/>ρησεις <choice><reg>ἐπετελέσθη</reg><orig>ἐπ<unclear>ε</unclear><supplied reason="lost">τε</supplied>λέσθηι</orig></choice> ἡ <choice><reg>παραχώρησις</reg><orig>παραχώρησεις</orig></choice> κυρία <choice><reg>ἔστω</reg><orig>ἔστωι</orig></choice>.
+<lb n="20"/><supplied reason="lost"> <space extent="unknown" unit="character"/> </supplied> <supplied reason="lost">ἀνα</supplied><unclear>γ</unclear>έγραπται διὰ Λουρ<supplied reason="lost">ίου</supplied> τοῦ καὶ Ἀπολλωνίου τοῦ <subst><add place="inline">πρὸς</add><del rend="corrected"><gap reason="illegible" quantity="1" unit="character"/><certainty match=".." locus="value"/></del></subst> τῶι γραφείωι κώμης Τεπτύνεως καὶ Κερκεσούχων ὄρους <expan><ex>ἔτους</ex></expan> ἑβδόμου Ἁδριανοῦ Καίσαρος τοῦ κυρίου Φαμενωθ <num value="27"><hi rend="supraline">κζ</hi></num>.
+21.<gap reason="lost" extent="unknown" unit="character"/> <space extent="unknown" unit="character"/>
+<lb n="22"/><supplied reason="lost">Διονυσίῳ καὶ Ἡρακλείδῃ γ</supplied>εγυμνασιαρχηκ<unclear>ό</unclear>σι <expan>βιβλ<ex>ιοφύλαξιν</ex></expan> <choice><reg>ἐγκτήσεων</reg><orig>ἐνκτήσεων</orig></choice> Ἀρσινοΐτου
+<lb n="23"/><supplied reason="lost">παρὰ Λυσιμάχου Διδύμου τ</supplied>οῦ Λυσιμάχου <unclear>ἀ</unclear>ναγραφομένου ἐπ’ ἀμφόδου Θαραπίας· χωρὶς ὧν ἀπεγραψάμην διὰ τῶν προτέρων προσαπογράφομαι καὶ ἃς <choice><reg>παρακεχώρημαι</reg><orig>παραεχώρημαι</orig></choice> δι’ ὑμῶν τῇ ἐνεστώσηι ἡμέρᾳ
+<lb n="24"/><supplied reason="lost">παρὰ Διδύμης Λυσιμάχου τ</supplied>οῦ Λυσιμάχου ἀναγραφομένης ἐπ’ ἀμφόδου Ταμείων ἀπογεγραμμένης τοῖς προτέροις κλήρου κατοικικοῦ ἀρούρας <num value="5">πέντε</num> <num value="1/2">ἥμισυ</num> <num value="1/64">τετρακαιεξηκοστὸν</num> καὶ ἐπιβολῆς ὄγδοον τὰς
+<lb n="25"/><supplied reason="lost">ἐπὶ τὸ αὐτὸ ἀρούρας <num value="5">πέντε</num></supplied> <num value="1/2"><supplied reason="lost">ἥ</supplied><unclear>μισυ</unclear></num> <num value="1/8">ὄγδοον</num> <num value="1/64">τ<supplied reason="lost">ε</supplied>τρακαιεξηκοστὸ<unclear>ν</unclear></num> ἐκ τοῦ πρὸς βορρᾶ μέρους <choice><reg>διατεινούσας</reg><orig>διατίνουσαν</orig></choice> λίβα ἐπ’ ἀπηλιώτην ἀπὸ ἀρουρῶν <num value="10">δέκα</num> <num value="1/2">ἡμίσους</num> <num value="1/4">τετάρτου</num> <num value="1/16">ἑκκαιδεκάτου</num> περὶ Ἰβιῶνα <choice><reg>Εἰκοσιπεντ<lb n="26" break="no"/><supplied reason="lost">αρούρων</supplied></reg><orig>Εἰκοσαπεντε
+<lb n="26" break="no"/><supplied reason="lost">αρούρων</supplied></orig></choice> <supplied reason="lost">καθαρὰς ἀπὸ ὀφειλῆ</supplied><unclear>ς</unclear> πάσης <supplied reason="lost">κ</supplied>αὶ <choice><reg>διεγγυήματος</reg><orig>διενγυήματο<supplied reason="lost">ς</supplied></orig></choice> παραχωρητικοῦ κεφαλαίου δραχμῶν <num value="2000"><choice><reg>δισχιλίων</reg><orig>δισχειλίων</orig></choice></num>· διὸ ἐπιδίδωμι τὴν ἀπογραφήν.
+<lb n="27"/><gap reason="lost" quantity="19" unit="character" precision="low"/> <supplied reason="lost">Ἡρακ</supplied><unclear>λ</unclear>είδης γεγ<supplied reason="lost">υ</supplied><unclear>μ</unclear>νασιαρχηκὼς διὰ Ἀπολλωνίου γραμματ<unclear>έ</unclear>ως· <expan>κατακεχώριστ<ex>αι</ex></expan>· <expan><ex>ἔτους</ex></expan> ἑβδόμου Ἁδριανοῦ Καίσαρος τοῦ κυρίου <subst><add place="inline">Φαμενωθ</add><del rend="corrected">φαμενωτ <certainty match=".." locus="value"/></del></subst> <num value="27">κ<hi rend="supraline">ζ</hi></num>.</ab></div>
+         </body>
+      </text>
+   </TEI>
+   <TEI xml:lang="en">
+      <teiHeader>
+         <fileDesc>
+            <titleStmt>
+               <title type="main"/>
+            </titleStmt>
+            <publicationStmt>
+               <authority>Duke Collaboratory for Classics Computing (DC3)</authority>
+               <idno type="filename"/>
+               <idno type="TM"/>
+               <idno type="HGV"/>
+               <availability>
+                  <p>© Heidelberger Gesamtverzeichnis der griechischen Papyrusurkunden Ägyptens. This work is licensed under 
+                a <ref target="http://creativecommons.org/licenses/by/3.0/" type="license">Creative Commons Attribution 3.0 License</ref>.</p>
+               </availability>
+            </publicationStmt>
+            <sourceDesc>
+               <p>The contents of this document are generated from SOSOL.</p>
+            </sourceDesc>
+         </fileDesc>
+         <profileDesc>
+            <langUsage>
+               <language ident="fr">Französisch</language>
+               <language ident="en">Englisch</language>
+               <language ident="de">Deutsch</language>
+               <language ident="it">Italienisch</language>
+               <language ident="es">Spanisch</language>
+               <language ident="la">Latein</language>
+               <language ident="el">Griechisch</language>
+               <language ident="ar">Arabisch</language>
+            </langUsage>
+         </profileDesc>
+      </teiHeader>
+      <text>
+         <body>
+            <div xml:id="trans1" xml:lang="en" type="translation" xml:space="preserve"><p>
+[Copy of cession(?):] Year 7 of Emperor Traianus Hadrianus Caesar Augustus, Phamenoth 27, in Tebtunis of the meris of Polemon of the Arsinoite nome, Didyme, daughter of Lysimachos, son of Lysimachos, about 75 years old, with a mark on her left brow, with her son as her kyrios, Herakleides alias Valerius, son of Herakleides, about 46 years old, with a mark on his right knee, acknowledges to Lysimachos, son of Didymos, son of Lysimachos, about 68 years old, with a mark on his right knee, that she has ceded to Lysimachos himself as well as to his descendants and associates in transfer of title, from the day written above for all time, out of the property belonging to Didyme herself around the village Ibion Eikosipentarouron of the meris of Polemon written above, which has been ceded from Herakleides, son of Maron, and assigned to her from the division that she has made with 3 partners in the 3rd year of Hadrianus Caesar the lord in the month Pachon, the 28th, through the grapheion here, <milestone unit="line" n="5"/> of the ten and a half and a sixteenth aruras [of catoecic land?] and of a quarter of an arura of village impost, of the total ten and a half and a fourth and a sixteenth, the ones from the part north of these, extending from west to east, of catoecic allotment five and a half and a sixty-fourth aruras and of impost an eighth arura, in total five and a half and an eighth and a sixty-fourth aruras, in proportion to the entire existing ground area, with all the revenues of the current 7th year and the quarter share assigned to the ceded aruras of the existing tower. Out of the ceded aruras, Lysimachos will leave with the rest of the aruras to the south of Didyme a drying-place on the south-east part of the tower of four square ammata … for the storage and gathering of what will be sown in (the aruras). The neighbours of the ceded aruras, as (the parties) have dictated in agreement, are: to the south the remaining aruras of Didyme; <milestone unit="line" n="10"/> to the north the allotment of … and Lysimachos and Areios, the three sons of Apollonios; to the west a strip of public land behind which is a canal through which the ceded aruras are irrigated; to the east, another canal through which the same aruras are irrigated, and all—on the condition of (provision of) the additional(?) irrigation(-sources?) of which Didyme has taken control—(is) according to the division mentioned above. (Didyme) also (acknowledges) that the transactions (made) through the registrations of catoecic land are binding, and that the acknowledging party, Didyme, receives from Lysimachos the established sum for the cession of the ceded five and a half and an eighth and a sixty-fourth aruras with impost, entire, in full, two thousand silver drachmas, immediately, hand to hand, from the house, and that both Didyme herself and her associates will guarantee for Lysimachos and his associates what has been ceded, as given above, with every guarantee, which she will also furnish free from encumbrance and mortgage and loan and clear of all public dues, <milestone unit="line" n="15"/> both in grain and in silver, and of every form of public (dues), from previous times up to the past sixth year and the sixth year itself, and from private (costs) and every claim for all time, and will make no accusation or dispute or proceeding against what is given above. If she makes a proceeding or accusation, let the proceeding and accusation be invalid, in addition to Didyme herself paying a penalty to Lysimachos for not confirming or not furnishing immediately the sum for the cession that she has received plus half and the damages and expenses and as an additional penalty one thousand silver drachmas and the same to the fiscus and nothing less, in addition to what is agreed being binding and unaltered entirely, [and inasmuch as the cession?] has been fulfilled, let the cession be binding.
+<milestone unit="line" n="20" rend="break"/> It has been registered through Lourios alias Apollonios, the one in charge of the grapheion of the villages of Tebtunis and Kerkesouchon Oros, in the seventh year of Hadrianus Caesar the lord, Phamenoth 27.
+[Copy of registration(?)]
+To Dionysios and Herakleides, former gymnasiarchs, bibliophylakes of properties of the Arsinoite, from Lysimachos, son of Didymos, son of Lysimachos, who is registered in the quarter Tharapias. Besides (the property) that I registered through (your) predecessors, I also register what I have been ceded through you on the present day, from Didyme, daughter of Lysimachos, son of Lysimachos, who is registered in the Tameion quarter, who registered (them) with (your) predecessors, of catoecic allotment five and a half and a sixty-fourth aruras and of impost an eighth, <milestone unit="line" n="25"/> in total five and a half and an eighth and a sixty-fourth aruras, on the northern part extending west to east of ten and a half and a quarter and a sixteenth aruras around Ibion Eikosipentarouron, clear of all debt and mortgage, for a sum for cession of two thousand drachmas. Therefore I submit the registration.
+… Herakleides, former gymnasiarch, through Apollonios, grammateus: it has been recorded. Seventh year of Hadrianus Caesar the lord, Phamenoth 27.
+</p></div>
+         </body>
+      </text>
+   </TEI>
+</TEI>
